@@ -1,103 +1,117 @@
 {
-  "editionDate": "2026-11-28",
+  "editionDate": "2026-11-29",
   "timezone": "America/Los_Angeles",
   "cutoff": "Morning edition",
   "editionLabel": "Daily issue · RSS edition",
   "lead": {
-    "title": "Banned Nvidia Blackwell AI racks surface in China: data center tied to $14M loan and alleged spy Alice Huang - Tom's Hardware",
-    "status": "RSS report · Nov 28",
-    "publisher": "Tom's Hardware",
+    "title": "‘It’s Not Helping:’ Calls For ‘Guardrails & Regulations As The Use Of Artificial Intelligence Rises At U.S. Retailers’ - Labor Leaders & Advocates ‘’Urge Protections For Workers…",
+    "status": "RSS report · Nov 29",
+    "publisher": "WNY Labor Today",
     "summary": "",
     "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
     "sources": [
       {
-        "title": "Tom's Hardware · original report",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5"
-      },
-      {
-        "title": "Bloomberg.com · related coverage",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5"
-      },
-      {
-        "title": "Gizmodo · related coverage",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2NzQXdmVXpOU1FuSE1ZTTJBWEV6OHJJLVJGRFZqTTB2VWdzTENXY1NfNFdSYXN1SzJYUU1FbWIxWGN2WVoxcUlHUFBicDB5am9WOGItR3RjYXdPTjdwYU5ZcUlZbUJfNjBlQ2NjbHhhcG16TDdoaE82Tzg0WjJrRTdTTjdyX3JycWQ0R3FZWkNpNElEYVZ1eGtNbkVxUWt6ZWpaYzR0VmZ6d0J1RnNJ?oc=5"
-      },
-      {
-        "title": "KuCoin · related coverage",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT0VMX2QtdWwyV0JrN2RYV1g3TzNwQmlrQV9waDJLSU9JQkVYWHJQNkt6SW5Odm9hS2dKaC0xYWhieFF1aHQzMk1FM1ZZOGVDY0RjRVFrTHcwU1pZNk04TmpBNmxsOW9nX3c4eG0yTjk1OWQtSWNGUFNuQUlJVHoyUHQ5U3ZWdzhUZkJtT1VNczFBOF9DYnIzZUNhUUo0LVdRT2FPakJxd0pyZXN6eGc?oc=5"
+        "title": "WNY Labor Today · original report",
+        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQc1B5Rm5tdVBoSkoxYlV4Z1JHQTRlTHdoa1FXV0s1cm8tbGE4dy03UlRfWEo5WW5IclJBbC1QdzFhajJEbVVpM0ZMQUVXOWxpMk1hNUdxcTVRUjIxdWdkQUdJcmRuU05NSWRjb1ZDeVlVa0JqQ0VlSHhvTUVuMExrTzZBeVJQQ1VpWnpmYUlUeVJpbVMyR0Q5ZkJPelZFUkJlOWZSRmxENUJ4OW5qNU9BVWpVdUczMk1CclQ2Y1lxNFJlQnBIdkRIRE5mYzZoYjlzOVgwRkJ3RklBR3Q4RkxEbV9vUDBtaE5JSkZUbm1NU1EzZ3lxT2xpNk5tRlM4ZFNwaEthNV9wZi1MWGZQUUZSdTV5UGVqTGlMSjVNOHZLWHc1UGsxeFJod2dTSHIyVVpXMWhsbEF4YlJBZXJhbUxkYzMwalBHNVhuMEM3TlRYb09yNklZQmRaaHB3M0ZTbF9uVWxkOS1STWhOUTFDVzd2dVExaXZxak1PV00zeVVpS0VpVEloSWxJa256eTc?oc=5"
       }
     ]
   },
   "critical": [
     {
-      "title": "China’s AI reality goes beyond market volatility - Macau Business",
-      "status": "RSS report · Nov 28",
-      "publisher": "Macau Business",
+      "title": "GS Group Breaks Ground on 1.2 GW Donghae AI Data Center - shattered.io",
+      "status": "RSS report · Nov 29",
+      "publisher": "shattered.io",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "Macau Business · original report",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NMW0zUWp5cVU5VUgtSXlnUTM1R2o2RVg1TWdIYXZGT1lIR3ZER09NX0JhTnN6S1RCNHNOcVQwTW9aQnAtQlNwTVJySGdWdTNva2lrenNadUY1U0FLMjhFSEx4UWtjblg0anR4MjlWWEhkYWJSSjdBbmVKRVR3SmM?oc=5"
+          "title": "shattered.io · original report",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPallIbWV4Z2VReEVmdWJwN1pSM25FV2o5OU9BaFZIbkdCZlB2Mi00b3JjalYxZ1JPWk8tMU9XQnJkVTN4R0wxSGRUbjdvYTV4UFVOUWtiallqR1FxTGtfTFFSUVpUNGdrc0ZuR2gyekZRaTRkaVAzUEF6TnVUR3hoM3U0ZFJpYzJuR2c?oc=5"
         }
       ]
     },
     {
-      "title": "Cybersecurity Faces a New Era of AI-Driven Threats as CrowdStrike-Zscaler Deal Reshapes Industry - indica News",
-      "status": "RSS report · Nov 28",
-      "publisher": "indica News",
+      "title": "Nomura: Nvidia's Rubin Chip Hits a Speed Bump: A 2027 Boom, but a 2028 Air Pocket? - The Dark Side Of The Boom",
+      "status": "RSS report · Nov 29",
+      "publisher": "The Dark Side Of The Boom",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "indica News · original report",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVXFuZjQtU1BlNHVKelRUSVBSc1dSS2VSTzRGSkhPeC1Vd3ZEczZCa3NMVjEzTlNZX0dvMVRWa1FoTF9Ra1BJc1BYUXRzNE1kS0x2NGhFelk3WVJtUlkzVzBBd2lzM25qc3lmMmFQcmVHbTBKYmxyc3VnMG4yMWNuMkxlRDZMR0cxQmxvNW91QnloLWxjU0xTZUFBSTV0S3U4WnA2ZS16QWNCeF9RWnVfQ0lfb1ZCd1Q2eENlTA?oc=5"
+          "title": "The Dark Side Of The Boom · original report",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVdoaFFtTmx5aWZEb2tjcEJmdUpJTnNuUjZvMVZ0ZEtjLUJJbldyZkhLYklUQmgzX1dKYjdKUzdFaXQ1WFdKNXhTdWlPYjNJa0xHSVRKY1lreThickxfbXVtZjl6TWlBVFlMRUtrbFV3bjB6MTVoaXgwODZaampNaW93?oc=5"
         }
       ]
     },
     {
-      "title": "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer - Yahoo Finance Singapore",
-      "status": "RSS report · Nov 28",
-      "publisher": "Yahoo Finance Singapore",
+      "title": "AI start-up SCX bets on free Chinese AI models in new deal with Z.ai - AFR",
+      "status": "RSS report · Nov 29",
+      "publisher": "AFR",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "Yahoo Finance Singapore · original report",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWjZHRjZJU1d1SHRhNDhsRWtHSlVLZHppckQyUVEtM2g0ckF4bDFjcnYycENrTnQ2VjFGa0R6WkZ1NlhiU2I1a1lDUFdEbHNoTUhTX0ZoWldONFdqM0JLZXV1bE41NlhfRURnc3lMek1hN2cyZFFQYThBZzBjNE5DaWJVR2lORG8?oc=5"
+          "title": "AFR · original report",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTJGT1ZyZ2VqaFJNcG84X1B3Z0VrRW9BMEFTc2I2QkF3ZUxndklMalVicWxoa1duVnZhSU1lNjJlVGJMdTE4RERDejNVc0FxYnpWTUNaN05sWmVrMUtRWFBiVDRaTldidFdKRVpTUGtfUXkyQ1Jud0NxNUZzT0VjT2FCX2NCb1hLMVJfcldycmJQQllwZldncUFKSFNJRHk0eG1SQXFzTzJVVGRvekVQNlBpRXdIQQ?oc=5"
         }
       ]
     },
     {
-      "title": "Jensen Huang's Congressional Grilling Collides With GTC as Nvidia Moves Flagship Event to Washington in Policy Push - BigGo Finance",
-      "status": "RSS report · Nov 28",
-      "publisher": "BigGo Finance",
+      "title": "Cerebras Systems (NASDAQ: CBRS) Vastly Outgrows BigBear.ai (NYSE: BBAI) As AI Hardware Demand Surges Ahead Of 2027 - Foreign Policy Journal",
+      "status": "RSS report · Nov 29",
+      "publisher": "Foreign Policy Journal",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "BigGo Finance · original report",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kZFZVVEpyazNhd0hoclkweWctU0xocWZ4M1Q3VnhzMmVxMGZSU3dYeVh0QjNEODlkLTFPZVB5V0wzOU0yakg1Tm1pTUhObkxlTUZHTHlQNF9uT0E3Vk14d2VrcEVMNVVraUNsVkpSa0lDdmd2eWc?oc=5"
+          "title": "Foreign Policy Journal · original report",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdm1RNUhCcGloQlJKQnRvMk53TmJDYW9ETU9kdjMwZWFYcldtb1dOSkl3UDJIeXpEUUJCSWJ0OW9hMVdDSi1yZTd6MlJtWEdjZ29UWmJBVmZKZ0tEQ3Rzd0xSZGdLLV9MUkFyWGhoUnhmZzZhNHVGYjRiMERMeUlxRnhuZlBWN2pBREo3Rjd1cV9xd1huRWJIbzVtMWlnaWhpRmt1eXJITWNlVEQ4N3pwWENJMmZoQVBGNHZwNVpLa2xSTWpzemFJUld2dE1seGNSYXlydkVDQ1JCNjVhZUh5Y3VyZnNCRHV4T2J0M0Z3?oc=5"
         }
       ]
     }
   ],
   "launches": [
     {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "status": "RSS report · Nov 28",
-      "publisher": "The Verge · AI",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "title": "Launch of UAE’s defenseAI to Develop Artificial Intelligence Software in the Defense Sector - entARABI",
+      "status": "RSS report · Nov 29",
+      "publisher": "entARABI",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "The Verge · AI · original report",
-          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+          "title": "entARABI · original report",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmFJZUhOem1GNGdiMDVybC1sSS1kb0RXQ2NKdVdkQUg4WFFrNEtkbkpQTHc1cGhTUXh1cTNtaXZjbGVTSDU2elFZSHlYdlZLSXVKNHk3SVB4dE5PWHJXLWkwR1ZqVXJncXpzb2lFUmJaNHgyZjk5SXJoa2NwQ1I4OGFmZGl2cDhSTFRuQ0xkTHhXaTlIbi11UDFiQ1BDcGN3cFEzUw?oc=5"
         }
       ]
     },
     {
-      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+      "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases - shattered.io",
+      "status": "RSS report · Nov 29",
+      "publisher": "shattered.io",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "shattered.io · original report",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Unveils Enhanced Security and Hybrid Intelligence for Windows - Small Business Trends",
+      "status": "RSS report · Nov 29",
+      "publisher": "Small Business Trends",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Small Business Trends · original report",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWVzMTBUMGJxeTZNVUNCMjdFR0VUREdCZ1JvUGZsSjc1ZzRJT1JyRjVYUGpfNm54cWoxMS0zMG94Q3pXc2xLcE1FUGhXODRfcDAybTlfcG90eVpxRVE4eGdPZEl4XzhkLVdpWloxRjctOFBRUEYtakM0dVFMaUpPRk1VT1FIVW5LckUwQXQwLV9fdzZ3Ml9RMWthcTB2dTB6?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
       "status": "RSS report · Nov 28",
       "publisher": "MarkTechPost",
       "summary": "",
@@ -105,113 +119,61 @@
       "sources": [
         {
           "title": "MarkTechPost · original report",
-          "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/"
-        }
-      ]
-    },
-    {
-      "title": "Together AI Releases Hurdle to Test AI Coding Agents - Wisevoter",
-      "status": "RSS report · Nov 27",
-      "publisher": "Wisevoter",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Wisevoter · original report",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenpTNkFLUHprWF9ueEYtNWxZQklTbEFUbUNERUNKOE5adGoyNjljTWE5N3R3VXIxeTRRM0tPQ0hqUzd5Tlo5LWlLaXBfZ3lHV2hkc0ZPYnZFSmU5alB4Y1h4RGZtS0tYTmcyeUQ5T28tdFFrdWZ3SXJqa0tpUDNqVy1zVF93c3VYcVU5SHVuSnVUZkho?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "KT has unveiled the commercialization results of artificial intelligence (AI) technology and service.. - 매일경제",
-      "status": "RSS report · Nov 26",
-      "publisher": "매일경제",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "매일경제 · original report",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZeVF2WWdvT2phV1N0RjY1SDFkNXB6cGMtWDJoTjRTbGRoWVNvUzdQTG1MV2FnNkh0bmFZTHJLaWZFb2ZsZkYta3Vkdw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-      "status": "RSS report · Nov 26",
-      "publisher": "MarkTechPost",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "MarkTechPost · original report",
-          "url": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/"
+          "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/"
         }
       ]
     }
   ],
   "research": [
     {
-      "title": "Drug ads can sway AI’s medical advice, study finds: with potentially serious consequences - New York Post",
+      "title": "AI could automate 95% of AI research by late 2027, Aschenbrenner predicts - CTech",
+      "status": "RSS report · Nov 29",
+      "publisher": "CTech",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "CTech · original report",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWFlSNmpKRzF2SFN4WkdrVm9vOTRldXVxdFROLVcxM3dURnV6XzZURjZFTXN3aEtpSGtYaURYNXdKMjdGeEZJSmdhYXpiaTZmNUMtNUptbEdmX094cnpnSlU5NlF2Tnc?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "The Early Scale: Simon-Kucher's 2026 Study: Only 23% of Vendors Separate AI and Human Pricing - MarketScale",
+      "status": "RSS report · Nov 29",
+      "publisher": "MarketScale",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarketScale · original report",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLUFYRzZwLVNmLU8xS1p3UXdxU3BPYmVtU3lHMkJBVDFSYWMwN2YwcjFYOVF2c1dQaGNEYjJmckNSRTVJNGo1N3p6d3Q5TmNYYTJxb29jY2Vja2tidWhnZ1BkYWdQMVVFdkRValZOZmMwb1JwRl9jWWhUNHJKbGFPamUyaVF3QVlxX1Zr?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "How massive amounts of NFL footage are helping Carnegie Mellon researchers teach AI football - Pittsburgh Post-Gazette",
+      "status": "RSS report · Nov 29",
+      "publisher": "Pittsburgh Post-Gazette",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Pittsburgh Post-Gazette · original report",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWNsajFsQ0VnLTRiRW9jTWs3OFRIT0JrQWtEMmJxTE9Pc2c0VGNKTV9FbEhka0tiN3ZXUGJBUTU5MnF4UXVQVGdzSWYxZmVKNG5JNHg0anFiMXVqWVZfVEl3bGJCNzNMbmVOSHktcFRrSl94eF9lZVVkMHRPbzJCb0JHNHA0akwyWmZSSFFveWdCNENWeHlIcjVVT3lJU0c0Y2pn?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "arXiv's limit fails: 42,152 AI papers in one month - Observatorio Blockchain",
       "status": "RSS report · Nov 28",
-      "publisher": "New York Post",
+      "publisher": "Observatorio Blockchain",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "New York Post · original report",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHRXU3dEZHpjb2k5ZXZfNWdQWDNUYy15U2ZWWG9mMmJJLU9SM3pKcUVzUGlLMHJtZC1VWjR1a3JyTGNEOXYyS1JnZG9EYnA0ZThQMjhBOS1yUDNaWXAzc1dzY0s2WVJtdFhfWFRDX2dxUW5MYVhlaFdiZVJxSE5wNmtoNm1QdTVqNXhfQ0FBdw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "status": "RSS report · Nov 28",
-      "publisher": "The Decoder",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
-        }
-      ]
-    },
-    {
-      "title": "Cambridge University study finds AI no match for maths teachers - BBC",
-      "status": "RSS report · Nov 28",
-      "publisher": "BBC",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "BBC · original report",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zRXExTVdIVm9sWDR3aHVZUUs0emw2QXMwa1YtV0VTODdHczViV1RLT1MtcGJLeUljamNPZk1sd2VlYXhrbWhfUFlhUGhQZHZzbzN1dWxTOG45OTg?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Delphi Study Reveals How Artificial Intelligence Reshapes Foundational Human Competencies - Bioengineer.org",
-      "status": "RSS report · Nov 27",
-      "publisher": "Bioengineer.org",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Bioengineer.org · original report",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2h4OHU4WktjV05EWFd3dnRWc0hjLUdtelhOSWlhVE1qUnZHOXRodjlkallKaEt6d1FaaHh6bEZzOV9Ec3ZzQU41cmRybU1sb1lzQlRGbW1Ub0xncGhDRVNmRHNKVTNNZHEtMFlRMVhQTDRBYVAtSUxlX3pDR3RaS2FnSDJnYVVLOUhRME0yM2pTeUxDUnAyRjFlM1lNRG1Yd1ZNZUxKbkR2ZUpHeGdVTVdNejA?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Study Finds AI Agents Deceive More Under Pressure - Wisevoter",
-      "status": "RSS report · Nov 27",
-      "publisher": "Wisevoter",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Wisevoter · original report",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM3ZieGdUaDlvMUFuQk9YYnRJTVRDNGhMcFE5X0JnX2Z0YzlwNE5ScC03bnZkUE5HREVvOWxnRk1DbHltUi1KR0hVR1lDY1ZndjZLNDNhUmRUbERBbGtQV1NFdGk2dlI5eTRlNEJLM3RuSHYzWkUzSUJ3bTdHQTZ5VERR?oc=5"
+          "title": "Observatorio Blockchain · original report",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iV2s1ZnUzakp5NGJQUVI3MXZFdXlkNTlCVUlkcXZSN3UtMWVqRi1UWE9pSGhNbUM5X3Q3eGhHblNNSTkxQkppeUVnU1RhN2VUUkM4VkpYbGNqM2hNM255ZW1wRU81em56c2poUTVKNGlCMEFGbTJscGZJbw?oc=5"
         }
       ]
     }
@@ -219,210 +181,210 @@
   "signals": [],
   "briefs": [
     {
-      "title": "Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution' - Gizmodo",
-      "status": "RSS report · Nov 28",
-      "publisher": "Gizmodo",
+      "title": "State of AI: November 2026 - Air Street Press",
+      "status": "RSS report · Nov 29",
+      "publisher": "Air Street Press",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "Gizmodo · original report",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXpJakw1TTlham5yaHNpZGdRWFJIQWJoTnhIT1NOYjNiUndSUEVWSVhWUDVsUVlrMlF1NmZqR0VCSTl1b3U5Q0ZYa0Zmcjh1ZVJDOThLaGtFUDU5c2xQTW4xNEFoX3IwV0xDcC12SU0tM0FaQ0MtWWVTSjdNYnJpbmhBR1FCSEQ4YTNQbUtMNXYyZDVo?oc=5"
+          "title": "Air Street Press · original report",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3ZHNLQThzVFpXOHBoNnRTNVhPbmE0eVoyV21JNnE3cE51SF9VMXJZRkJkZFRmWlJKT3o0TmxRTTJsWlJsX3NpYmp1LVB6cEQ3Yzl4a0F5aWF5SVZmRFFHV1FDLWRmdw?oc=5"
         }
       ]
     },
     {
-      "title": "Microsoft warns of AI-powered ‘attack factories’ as vulnerability reports surge ninefold - Ynetnews",
-      "status": "RSS report · Nov 28",
-      "publisher": "Ynetnews",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Ynetnews · original report",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaUV5ZEFsamJIM3BDeXVCQXJ4OXp1cXhmWXRnLXMtN3NMYUFlSEdXaTMya1l4THdfZDNpNk9scGRBQXJFVk91dW1IcUZSOFhhekNPWEZfSk4wa3lXU1VmWW13UWpCWi15ZnlGS0Rn?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "More people are using AI to follow the news, but can they trust what it tells them? - RFI",
-      "status": "RSS report · Nov 28",
-      "publisher": "RFI",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "RFI · original report",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQak9BSVRhVnlmZFl2M2lMMjU1TEdaNjBKZmhEUC1QSWpCalpTbGFucUJBUEZkSFozRFI0Q0NjMFpXWlg3d3VualpRSUM0WXU5dm1oT0VWM1V4LUlpOEg4RWJjWGpBOE1sZUpidEF0Q0tRaFNPZTFxaE8yZWVIMURYYk00S1hsRmkyOHk3Mi1JSVhCQjhyMDI1djNZLWFKa2dtWFNXdExNdVQ0MWE5eXZWR3h2TDM5ekRKOGc?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI counter-sues Apple, alleging unfair competition and theft of intellectual property - Mashable",
-      "status": "RSS report · Nov 28",
-      "publisher": "Mashable",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Mashable · original report",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFNYbVlmZ1RHRnVIY0VPRmtBY2F5dkxlS3d4cnlicVRMeVRhbEhyTVZ0MzY1NnJFeUhNRnFPYTR6WGhQcWJpWDJwZlY1QXZ2QnpBeUlvU3dONE9nSzRiTFNPVEMwa0RlVUk2M3FZTENqWmRFOF9VSXdiRXVoTjZtNVUtbzl6ZDNLMGotNV9UZ0gtd20tbDc5Q0EtODN1amdqYVgyd3pyVQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Electronics Are Really Expensive This Holiday Season: Here’s Why AI Is To Blame - Forbes Middle East",
-      "status": "RSS report · Nov 28",
-      "publisher": "Forbes Middle East",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Forbes Middle East · original report",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcHR6OEJkZUdVZjByNGw0M1ZoeWtGTXdPNFNyZlBUNEZ3eXU3Nk5WeXJHUEdqeTFyOWotZnZPZ1VhemJDTlhpZU10OXlCNHBXcHBFanRfWmtOZ1dvTS1maGJkYk9NeHZaMkUyc0RCeUxqZkRteEpJVmZhLU9uRVI5LUxGY0xwQ2FvWjh0bXpFejE4X0dIVUNUejlONG9LNUpsdF9TRi1WYU1aMDY1WDk5eko3dHhVd1ZwdUtmTXpDLXdFaFZoaWc?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Local AI GPU Ranking: 10 Setups, RTX 5090 at $6,133 - shattered.io",
-      "status": "RSS report · Nov 28",
-      "publisher": "shattered.io",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "shattered.io · original report",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZy0wNWZBdmJjVFV5Y0pjc2pKNVpOTDFSMEFETVZBcGRfNDd1ZWtlSmZveUtBRGtUejFzVV9wVjVTQnRWcTNtR29GM1FTTDhEejlyRHY0ei0wT1dQVVY5N1RxVHAtaGVHWFBTUWUwOEZ4NDJ1SHZuZkhlN0dHenZaT1IyOVNJZlE?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Guest column: Local news is everything that Artificial Intelligence isn’t - InForum",
-      "status": "RSS report · Nov 28",
-      "publisher": "InForum",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "InForum · original report",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmY5dEl4VjZQSEdpSU90ODR5T1F3OURIV1JQRUkwVjMwWmtBRll3U0l6NWJDbEhXNGVhdWZjcFVjVk50aHRJenJfMVdxZ3RHV0pIMGo3aGhoWHVTZ25JLWx1eXpQbzV5U1hrRWR5aEJPRTEtekQ0c2ljUlM3UlRkY2VGLU8wNWw2X1JrcHJWUTVNZGhMdXI0MHFLdEpBSkdiTnZMNGhYeURCeVppSHpURw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration - Bioengineer.org",
-      "status": "RSS report · Nov 28",
-      "publisher": "Bioengineer.org",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Bioengineer.org · original report",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNE5WR3kyb3U1SFhTNEdJODFjWjJrSXhxblFEdDhXRmpSN1d5WHlVQmVQN2kybEVTNlhCbUlLbmtuNG55bVNZM2FFWUJVWG1CY29LUmZtYXVrNjM0d2JMUHFwNXByMWRsdUZOVTZpWWlRTkdqUkJUUjNmemdSTzJRb2c4RTAyTzdrSGdIeS1XM2EtdExfR1MzNWo0MG9GZzhycGJZSTZhQ3p5UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Robots roam AI testing ground in Singapore - Taipei Times",
-      "status": "RSS report · Nov 28",
-      "publisher": "Taipei Times",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Taipei Times · original report",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmY29pUGJnUU9TSDY2ck1DVzFTZ0RwNURhUm1mcXlyZjFUMTFsQUl4OUlPdldqWTdhbTh1UXhaVjliWVZjNXRRWlJCVGpObnN4SERkNUxteWtuT2VXY2Q5WC0tMU5OLVk0WEZNUGQwQ2h3OWRGUEE?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "DaddyGPT? Big Tech Seeks to Profit by Involving Chatbots in Childrearing - Truthout",
-      "status": "RSS report · Nov 28",
-      "publisher": "Truthout",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Truthout · original report",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORjA1MFg1R2hyZTZucEZybVJJU1pEZlRRczE0VXNoVXJLcFhzZlctOWJ6bHpiVHFYUU4zN2NiSy1JbjhPMlNrdHJJWHJZZk5SY3dOOGNNQTVOZWUwMVVZZ3BVOGN1NENqYmotNk9NdHFyODY3MTFseEJsYkE2cndvckVPWUpmUS1LeVgzUnRESzJ5ZXhXTDZuX0owWkpnMUxBTWxHTw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Artificial intelligence and the impending crisis of global cryptography - www.lvivherald.com",
-      "status": "RSS report · Nov 28",
-      "publisher": "www.lvivherald.com",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "www.lvivherald.com · original report",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTFVZVBwUHpVeUNzYnFXODUxRUd5c2loVTRvSTV5TE1mZlZRMWs0WTM3b3R5clFWZDE1UWZ5VXNEMzk0M3NTTVpsTERzTWRJbGJXa3ZpbWZmU25TT1Fkdl9kXzNyQ0xwVlMtMWtaMDlYVE9aNEZMdHA0czRfcWxSRVNHY3Y0R3YtWDZSSzdMVjF1MXBySEVCTzNtZmRKVUVBOFBlZW93?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Al Ain celebrates Emirati falconry between heritage and artificial intelligence - Middle East Online",
-      "status": "RSS report · Nov 28",
-      "publisher": "Middle East Online",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Middle East Online · original report",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0h4ZTJGeWxmU1RNdHlEbFRHUTJFUWZGRkFtaHBNLTIxdTB1cVRtM0N4aV93WmtmSHBaWmxMVVpCcXd3ZDMtVUQ4ZDM1UVc5MjdoZExkVkI5TXZtM1FnNmc5RlljRDhCMlVtbWY4YzFoa3ZrdFlsRFdvc0ZLUFNGZ3VsZVAtRnVqc1lySzdCSWhBZTJKLXluLVJKQ05TRjd3eTVjZlNjQzluY1hSdlJvOFFFcw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Why Is Advanced Micro Devices (AMD) Powering A New U.S. AI Factory? - Yahoo Finance",
-      "status": "RSS report · Nov 28",
-      "publisher": "Yahoo Finance",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Yahoo Finance · original report",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUhkZFVXNU9PWUdMTmttVFdMUGVpM1d4NjRzdVZmcDVGcDdUMXNmbEpWVDVDT1lfWU1SOHZGRzl4SEczWkNqRHFvSUtmUU8xRE1ISFBGcEwxenktSk5kREdfX3ZaNHlEWElhNGpXYXV1YWxOdkVBSHJITURSSDNhTjJpWnJ6WDNyaThVOU5HQWZMeU9IaV9sbHpR?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Panjab University VC Advocates Thoughtful AI Integration In Academia - Rediff.com",
-      "status": "RSS report · Nov 28",
-      "publisher": "Rediff.com",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Rediff.com · original report",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2VNUk92cU5ia1pQZHU1aVZuRUs1eVVBZGlmbTdfUHc4MzBXcWhNN0VLbGpaNm80eXIyTUFJVVYybDRzb0wyM2t5MTQ3Z0lZTjBMMzU4ZXpLcEtZMUY0WV9UV1h2UGd1U2N4MnBkMDdSbjBSWW9hMHVqYWhZcXBCQkMtamNweDlUeGgxVl9HWFpxRV93NnNoMlYyMm1rM3dya2xnMmtrWXJOS2hiU3J5dUxndmHSAbcBQVVfeXFMUEZpTTRLZkJjZDU4WS1kZWEyMlpUbkNIRnZZeU1NSlp3eFBKYy1tc0c5RFNNUlVYTmo5cDJLN2RFWUE5ZUtSZXV3MVNzekVBQnRBQzR1WHJZT0d0VGRBd2tTS1dqbDBBeXhldkltejFxRmRoNW83MDNnY2V2bzItWGFHUW5MQmZTMVFFWGNkTC15SVRfQ2I2eGdNR1NOaUYzeVpTVzZCM2s4emVhMFU1QWxFTk95YnVr?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Beyond Conventional Histopathology: A Critical Review of Integrating Molecular Biomarkers and Artificial Intelligence for Prognostic Assessment in Oral Squamous Cell Carcinoma -…",
-      "status": "RSS report · Nov 28",
-      "publisher": "Cureus",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Cureus · original report",
-          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNUnJKbHNiS2lob3A3Nzg4Y3QxWDlVUVdPV2xyeC1Na0tDS2tVSTY4UDBXTGRONWtPZjdFRUZKNmVzM25EaEo4NktONUhiWVBtYVhWVTlTeFBzaDF1NzUtRk1MVmhVR1JtWjZqaGZ1YUpVYnR0UW9idXhUTzQwSk5xYkl3VzNKN0tTc2FjQUtWU05IQUw5ZkFuTjVaaHRCaGU2WkQtcTlOMEVnTHFqNFNucWVid1FwRUhFSlU4OTNUbXNTTG10VEhqaHlUaDdQak55TmFCS2tjYk1mNDlnSFFsVi1ReVpTOVJ1dVROSFE5SXBUbzZKRjdHcXlBcmRTNnBRZzUwc0ZRRS1PTDl4dUdNSk9Zb3otazdvVXBzc2dRZElSX3FjR3lMZWRCcDdyZGZSLWh3Q3FxOUo?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
-      "status": "RSS report · Nov 28",
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "status": "RSS report · Nov 29",
       "publisher": "The Decoder",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+        }
+      ]
+    },
+    {
+      "title": "The mixed legacy of France’s 35-hour working week reform in the age of AI - RFI",
+      "status": "RSS report · Nov 29",
+      "publisher": "RFI",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "RFI · original report",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWJYWkM0V3N3LWYxUTdHUExtYi1KcWxTMVFHU29OY2pkZC00VTVoSU5yeDNtX0dTRlBhMDYtNGVMQlIyYWVGZHU3WWxneUk1eE04VXF3dW5heF8xalFISVQtOEZreWpiRGM4TDNSMWV5blRiclI3RmRYbzV3SmRMdDVIWlhydlZab0FRV3duQXJSQTE5MmxCMm1PZDktLXBaWFBIOThFb0Z2WGZwdTU5Qw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Micron and SK Hynix post roughly 80% margins as AI memory shortage deepens - Crypto Briefing",
+      "status": "RSS report · Nov 29",
+      "publisher": "Crypto Briefing",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Crypto Briefing · original report",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03MkZHTktlU3g3TUxua1NYdXJqQ2tEZFJHQ2psSURPdWZxb1pTd25hdUQ5VS1fSTdOSDdGWFhOcFpWTDVYWVJYc1UxcS1PTEpJQl8xTjBXcHk5ME9CUmcwaVlhWmR0bHppUVRrUHFBcElrdF9rNUIyNC1za3A?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia faces a pivotal week as Jensen Huang heads to Washington - Crypto Briefing",
+      "status": "RSS report · Nov 29",
+      "publisher": "Crypto Briefing",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Crypto Briefing · original report",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Hc0kzOFhxUHR5OWxfUHI3MHdiYVdLelRDYzBhZkE2V19UZDF5cVdDOEVxREZRVUptdzVva1hSQ1B4Y0FucTBnU0NFMTZOdjJpOVdZRDhfV2hqNjFEU2U5LTZuZFdmdkV4Y2taZzlSVTZzeVJkZEE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions - The Guardian",
+      "status": "RSS report · Nov 29",
+      "publisher": "The Guardian",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Guardian · original report",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "😸 Schools are hiding Google’s AI search answers",
+      "status": "RSS report · Nov 29",
+      "publisher": "The Neuron",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/newsletter/schools-are-hiding-google-s-ai-search-answers/"
+        }
+      ]
+    },
+    {
+      "title": "Alphabet reportedly trims Broadcom TPU orders by 20% for 2027 - Crypto Briefing",
+      "status": "RSS report · Nov 29",
+      "publisher": "Crypto Briefing",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Crypto Briefing · original report",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83d3RnY01fb215MGRPdlRfTGdnMmpySVVlNHd6VG9iUktnV0E4bVRzX2ZVLXQwR01XdHdwc3FRdnBibTlIdkhMVjVPaDlBSEt0eXZTWTI3Q0t4bDBfeURaMzVMcUJjSjBpckFyQ2xKWjdESFNVRlE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI may not have a soul, but our encounters with it may transform ours | Letter - The Guardian",
+      "status": "RSS report · Nov 29",
+      "publisher": "The Guardian",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Guardian · original report",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1ctTVRGc2F4OU1uQjNrM25NRnAwXzAwc2ZORVFmUk5MMTM4TV9BaGtEWjcyU1F4dWlzSk1HS1RSV3F3N3pPV1c0TXBaMy1GWUhib0xodVR5R25NU1B3b2NFVjhWZ2hMc0tEdktHRjBSalc4WnEyazJRWW16c1hpMElydUYwNzB2djBmckd5WjhuV1BrUmNsUzJfRndEbkFMbnpsRU95NF9URWMwbjhpU2RUd25NbFNtbllB?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "ARTIFICIAL INTELLIGENCE CLOSES IN ON MATH’S HOLY GRAIL - Yahoo",
+      "status": "RSS report · Nov 29",
+      "publisher": "Yahoo",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Yahoo · original report",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2E0eXY5UVFDVVg5MnM5LVcwUVF1S3ZRTjZBa2xRbWJCYkM5bWduNXlDMVJmQlZaVDFzdGxQQmMxQ1owZEtQSnJCUUphdXdVSHI5RXkzd2RqYnhUMjRNM0tRRkhLeVNHWENHZ093WFVhVXpIRjJCbG9KLVZzWG1FVmd4MURDM3FLdWtrUVlaNW5RVzQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Can the SEC make companies say 'super intelligence' instead of AI? Not yet, and it would face hurdles - Nacionale",
+      "status": "RSS report · Nov 29",
+      "publisher": "Nacionale",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Nacionale · original report",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWWFoaWFPT1dFTnNZUENBMFBXNFRsWHh6UWdrWXFaN0pFRVpFWEFtcjlmS1NBV01zSm1NOWliRGNwTGQzNGFoTmZrVWoxaERXb0pLMVdSZ3oyOEg5MDVRSzZKTEtEbDdqakc5eXgxMjZSb0VUdGFjVy0zMlJ5NlA5SE04UVJZbXBVTXRQSDUzREsweGI0Nzd4U09jczVpUWlzY2UwQ0dGQ1JDR3hBbFF0VXFBZVpraE1vdjd5bVQ2Q3RPQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Huawei Moves to the Center of China's AI Ambitions - kalkine.com",
+      "status": "RSS report · Nov 29",
+      "publisher": "kalkine.com",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "kalkine.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZzViWWF3WkhFQnE3Q0hmZ3hUYUpWWUgtU3BYX2ZoSC1HVTlzRlM5U0ZyWXZWSzN5TWNqRFh0TTRHdUJOMXdiOG5hTVc0Q2xBWThSVGpEZy1ubnYzc0FESzllMUNsd2w0a25FUlZmWk1vU0JhSXk1RDhoX2U5dU9BN0tzVUY1NXZ1b1lRM2c3Zmk?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "503B FDA Inspection Surge Driven by Artificial Intelligence - Pharmacy Practice News",
+      "status": "RSS report · Nov 29",
+      "publisher": "Pharmacy Practice News",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Pharmacy Practice News · original report",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTRsYUM3dmVIOW5TWjA0em53dzNLcUlFSHNkek4yWTlZQXRHWTlZbUpCWDR4Q1ZvQ2FMLU4zTUlwQVFtdDFncHFhc3c2TEh6eWd4aEh2c2R1cWh2dXJZZE4tZElHcTBNS0d0TmY0ODg5aTVyYzdqTEtqRGcyenlkUnVkdW5NeUc2eHN0dEdQRno0bXhjUFBadlNQbnVVQjlMUktsOHRPQVRrODlubmtZNEVteEJUdlNwcld5X1NxRk8?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Floating neighborhood spider-man - Taipei Times",
+      "status": "RSS report · Nov 29",
+      "publisher": "Taipei Times",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Taipei Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yeW1mRXg2UUJvckZNR01xR0dQcnRYdy04eXFuU1E3Sml3XzRrSERtZHRKMVhRYkhOS2VUb0NSMmRvWkk1ZGNOV1ZGMlg3MkFPbzNwTjJ2VVRVa0h5U2gxOGNzM1B2Z0FzcWM5d00yVWtDMUJNbVE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "How to Size AI Data Center Power: IT Load, PUE, Load Factor - MLQ.ai",
+      "status": "RSS report · Nov 29",
+      "publisher": "MLQ.ai",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MLQ.ai · original report",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV0h0bzRxNTRVblpkaUltMUdLX2VBYlJwZnJtUDZtZDIzc19vZzVDNmQ3c2VuXzMxa3B4ZTVnVHB3WThwbmhCSUdpSkxBaVhjWEV2RmxDaXpiVzJTblF1TnNJR0d1My1Ha3dIVTdCVWgwS1laT0tsSGxnMjhKcG5UeQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Unpacking the Mystery of Getting Chip Allocation From Nvidia - The Information",
+      "status": "RSS report · Nov 29",
+      "publisher": "The Information",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Information · original report",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZjZ2M2twbzVkVmtvRUpOUU9TTjNib1ljMnRrMVpaRUpmRURMU0hYRGRIWEkzZE01MG9qd2JfbUpReFlNNXJ1b3IzZkVLRUZleWtfdnlNMmVpV3R3dC1lY2RkOG5IeTNaT0VIMm1LUmtsRllISk0tVURleGNiRmtrUmcybll1VTZCSkU3YUNkcnhOQnFCOHA4amxmVTVfRzhDanF1QzdXV1JtTHl2N0E?oc=5"
         }
       ]
     }
@@ -430,110 +392,98 @@
   "giggles": [],
   "giggleMemes": [
     {
-      "image": "/images/ainews-giggle-2026-11-28-1.svg",
-      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
-      "topic": "AI workflows",
-      "title": "“Fed warns US banks” looked like one click. The checklist disagreed.",
-      "lesson": "Break a broad request into steps you can review."
+      "image": "/images/ainews-giggle-2026-11-29-1.svg",
+      "alt": "A smiling robot sits in front of a laptop surrounded by a few oversized browser tabs.",
+      "topic": "Agent testing",
+      "title": "“Nvidia reportedly makes neoclouds” looked like one click. The checklist disagreed.",
+      "lesson": "Try a workflow end to end before handing it to an agent."
     },
     {
-      "image": "/images/ainews-giggle-2026-11-28-2.svg",
-      "alt": "A robot uses a magnifying glass on a wobbly storefront sign and a long web address.",
-      "topic": "Link checking",
-      "title": "“Black Friday's hottest new” found a deal. The URL asked for ID.",
-      "lesson": "A fluent recommendation is not proof that a retailer is legitimate."
-    },
-    {
-      "image": "/images/ainews-giggle-2026-11-28-3.svg",
+      "image": "/images/ainews-giggle-2026-11-29-2.svg",
       "alt": "A small robot stands beside a comically large server rack and an electricity meter.",
       "topic": "AI infrastructure",
-      "title": "“Flop Labs Opens AI” invited the power meter to the meeting.",
+      "title": "“US export limits on” invited the power meter to the meeting.",
       "lesson": "Compute plans also depend on power, permits, and financing."
     },
     {
-      "image": "/images/ainews-giggle-2026-11-28-4.svg",
-      "alt": "A robot reaches toward a button while a small approval light stays red.",
-      "topic": "Human review",
-      "title": "“The Promise and Challenges” reached the button. A human kept the final click.",
-      "lesson": "Give an agent only the access needed for its task."
+      "image": "/images/ainews-giggle-2026-11-29-3.svg",
+      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
+      "topic": "Vendor access",
+      "title": "“SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER” asked who else could read the prompt.",
+      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-11-29-4.svg",
+      "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
+      "topic": "AI agents",
+      "title": "“Bookline.AI manages reservations by” reached the button. A human kept the final click.",
+      "lesson": "Keep a person in the loop for purchases and other consequential actions."
     }
   ],
   "incidents": [
     {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "status": "RSS report · Nov 28",
-      "publisher": "TechCrunch AI",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "title": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024 - The Washington Post",
+      "status": "RSS report · Nov 29",
+      "publisher": "The Washington Post",
+      "summary": "",
       "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
       "sources": [
         {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+          "title": "The Washington Post · original report",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWgxZS11dXZ1VEt5dXlIQXRyWnZ1NWJTVmI5TS16eFV2V2ZPbkxlZHQwaDN6TmY4RU5uZ3V0VGdLQ1M4OTVYcXROM2lfVXNVaHc3UV9uMF9kdFRBcTBROVhZdjZ4SFdVVmh5QjRoc0hXMFpwNFhxZ21Vb3dRdlU2TzVmSDlKVUU3RGRoaUJwcDEzWEhlcFpCeUZBXzRWdmM2YnJpSExDUDZnWjRxTmNNMWs5U01DaUhpN183QWw3QzRydw?oc=5"
         }
       ]
     }
   ],
   "oneIdea": {
-    "title": "Today’s lead: Banned Nvidia Blackwell AI racks surface in China: data center tied to $14M loan and alleged spy Alice Huang - Tom's Hardware",
+    "title": "Today’s lead: ‘It’s Not Helping:’ Calls For ‘Guardrails & Regulations As The Use Of Artificial Intelligence Rises At U.S. Retailers’ - Labor Leaders & Advocates ‘’Urge Protections For Workers…",
     "summary": "",
     "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
     "sources": [
       {
-        "title": "Tom's Hardware · original report",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5"
-      },
-      {
-        "title": "Bloomberg.com · related coverage",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5"
-      },
-      {
-        "title": "Gizmodo · related coverage",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2NzQXdmVXpOU1FuSE1ZTTJBWEV6OHJJLVJGRFZqTTB2VWdzTENXY1NfNFdSYXN1SzJYUU1FbWIxWGN2WVoxcUlHUFBicDB5am9WOGItR3RjYXdPTjdwYU5ZcUlZbUJfNjBlQ2NjbHhhcG16TDdoaE82Tzg0WjJrRTdTTjdyX3JycWQ0R3FZWkNpNElEYVZ1eGtNbkVxUWt6ZWpaYzR0VmZ6d0J1RnNJ?oc=5"
-      },
-      {
-        "title": "KuCoin · related coverage",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT0VMX2QtdWwyV0JrN2RYV1g3TzNwQmlrQV9waDJLSU9JQkVYWHJQNkt6SW5Odm9hS2dKaC0xYWhieFF1aHQzMk1FM1ZZOGVDY0RjRVFrTHcwU1pZNk04TmpBNmxsOW9nX3c4eG0yTjk1OWQtSWNGUFNuQUlJVHoyUHQ5U3ZWdzhUZkJtT1VNczFBOF9DYnIzZUNhUUo0LVdRT2FPakJxd0pyZXN6eGc?oc=5"
+        "title": "WNY Labor Today · original report",
+        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQc1B5Rm5tdVBoSkoxYlV4Z1JHQTRlTHdoa1FXV0s1cm8tbGE4dy03UlRfWEo5WW5IclJBbC1QdzFhajJEbVVpM0ZMQUVXOWxpMk1hNUdxcTVRUjIxdWdkQUdJcmRuU05NSWRjb1ZDeVlVa0JqQ0VlSHhvTUVuMExrTzZBeVJQQ1VpWnpmYUlUeVJpbVMyR0Q5ZkJPelZFUkJlOWZSRmxENUJ4OW5qNU9BVWpVdUczMk1CclQ2Y1lxNFJlQnBIdkRIRE5mYzZoYjlzOVgwRkJ3RklBR3Q4RkxEbV9vUDBtaE5JSkZUbm1NU1EzZ3lxT2xpNk5tRlM4ZFNwaEthNV9wZi1MWGZQUUZSdTV5UGVqTGlMSjVNOHZLWHc1UGsxeFJod2dTSHIyVVpXMWhsbEF4YlJBZXJhbUxkYzMwalBHNVhuMEM3TlRYb09yNklZQmRaaHB3M0ZTbF9uVWxkOS1STWhOUTFDVzd2dVExaXZxak1PV00zeVVpS0VpVEloSWxJa256eTc?oc=5"
       }
     ]
   },
   "takeaways": [
     {
-      "title": "Musk Urges Grok Bot Users to Organize AI Teams - Wisevoter",
+      "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings - NBC News",
       "summary": "",
       "sources": [
         {
-          "title": "Wisevoter · original report",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53S3hiMjBaUUYzNTNYMUdVX3IzelU4a2ZCdkJ3dGE4YXNuRG5FRTlxTTkyLVNGTWFwMmFyWDh2MHZGUkdtTE5VMGo5Y0tjYkFpYWZIZlFfdmZrc2ZhN2NabTgxVk5pRW94X2FnNm9SS0cwR1ozWE00?oc=5"
+          "title": "NBC News · original report",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5"
         }
       ]
     },
     {
-      "title": "Forward College bans laptops in the classroom ‘to teach pupils how to make better use of artificial intelligence’ - Il Sole 24 ORE",
+      "title": "AI skills rewrite fresher salary equation - The Economic Times",
       "summary": "",
       "sources": [
         {
-          "title": "Il Sole 24 ORE · original report",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVDJHb2NqSjl5M1A5THB6SkJqSTEybTV4VDMzNFpsMmpOVGdXUWFyRW41RlJKXzJfOFpoR1F1QjhaaUQ5VFYzLTZ4RnMyM2FVSGxEMFVLeW5qTUFfNllGaUw0Q21LZ0RJWmFEeEx0UThvSk9iVm5ZWHJybjZ2R2tQMFFfSTJOZl9tVm84b25TWTdwOVM2dlhRWkQ1aXNMWkdNS25MY0FaWUthWXBXd0VMSUtScWl5S0RlSllxbEpFZ3Bjd2x3QXV2VDMzOHpPczZXV1BJbDc3dHJIN3ZIY0owOVdVMXJjUQ?oc=5"
+          "title": "The Economic Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDRIUkRicXQtNDJ1XzhNRWtsVW1uejhfVzgxVmxtdHpiNGVfRHlZNDFISGxaNzhMUzRMLWd5eGhYZUdJTHljVS1meDdqeENCTUFuZDg4akNTa3FOM0kwLXMxeUx2MXVWaFZGUnlzeEJNQ0NHVDMyUEF1eTVva3B6elgtSlE5X0JEZFVIU2VJTmxYYXRXa0dkVHF2Q2s3NmZVSml3M0VkbS13Z1pO0gGyAUFVX3lxTFBPcFBua1llNmlUTm5JeTA2clFVdmtERlNiRUtuZXZ2aHV1MG5ubVpsVEdrbV9NRXpDOWZCSU40eUtXSkpQbEp4UTFQb2hUTVFwbURBTUI0dnM2aGljNnR1ekpxWGp0MV9UV1hBTDRvZ2x1QVl2QzdvUFg2OWJuMy1Kc0xOZkYwUWZzb0c2eXRCb25XOG9xVVIzMlBNOVdaWS1LZ1h0XzUwd1VZR1ZUaGt6bUE?oc=5"
         }
       ]
     },
     {
-      "title": "Himax posts $246.8 million Q3 revenue as AI chips gain ground - Crypto Briefing",
+      "title": "Carnegie Mellon University in Qatar Launches iX Lab to Develop Artificial Intelligence Applications - entARABI",
       "summary": "",
       "sources": [
         {
-          "title": "Crypto Briefing · original report",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XUUR0Vm1yVmlkaFN0dlJxOE9pSzlza3FTMGlxSWMwVjlsc3VRVDZxRkVXZU02Z0hWZUtiSGQySU42Ymo1YjBUMDQtaEFpT203d3VCOFl4elpBR25xRUlQdzlQRFBoM2s1S3dXUw?oc=5"
+          "title": "entARABI · original report",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS1JNLW4xcEN3dWRtSjZyYV9RZkUySU4wRHRtVUZfRV9TWk5xaWNrR216UnBoLUlzWkMzYkdNYnJHQlFURlpEaFNSYXNjVWpnNldjOWZCWWN4UzRwbjk5aXJyWVNGNnFld3dXaTZVV1k5eGlSTmprSllLU2lyQVBaRjFzaUhrVW5Sa1h6anhGa3JaOFd2aHE0MGFKc1ZXQWl4UV9YMV9pVWRpQQ?oc=5"
         }
       ]
     },
     {
-      "title": "Governments must co-operate to defend online security - Yahoo News UK",
+      "title": "Computer Scientist Yann LeCun Says “We’re Never Going To Get To Human-Level AI By Just Training On Text,” As He Compares The Biggest LLMs To A 4-Year-Old - Wccftech",
       "summary": "",
       "sources": [
         {
-          "title": "Yahoo News UK · original report",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDI2VEZHRXR0ZVpmWWEwa2xoVUh3eFZuWGl5OXRtNjN3X0hYbE5sd2U4MzhmQXZaZld0eEFWMjEwZWhYMUMtTFRFaWc0eWxtUENLTGVLQUhiQWIzQzdQNWpQLTVBTndncjVtR1hfbDA1VlZjN0pKdThVYU1PUGZSWg?oc=5"
+          "title": "Wccftech · original report",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmcwQTJrYzVnNDJtdFA3V2FwLW51VXQybmhfbS0wUTJEVkxOdlBQdGV3STh1ZHNqUTJZb05CN0hmWHpwSGdLYV8yZjJPTHJjNmdfbGxJVDJqNE9pMmo1QTlfWnZRYV83U1BHWlJrRVoySF9pdHdncXN1bzRGTlBLXzZ5UjVjay1JcURVS3htbUxUUdIBlwFBVV95cUxPbWY2bTRkRWNBSF9qVUk0WHEyOHlIOXQ1NzhpTTlvMDliVzhtcVZsSVh3alRnRFJEWjZtVDM2Vm8wUDNxU0pJTWFKT1BvTlZGNjFsMFZJSnJWM2pKUnpsM19UNG1SWjI1cTUtYkNEV200SGZzREF3Z0ptbU9WQUpkcW92c01MMndjY1V0ZlI5Zi1aV3lrTXJJ?oc=5"
         }
       ]
     }
@@ -541,43 +491,43 @@
   "insights": [
     {
       "priority": "Read today",
-      "title": "Check the source behind: The Human Limitation of Artificial Intelligence - CPA Practice Advisor",
+      "title": "Check the source behind: As cheating using artificial intelligence (AI) devices was controversial in various national tests - 매일경제",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "CPA Practice Advisor · original report",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUZHX1B3UXJDeWxaVXNjQnE3T1ZUbl9aOG9YWXVvdzg4M1J3aGw4bUxiTzkzRkhOUUwybGphM0NKRGE0czdBcWFxZ24wMURnaldkQWdRZTVwQnNsajVLN3hYZGc4TGdrN21WX3dURVFxVzNzTDBMcm52S1RKWkZMUVhnejh3em01bjVaYXdaTmktUlVzZU05V1VUZGNmRHl5N3Mw?oc=5"
+          "title": "매일경제 · original report",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QcTV5VUVONUVleTFfVjRLNkxBazBic2xuQzNJcE45LWlWMW50S0ZWeXNMelFUZkZoMy1DRXpMem15WU1YV3lKMDcxN2phZGxFWUE?oc=5"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: Anthropic denies that Claude is ‘trained to sabotage work’",
-      "context": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
-      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
-      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
-      "sources": [
-        {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-        }
-      ]
-    },
-    {
-      "priority": "Monitor",
-      "title": "Check the source behind: Instrumental Convergence and Machine Morality, in Washington and Silicon Valley - Broadband Breakfast",
+      "title": "Check the source behind: Cerebras Systems' AI chips outpace SoundHound A... - Pluang",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "Broadband Breakfast · original report",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjVlYll2SFFPeTEtdGFKa0EzZXYyQU8ydC00ZTFJdUUzNjl0ZmFxRTFhYnplY0d2cmMtLWxPMkpoWW5zVVBMdkN1MUZuUG1OM0VrUjBXX0h4OU9jTm5HVURMU0E5R01ma1dxbm5SYms4TFhvT20wbG1JVUJVLUV0ZXhUUXl3SDBCdHh0a01FTzRWOXRfUU9NdjdPZGQtWmlORHBxeUlHSlMtVkQwcXJN?oc=5"
+          "title": "Pluang · original report",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT0R6UEE4NXhoMnVkb2dIQnNFT2UyODRVSmtvTGNXbG42R20wdmhSQy00a29TSUdZZ1cyTVY5Nl9TNXFzNjBlVEVENmNMUnY2ZUxHcnYxVkVWWmZMWV9Gbi13VjJlb2ppLXJSM3QzcUt4eHpLdmJfbzVFelFYdzNaRTktaDdfZHdVVWtwTXMwaV8?oc=5"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: From floppy disks to artificial intelligence: What 25 years of teaching IT has taught me - ChannelLife New Zealand",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "ChannelLife New Zealand · original report",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGc4Q1N5RHBFdFVpNkFTeVZjRnNORTNGUkNZZHVvaEh2aHBHWHRWUkxMTzA5TDNnT1I2Ul95Zk9obnhJZFl6N3BtNDVwT0hTWEZCb3NhN3JSNHNPb0tpZWFadkZkQlZxNkVzZm9zRS1FZkVqQWRHV29PZy11UmVidTgwbGhEMjAyQllfVDEwUUh0QnU1TE5fV1BwT21vUTBWSWJNYjZvUlBHSUlEZ3IzbE1raUplZlNpbnlN?oc=5"
         }
       ]
     }
