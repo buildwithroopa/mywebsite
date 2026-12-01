@@ -306,7 +306,7 @@ for (const result of fetched) {
     if (published.getTime() < windowStart) { skipped.old++; continue; }
     if (previouslyPublishedUrls.has(url)) { skipped.repeated++; continue; }
     const publisher = readTag(block, ['source']) || result.feed.publisher;
-    if (politicalPattern.test(title + ' ' + publisher) || /\\b(president|prime minister|senator|congress|lawmakers|mp|minister|governor|mayor|trump|biden|ro khanna|andy burnham|xi jinping|narendra modi|emmanuel macron|vladimir putin|volodymyr zelensky|benjamin netanyahu)\\b/i.test(description)) {
+    if (politicalPattern.test(title + ' ' + publisher) || /\b(president|prime minister|senator|congress|lawmakers|mp|minister|governor|mayor|trump|biden|ro khanna|andy burnham|xi jinping|narendra modi|emmanuel macron|vladimir putin|volodymyr zelensky|benjamin netanyahu)\b/i.test(description)) {
       skipped.political++;
       continue;
     }
