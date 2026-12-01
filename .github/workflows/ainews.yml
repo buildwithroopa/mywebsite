@@ -6,11 +6,6 @@ on:
     # The generator skips runs before 6 a.m. and editions already published today.
     - cron: '17 13-16 * * *'
   workflow_dispatch:
-    # Temporary rerun with the final political filter.
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/ainews.yml'
 
 permissions:
   contents: write
