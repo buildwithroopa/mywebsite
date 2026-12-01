@@ -6,7 +6,7 @@ on:
     # The generator skips runs before 6 a.m. and editions already published today.
     - cron: '17 13-16 * * *'
   workflow_dispatch:
-    # Temporary rerun to apply the technical-only filter to today's edition.
+    # Temporary rerun after correcting the filter.
   push:
     branches: [main]
     paths:
