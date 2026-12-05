@@ -1,0 +1,400 @@
+{
+  "editionDate": "2026-12-05",
+  "timezone": "America/Los_Angeles",
+  "cutoff": "Morning edition",
+  "editionLabel": "Daily issue · RSS edition",
+  "lead": {
+    "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing - Reuters",
+    "status": "RSS report · Dec 4",
+    "publisher": "Reuters",
+    "summary": "",
+    "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+    "sources": [
+      {
+        "title": "Reuters · original report",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5"
+      }
+    ]
+  },
+  "critical": [
+    {
+      "title": "AI’s Other Opportunity and Risk: Connecting the Chips - Center for European Policy Analysis (CEPA)",
+      "status": "RSS report · Dec 4",
+      "publisher": "Center for European Policy Analysis (CEPA)",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Center for European Policy Analysis (CEPA) · original report",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSURna2NjdEpsb2ZEamhDcExCR3R4OGx4dHFRYXc3cXJoM0tTaWFTVnhVd3p4MFdfLXA3b0IyaUdFNDQ1T1ZQNldnNE5PVzFTc0FYcEx4NDFnZUN1QkNkal9Na0ZEQmcwLURNOG1udks0SHNEaE5PSGlKaHZfUmZjb1oyVQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "launches": [],
+  "research": [
+    {
+      "title": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - CNN",
+      "status": "RSS report · Dec 4",
+      "publisher": "CNN",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "CNN · original report",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXk0VDQwNU13dTl5Yzcya1lXczE2UDE2dGh2TEx0TGs4NmVVZmJpSnA0aGQ0aHBTNi1PRlZaOTNqbUVudzhsWFVNb2J6NzljVl91MlJPYk1KcVgyV3o0ZnVudzFPT3BYZk44VnpCWXZYNjJiY29xNldjSFN5VkNwY1dGcmtXQXc?oc=5"
+        }
+      ]
+    }
+  ],
+  "signals": [],
+  "briefs": [
+    {
+      "title": "The Neuron Academy - Dedicated Send - 12.05.26",
+      "status": "RSS report · Dec 5",
+      "publisher": "The Neuron",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/newsletter/the-neuron-academy-dedicated-send-12-05-26/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "status": "RSS report · Dec 5",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "status": "RSS report · Dec 5",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+        }
+      ]
+    },
+    {
+      "title": "SUO 2026: Validation of a Computational Histology Artificial Intelligence Prognostic Biomarker in BCG-Naive High-Grade NMIBC: The SWOG S1602 Randomized Trial - UroToday",
+      "status": "RSS report · Dec 4",
+      "publisher": "UroToday",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "UroToday · original report",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNU1p4LVJZOWpZalZxZkFBWjZ0MnUzNmdwVXVtMEhFb3kyRXJHWmVwRkZsM3FaNUxfVGJobFV3WjdrOGZzVzQwcnVGSGgtRkRpQTNFRnAyLUJPU29xbFhuMXlUMUtXaGZEYzVaOTNYV0ltS3dWODB6TmYydzBmQ0JEblE4ZG1XV1M2MkxWMFgzaXFSZGoyZ3dMZFBHTVFjSGdjLWVVRW5TM0s0SElDa1YzbEpZUk8xSVp5RXZsR2NFLVk2MXB2QWd2MVQybE1JRlJ4MTh4MnBKQktWcVNfRzRHYW5kMWcycmlaTXIwSXFxRDQ2Y0Y1d09NcHdCVjdmNDRkNjZOZ2lrTno4WDdMaGlsQnZtMnR2LXBXMmpHSUNzeVFfLThXY3F1Q3VXTkZxekF4N1NYcllHSlZFanoyRU5aa255Tlh3RFJzcDhMWjJaaVFDWUctQldCSjkydXY2MmxVZzVUbi1B?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "DOJ Applies Its Corporate Compliance Framework to “Super Intelligence”: What Companies and Government Contractors Should Know - Seyfarth Shaw LLP",
+      "status": "RSS report · Dec 4",
+      "publisher": "Seyfarth Shaw LLP",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Seyfarth Shaw LLP · original report",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWkgtRlNCVjdVNDBwTmtSNUp1ckZpQU1ESFF2NkpCOXAzY1R5WEUxTkdNSEsyRXc2ekYxc19qSG1WWkF5cmpmU0Y3RlMyUG9LNWVqQ01VZWIxSlFqMTRBOTRyZ20zYzlsSVJ1N09odHJhVWNSM081YWdDVEM3ejlwenlzRHdXenZoRm9GR2docGx2WlNfSEpvVkVvWjY3NWxDMnFCNkxNRTN6LW5NSGJpZVY4eWRyZHQ2WEV1ekNVTHJ3VHZvVTJMOGpONXlsNnhoYmQ3bVFjNlgwYnJDTnFnRjNCdWxfMmQ1T3BOSkRtbUg3c3dqZ2RzSlh3?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Book Talk | Silicon Empires: The US–China Struggle Over the Future of Artificial Intelligence - Quincy Institute for Responsible Statecraft",
+      "status": "RSS report · Dec 4",
+      "publisher": "Quincy Institute for Responsible Statecraft",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Quincy Institute for Responsible Statecraft · original report",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlY4dDhoR0JOZzB2c0dFMUNyUjR4UkRiU1JBZTdVSUgzSFpKdWpLUVdBUU0yVjlYSGRSLThuNGRiUl9kaWU4UlUtRGRaS05OcmU5b3B2QVRyMWVuSzVTaUZWd3RRTjhsLWFjQUsyZ1oyYmEtZGw4dkhoRExQZ2VaRUxlcjFkMElxM0FsbDJiSVV1VmdCM3RtelN3Qm53MG94MmlBRTJDMUNVZWFGTzJSU0NGT0NWcVhjZFdHSVJR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia’s Jensen Huang and America’s AI Supply Chain Paradox - Forbes",
+      "status": "RSS report · Dec 4",
+      "publisher": "Forbes",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Forbes · original report",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1o5ODU4Wm9pU2NabkRhOTNGazQtNnhuNG14eXVJWlBRaG03dU91aVZxRFZxN2x0dmVhVDRQai1BdE9vei1mVmhXUjdmQTFOeGhTWkVHQ0l4TDNBS29DYXkyXzF3RUVSb0ExSHFXVzNGb0NKcXZwaWlyOWZ0SXJWeEJQUkhwaXhtYUkyRGpkMzg0V0JvaWY1VHpKdVNFLXpuSWdMai11ODl0OU5jLXJ3Ui1waw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Beyond Traditional Financial PR: Communicating in the Age of Artificial Intelligence - FinanceX Magazine",
+      "status": "RSS report · Dec 4",
+      "publisher": "FinanceX Magazine",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "FinanceX Magazine · original report",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWtja0FkTlVhck5xYm9RRnlrQ2FqdmRHelM0N2hmOFpTNVB2bFhzNTBnZWNxY1puREFja196WHJpVFBKeEFpZkdPY3ZmNHlhQ0plVUlsYU91SXM4R0JUTWZCX2I4eWM2NjhXWTVaT0hZRjkxMkFpY0Q2TVY4aFhVZzlrMHo1dFIwcl9mcnV6WEJ2THFPZjQwMFdydlRlVXpzRU1RYnpOUVd1ODhUMThTYm5iNDBJRVI3MnhKc0RR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AWS IAM Previews SPIFFE Identities for AI Agents and Workloads - Unite.AI",
+      "status": "RSS report · Dec 4",
+      "publisher": "Unite.AI",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Unite.AI · original report",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUW1zTlNaSWdnRXJVN0JFLThCVHBoNnAyRVlYU2lmSE9fdl95eEJGdkRZVFR1U05sc0VoSGlpa25faE5Oby1NaldsLWZyc2JHSmpyUkFYclFGbVdOR01qcE9Xc3FjZ0psTWlSS2hfLW1ELVRkMkRqX1dvdXhjcmxvT3NOekdsa3FpcDFwZw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "RichmondCC gets green light to offer associate degree in artificial intelligence - Richmond Observer",
+      "status": "RSS report · Dec 4",
+      "publisher": "Richmond Observer",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Richmond Observer · original report",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLVJIQlhEVEpCSGhEZEtIMkZRTDUyWHNTNWRPRVlMYTM1WEJudlVlSlNZNDJHOGR0Skp2SlUybkU1UW9pVzJQOTg1TFBvU05DMFBRSC1mVFk0eFg1TmtZYWV3Q3NmRktDbnpyby10UTFPaUNHY3FrdERndnBJTjF1d0x3Yk02RXBkMkN4d18yd2UxWExoeUpaaFB3ekRCUUhUT1c2T3NXTEF1TDNERmNMWUNKM3YtWGVtUWVlS2s2WmNMYlc1bUo0?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Legal Personhood For AIs: Coming Soon to a State Near You - The New Atlantis",
+      "status": "RSS report · Dec 4",
+      "publisher": "The New Atlantis",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The New Atlantis · original report",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XTkNWbjFPZmduLS1OTXNjRWlsQUxqb19TekVKcmpmbUUxeVpMZ0QybDVla0NMMFg3OGVoeXZBRm1ZMUtFc2cyRTAwSS1lelMtdGNyRWtuMk9tWERqbjBlT2VOZC1PTDl0U2ZTY2VTNlJjb2ZmY2tV?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Naver, Kakao gear up for AI agent battle with home-field advantage - KED Global",
+      "status": "RSS report · Dec 4",
+      "publisher": "KED Global",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "KED Global · original report",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BR2M4MmlmMzVVSjczVmMtMFExcmw1eWlhOWZiWnZwcDZWN05BOXlQWXJoYjBFMUN6bkxNdy12YkRYQVRNMHhqOXcwQjV0NS1CY243cVpVNy1ZT0hpSFhsYU1zTVJQVEVjbWhKRFBxakhRM0ZBUU5yQ29Ya2JKZFE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Cloud Security Alliance: Pre-approve containment rights for defensive AI agents - AI News",
+      "status": "RSS report · Dec 4",
+      "publisher": "AI News",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "AI News · original report",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN2N6Uk1qRGdBaFpvczh3U1hHRW9Ra2Nwb091WWZ2NEpLaS0xaEJUdUczQUlhbEtKU0hKLWw1T2dma1Bid0ZXOVFGNTVNZDBRU0pRQ0U0YlE5dW1UX21BYWxKMU84azZOajlsWVlnRWtjU0NBZkdEZ3J3NEdvT2lrai1uUnNKUzlyWi1UNlJFTnY0ZEtJQVRjY25yLWJoMFdkY2FqR3Fnb3U5SXNiVUxNMlNkY010aHZ6bU44RktGNlRyVERGNWRB?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "What Banks Need Before AI Agents Can Move Money - Security Magazine",
+      "status": "RSS report · Dec 4",
+      "publisher": "Security Magazine",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Security Magazine · original report",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQk1ucmJrX3NTT3Rwb2Q2eVkxU08zVEs1NG8zV1VabFZkSTQxalBQcmtwVGVfblhiM2JxYnJXVnpVTVFsOVBKMjZuSGJpdG5HUjJwNXBGVVlKZEY1V2lCVHkwT0pJYzAwU21MaGpjUWdITXFOVUVrODhGUE5YVThxb2ptWnZFemxhRkMxU3EwMmV1SDVUZ3dxdjlPRTllMTV4VlhPUGUyR0tfeDRfWXJkSjBVOGozdw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI in healthcare: Lessons from El Salvador's DoctorSV tool - World Economic Forum",
+      "status": "RSS report · Dec 4",
+      "publisher": "World Economic Forum",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "World Economic Forum · original report",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObzZrVS1PQmN3d3kzdUdkaF8zVkNZZ242VlNhY3hkQUJfV0dQQWtxRmpKOGU5VXU4SDEyMUxfd21TUy15V2doSldIS1JGN0ZNYTh0NllSbi01VnRLQUpMeVpTTDc0QndUZ2JtSzJTcVRfQUQ2WU9TSS1Zc3VsNmhyTVJSQ1VCOXkyUVBNcUVWSnRCZUJLcmhrWkl5Q0dHU1dITmxiT1c4aGVyQ0dGRDBJ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Jensen Huang scandal puts US-China AI relations in focus - NBC Bay Area",
+      "status": "RSS report · Dec 4",
+      "publisher": "NBC Bay Area",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "NBC Bay Area · original report",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1JoTUR0ZzZhRFhsQUhVYkkwS2xOX0dPblg1dmRVMmdVQjZMQ2xSdjFTazc1dGNZRDRFVTR0VG9WdXU4bkM1MmVVcVVocVdOWVVpRE5TUzR6OWRRbDhnbHNieXhxN2NZUjZhRjNLdUZ2V1ZZa1dwMGFiN3pjaWp0TEJobGd2VU1nY1k3WmxtenVEX0nSAZsBQVVfeXFMTUpoU0FjOFoyb0hCREpIWjlRXzU5Tjk2VUdPRFI1T0lHX3BMNktiemM0SFphMWltM1k4eF9lQzlueXpLV2hIT2dfX0Z5cGhNeFZhZHdSQTNDc2oyaGU2ZXk2Sy1ZdU1PVkpCZ21fYVlWcElJd1BSUC1sOFJ5MV9Nek1INkF1eG5waFBZOExja0VhS3BWdzktWjlqVlk?oc=5"
+        }
+      ]
+    }
+  ],
+  "giggles": [],
+  "giggleMemes": [
+    {
+      "image": "/images/ainews-giggle-2026-12-05-1.svg",
+      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
+      "topic": "AI workflows",
+      "title": "“OpenAI denies Martin Shkreli's” looked like one click. The checklist disagreed.",
+      "lesson": "Break a broad request into steps you can review."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-05-2.svg",
+      "alt": "A robot presents a server rack to a very unimpressed electricity meter.",
+      "topic": "Compute costs",
+      "title": "“Why the U.S. wants” invited the power meter to the meeting.",
+      "lesson": "Track energy and infrastructure alongside model performance."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-05-3.svg",
+      "alt": "A cheerful robot sends a chat bubble through a door marked VENDOR, while a tiny checklist asks who else can see it.",
+      "topic": "Data boundaries",
+      "title": "“China-linked hackers likely breached” asked who else could read the prompt.",
+      "lesson": "Check which providers receive prompts and how long they keep them."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-05-4.svg",
+      "alt": "A robot reaches toward a button while a small approval light stays red.",
+      "topic": "Human review",
+      "title": "“New York DFS Launches” reached the button. A human kept the final click.",
+      "lesson": "Give an agent only the access needed for its task."
+    }
+  ],
+  "incidents": [],
+  "oneIdea": {
+    "title": "Today’s lead: New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing - Reuters",
+    "summary": "",
+    "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
+    "sources": [
+      {
+        "title": "Reuters · original report",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5"
+      }
+    ]
+  },
+  "takeaways": [
+    {
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/"
+        }
+      ]
+    },
+    {
+      "title": "SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs - www.saastr.com",
+      "summary": "",
+      "sources": [
+        {
+          "title": "www.saastr.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeW1tZG0wVWhMR0xXdHoyZVZPRllycTVXWjJOUlJCNmZtcHpDN3hTYUZVYVN6aGdNRXZJQVptTnN2Ry16YlJ4MzU0VlhZamZzQ0pMODZmb0lmTkZHQjl6VGVaNnRjWnZTUnFFcUJodVktU1dnaWM0SEg5QmkyU0FQX0JiVmpXYnJMQnZRTUx0a3QxOElKWl93c2Q4aDQ5amQzNk1MaHhpSDI2dTBrQjRMOXpXYWZYZWZqd3ZVMnNyaXoyQnNqTTJDRktSMnRWUTg?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+        }
+      ]
+    },
+    {
+      "title": "Amazon bets on trust to get businesses using AI agents - Tech Xplore",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Tech Xplore · original report",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95aWpKbC1QTklKcVI0Rl9KM3V4OGRxWTg1UEVKR0UwWWhIV2JPMF91NzJGVFBJTDRTMGotNWFEMlM4VlhENDVYTy1LTy1ucHI4cmV2Q3ZRUjYtT1VfOXVUcXlJWl9nU0xERmNwdnFYR0syek5VbkZJ?oc=5"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "priority": "Read today",
+      "title": "Check the source behind: Why Israel Matters in America’s Artificial Intelligence Competition with China - Middle East Forum",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "Middle East Forum · original report",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: How to train your robot, with Odyssey CEO Oliver Cameron",
+      "context": "We have a fun episode of Decoder today: a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "title": "RSS feeds and source verification",
+    "body": "An RSS feed is a publisher’s machine-readable list of recent articles. It helps collect headlines in one place, but a feed excerpt is not independent verification and may omit important context.",
+    "tryThis": "Pick one item in this edition. Compare its feed excerpt with the linked article, note what context is missing, and look for a primary source before sharing a strong claim."
+  },
+  "notes": [
+    "Compiled from public RSS feeds. Feed excerpts are publisher-supplied and have not been independently verified; open the linked original before relying on a claim.",
+    "This is a curated scan of the feeds listed in the generator, not an exhaustive index of all AI coverage. Items are limited to dated posts from the last 72 hours; links already used in earlier editions are skipped.",
+    "Some configured feeds were unavailable at generation time; coverage may be thinner than usual."
+  ]
+}
