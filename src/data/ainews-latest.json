@@ -74,19 +74,6 @@
       ]
     },
     {
-      "title": "The Neuron Academy - Dedicated Send - 12.05.26",
-      "status": "RSS report · Dec 5",
-      "publisher": "The Neuron",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Neuron · original report",
-          "url": "https://www.theneuron.ai/newsletter/the-neuron-academy-dedicated-send-12-05-26/"
-        }
-      ]
-    },
-    {
       "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
       "status": "RSS report · Dec 5",
       "publisher": "The Decoder",
@@ -96,6 +83,19 @@
         {
           "title": "The Decoder · original report",
           "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+        }
+      ]
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "status": "RSS report · Dec 5",
+      "publisher": "OpenAI",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "OpenAI · original report",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         }
       ]
     },
@@ -161,32 +161,6 @@
         {
           "title": "The New Atlantis · original report",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XTkNWbjFPZmduLS1OTXNjRWlsQUxqb19TekVKcmpmbUUxeVpMZ0QybDVla0NMMFg3OGVoeXZBRm1ZMUtFc2cyRTAwSS1lelMtdGNyRWtuMk9tWERqbjBlT2VOZC1PTDl0U2ZTY2VTNlJjb2ZmY2tV?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "The Rise of AI Agents in Govt Raises New Questions About Citizens’ Rights - The Sociable",
-      "status": "RSS report · Dec 4",
-      "publisher": "The Sociable",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Sociable · original report",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVXkyZDBLZ093YXlXbjE2eDVwMV9KbDhrTERnQk10QVZsVkV0YmtsTHNOQnJUdnhTcndrZXh4VDZ1TERlTWNTVkRMUURHb0J0RDNLX3R0R2JSUHloU3d5TFU5eFhVTjVkVTl3SmU3RzNhQTl5ejd2ZHR2ZllQZ213SnFQekphdHJqMUZpSkRrbUpuZw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Naver, Kakao gear up for AI agent battle with home-field advantage - KED Global",
-      "status": "RSS report · Dec 4",
-      "publisher": "KED Global",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "KED Global · original report",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BR2M4MmlmMzVVSjczVmMtMFExcmw1eWlhOWZiWnZwcDZWN05BOXlQWXJoYjBFMUN6bkxNdy12YkRYQVRNMHhqOXcwQjV0NS1CY243cVpVNy1ZT0hpSFhsYU1zTVJQVEVjbWhKRFBxakhRM0ZBUU5yQ29Ya2JKZFE?oc=5"
         }
       ]
     }
