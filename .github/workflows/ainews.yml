@@ -2,11 +2,13 @@ name: Publish Daily AI News
 
 on:
   schedule:
-    # GitHub schedules use UTC. These windows cover 6:00 through 8:45 Pacific
-    # in both standard time and daylight time; the job checks local time.
-    - cron: '0 13-14 * * *'
-    - cron: '*/15 13-16 * * *'
+    # Schedule timezone is Pacific. Run at 6:00 a.m. and retry every 15 minutes through 8:45 a.m.
+    - cron: '0 6 * * *'
+    - cron: '*/15 6-8 * * *'
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
