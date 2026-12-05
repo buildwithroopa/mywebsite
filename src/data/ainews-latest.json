@@ -22,19 +22,6 @@
   "signals": [],
   "briefs": [
     {
-      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-      "status": "RSS report · Dec 5",
-      "publisher": "The Decoder",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
-        }
-      ]
-    },
-    {
       "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents - Yahoo! Finance Canada",
       "status": "RSS report · Dec 5",
       "publisher": "Yahoo! Finance Canada",
@@ -113,15 +100,19 @@
       ]
     },
     {
-      "title": "New York DFS Launches Inquiry into Consumer-Facing Agentic AI in Financial Services - FF News",
+      "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies - The New York Times",
       "status": "RSS report · Dec 4",
-      "publisher": "FF News",
+      "publisher": "The New York Times",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "FF News · original report",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT05MdVB5OFVkWjJnWG1zTGlsNnhBSFFwcTRqY0hvUzBtMUQ3TEVDcXBpdWhuT2x4SnFXaVEyVGt5a3BWRVU0eDF2ZGNLT2hXQkt5SkRzdTNNZkxPRzhJTGp4ZUFwM0VHd19YRTg2SWtxNHNja2NscUZXRVc2UFhTUGtxM0IxTTZpanJHV1ZOQ1J6bGJMR0I1azNQdl9aaUZ0WkxYeDZXZGpGdlVUS252ZVYwRQ?oc=5"
+          "title": "The New York Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVhFc3pYa2VIbFBTbEZDcm14dzBjZC1haDBGMGZpLWZnWkN3dFBDc21Vb1p4aEJnUlZ2T19LUnVXd2JCVm92N1FIdFFGMS10S1RkVmxzdHZycHNSY1VqdDVwT1l4T2V3SXpLa1RuZWJaOU9ZRm5aaUxmNjRVaG1aZzdHTWU?oc=5"
+        },
+        {
+          "title": "Anadolu Ajansı · related coverage",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUgwWWFsMlJSSnZfRThaVTZRUXRISWlnOFktekxueG9nOWN2X09LMWtuZ1VjSFJDV2NYZmR6RXVJOUpxdVhudUhZcUgyXzMweldoWmxkMHZCalN3YTZSTWJ3ZUNaU0tCTzRfaFNLNjV0Qks3dmlhVk9tN1JnMi1PU0Y5UnVsbVc5TDNHaGF5SnRnbmNrOEl4NmFyOE9HQ283d2Q0SHhsWVlkaU9iUjhyb25Ja19yVG5YX3g5QTR6V0REek5GM2tiUVpFWnZiZ1lOUTFyU01lN3lFQVJJ?oc=5"
         }
       ]
     },
@@ -135,32 +126,6 @@
         {
           "title": "Unite.AI · original report",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUW1zTlNaSWdnRXJVN0JFLThCVHBoNnAyRVlYU2lmSE9fdl95eEJGdkRZVFR1U05sc0VoSGlpa25faE5Oby1NaldsLWZyc2JHSmpyUkFYclFGbVdOR01qcE9Xc3FjZ0psTWlSS2hfLW1ELVRkMkRqX1dvdXhjcmxvT3NOekdsa3FpcDFwZw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "RichmondCC gets green light to offer associate degree in artificial intelligence - Richmond Observer",
-      "status": "RSS report · Dec 4",
-      "publisher": "Richmond Observer",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Richmond Observer · original report",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLVJIQlhEVEpCSGhEZEtIMkZRTDUyWHNTNWRPRVlMYTM1WEJudlVlSlNZNDJHOGR0Skp2SlUybkU1UW9pVzJQOTg1TFBvU05DMFBRSC1mVFk0eFg1TmtZYWV3Q3NmRktDbnpyby10UTFPaUNHY3FrdERndnBJTjF1d0x3Yk02RXBkMkN4d18yd2UxWExoeUpaaFB3ekRCUUhUT1c2T3NXTEF1TDNERmNMWUNKM3YtWGVtUWVlS2s2WmNMYlc1bUo0?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Legal Personhood For AIs: Coming Soon to a State Near You - The New Atlantis",
-      "status": "RSS report · Dec 4",
-      "publisher": "The New Atlantis",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The New Atlantis · original report",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XTkNWbjFPZmduLS1OTXNjRWlsQUxqb19TekVKcmpmbUUxeVpMZ0QybDVla0NMMFg3OGVoeXZBRm1ZMUtFc2cyRTAwSS1lelMtdGNyRWtuMk9tWERqbjBlT2VOZC1PTDl0U2ZTY2VTNlJjb2ZmY2tV?oc=5"
         }
       ]
     }
@@ -190,10 +155,10 @@
     },
     {
       "image": "/images/ainews-giggle-2026-12-05-4.svg",
-      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
-      "topic": "Vendor access",
-      "title": "“China-linked hackers likely breached” asked who else could read the prompt.",
-      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
+      "alt": "A robot reaches toward a button while a small approval light stays red.",
+      "topic": "Human review",
+      "title": "“Minimax M4 ties Kimi” reached the button. A human kept the final click.",
+      "lesson": "Give an agent only the access needed for its task."
     }
   ],
   "incidents": [
