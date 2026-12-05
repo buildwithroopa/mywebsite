@@ -279,12 +279,12 @@ const items = [];
 const skipped = { title: 0, url: 0, date: 0, old: 0, repeated: 0, promotional: 0, political: 0, financial: 0 };
 const marketNoisePattern = /\b(stock market|stocks?|share prices?|shares|market wrap|market risks?|market rally|market crash|gdp|economy|economic growth|ai boom|portfolios?|etfs?|investors?|trading|housing surge)\b/i;
 const technicalSignalPattern = /\b(chips?|gpus?|semiconductors?|servers?|data cent(?:er|re)s?|models?|llms?|agents?|robots?|neural|compute|research|launch(?:es|ed)?|security|software|apis?|benchmarks?|datasets?|tools?|products?|training|inference|architecture|algorithms?|cloud)\b/i;
-const stockStoryPattern = /\b(stocks?|stock market|shares|share prices?|investors?|billionaire|etf|trading|rally|portfolio|wall street|treasury yields|valuation|market soar)\b/i;
+const stockStoryPattern = /stocks?|stock market|shares|share prices?|investors?|billionaire|etf|trading|rally|portfolio|wall street|treasury yields|valuation|market soar|earnings|quarterly results|shareholder|market cap|price target/i;
 const concreteTechnicalEventPattern = /\b(launch(?:es|ed)?|release[sd]?|unveil(?:s|ed)?|introduc(?:es|ed)|research|study|benchmark|product|software|integration|api|platform|service|fund(?:s|ing)?|rais(?:es|ed) \$|announc(?:es|ed)|ships?|tool|model|inference|architecture|dataset)\b/i;
 const headlineNoise = new Set([
   'the','and','for','from','with','that','this','into','after','over','under','via','its','their','they','how','what','why','who','when','where','are','was','were','be','is','not','but','an','of','on','at','to','in','as','by','a','new','more','less','about','says','said','according','reported','reportedly','report','news','latest','update','updates','release','announces','announced','announcement','first','major','just','artificial','intelligence','ai'
 ]);
-const politicalPattern = /politic|politician|president|prime minister|senator|senate|congress|lawmakers|white house|parliament|minister|governor|mayor|sheriff|attorney general|democrat|republican|election|campaign|government|federal|state government|public servants|capitol hill|testimony|export policy|export control|export restriction|chip curb|trade war|sanction|tariff|legislation|bill would|executive order|regulation|policy|department of justice|doj|formal.{0,30}probe|eu probe|european union|eu and |us[–-]china|us china|geopolitic|pentagon|military|armed forces|national security|foreign affairs|copyright law|court rule|lawsuit|law suit|legal agenda|rule of law|judge|trump|biden|xi jinping|narendra modi|emmanuel macron|vladimir putin|volodymyr zelensky|benjamin netanyahu|blacklist|scandal.{0,30}us china|jensen huang.{0,50}(?:america|us|china|capitol)|america.{0,30}ai supply chain/i;
+const politicalPattern = /politic|politician|president|prime minister|senator|senate|congress|lawmakers|white house|parliament|minister|governor|mayor|sheriff|attorney general|democrat|republican|election|campaign|government|federal|state government|public servants|capitol hill|testimony|export policy|export control|export restriction|chip curb|trade war|sanction|tariff|legislation|bill would|executive order|regulat|house to examine|policy|department of justice|doj|formal.{0,30}probe|eu probe|european union|eu and |us[–-]china|us china|geopolitic|pentagon|military|armed forces|national security|foreign affairs|copyright law|court rule|lawsuit|law suit|legal agenda|rule of law|judge|trump|biden|xi jinping|narendra modi|emmanuel macron|vladimir putin|volodymyr zelensky|benjamin netanyahu|blacklist|scandal.{0,30}us china|jensen huang.{0,50}(?:america|us|china|capitol)|america.{0,30}ai supply chain|transform society/i;
 function storylineTokens(item) {
   const headline = item.title.toLowerCase()
     .replace(/\$?\d+(?:\.\d+)?\s*(?:b|bn|billion)\b/g, ' dealamount ')
@@ -331,7 +331,7 @@ for (const result of fetched) {
       skipped.financial++;
       continue;
     }
-    if (/\b(ein presswire|pr newswire|business wire|globe newswire|accesswire|press release)\b/i.test(publisher + ' ' + title)) {
+    if (/\b(ein presswire|pr newswire|business wire|globe newswire|accesswire|press release|newsletter|dedicated send|book talk|webinar|conference|opinion|commentary|op.ed|the neuron academy)\b/i.test(publisher + ' ' + title)) {
       skipped.promotional++;
       continue;
     }
