@@ -1,10 +1,10 @@
 {
-  "editionDate": "2026-12-05",
+  "editionDate": "2026-12-06",
   "timezone": "America/Los_Angeles",
   "cutoff": "Morning edition",
   "editionLabel": "Daily issue · RSS edition",
   "lead": {
-    "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+    "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
     "status": "RSS report · Dec 5",
     "publisher": "MarkTechPost",
     "summary": "",
@@ -12,129 +12,183 @@
     "sources": [
       {
         "title": "MarkTechPost · original report",
-        "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"
+        "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
       }
     ]
   },
   "critical": [],
-  "launches": [],
-  "research": [],
-  "signals": [],
-  "briefs": [
+  "launches": [
     {
-      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "status": "RSS report · Dec 5",
-      "publisher": "The Decoder",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
-        }
-      ]
-    },
-    {
-      "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents - Yahoo! Finance Canada",
-      "status": "RSS report · Dec 5",
-      "publisher": "Yahoo! Finance Canada",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Yahoo! Finance Canada · original report",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTGFuMHRaOHNUUTFJSnBDaUVwdlVqbnd0aWIxUkZraDhUbFVLWTRoTVV5TWFpNWtheS1WZjZleEcxdENFWm9zSkItWlFVZ0REQ295X1NRVnI3SlRKOHprVTdKamNzS0dWV2I1R1JKSnQxOFRsXzh6WmdiaFBScEwyRDZiWQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Amazon bets on trust to get businesses using AI agents - Tech Xplore",
-      "status": "RSS report · Dec 5",
-      "publisher": "Tech Xplore",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Tech Xplore · original report",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95aWpKbC1QTklKcVI0Rl9KM3V4OGRxWTg1UEVKR0UwWWhIV2JPMF91NzJGVFBJTDRTMGotNWFEMlM4VlhENDVYTy1LTy1ucHI4cmV2Q3ZRUjYtT1VfOXVUcXlJWl9nU0xERmNwdnFYR0syek5VbkZJ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Beyond Traditional Financial PR: Communicating in the Age of Artificial Intelligence - FinanceX Magazine",
-      "status": "RSS report · Dec 5",
-      "publisher": "FinanceX Magazine",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "FinanceX Magazine · original report",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWtja0FkTlVhck5xYm9RRnlrQ2FqdmRHelM0N2hmOFpTNVB2bFhzNTBnZWNxY1puREFja196WHJpVFBKeEFpZkdPY3ZmNHlhQ0plVUlsYU91SXM4R0JUTWZCX2I4eWM2NjhXWTVaT0hZRjkxMkFpY0Q2TVY4aFhVZzlrMHo1dFIwcl9mcnV6WEJ2THFPZjQwMFdydlRlVXpzRU1RYnpOUVd1ODhUMThTYm5iNDBJRVI3MnhKc0RR?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-      "status": "RSS report · Dec 5",
-      "publisher": "The Decoder",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-      "status": "RSS report · Dec 5",
-      "publisher": "The Decoder",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
-        }
-      ]
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "status": "RSS report · Dec 5",
-      "publisher": "OpenAI",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "publisher": "TechCrunch AI",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "OpenAI · original report",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
         }
       ]
-    },
+    }
+  ],
+  "research": [
     {
-      "title": "SUO 2026: Validation of a Computational Histology Artificial Intelligence Prognostic Biomarker in BCG-Naive High-Grade NMIBC: The SWOG S1602 Randomized Trial - UroToday",
-      "status": "RSS report · Dec 4",
-      "publisher": "UroToday",
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "status": "RSS report · Dec 6",
+      "publisher": "The Decoder",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "UroToday · original report",
-          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNU1p4LVJZOWpZalZxZkFBWjZ0MnUzNmdwVXVtMEhFb3kyRXJHWmVwRkZsM3FaNUxfVGJobFV3WjdrOGZzVzQwcnVGSGgtRkRpQTNFRnAyLUJPU29xbFhuMXlUMUtXaGZEYzVaOTNYV0ltS3dWODB6TmYydzBmQ0JEblE4ZG1XV1M2MkxWMFgzaXFSZGoyZ3dMZFBHTVFjSGdjLWVVRW5TM0s0SElDa1YzbEpZUk8xSVp5RXZsR2NFLVk2MXB2QWd2MVQybE1JRlJ4MTh4MnBKQktWcVNfRzRHYW5kMWcycmlaTXIwSXFxRDQ2Y0Y1d09NcHdCVjdmNDRkNjZOZ2lrTno4WDdMaGlsQnZtMnR2LXBXMmpHSUNzeVFfLThXY3F1Q3VXTkZxekF4N1NYcllHSlZFanoyRU5aa255Tlh3RFJzcDhMWjJaaVFDWUctQldCSjkydXY2MmxVZzVUbi1B?oc=5"
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+        }
+      ]
+    }
+  ],
+  "signals": [],
+  "briefs": [
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "status": "RSS report · Dec 5",
+      "publisher": "The Verge · AI",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
         }
       ]
     },
     {
-      "title": "Naver, Kakao gear up for AI agent battle with home-field advantage - KED Global",
-      "status": "RSS report · Dec 4",
-      "publisher": "KED Global",
+      "title": "Freehand gives AI agents more autonomy at lower cost - KarloBag.eu",
+      "status": "RSS report · Dec 5",
+      "publisher": "KarloBag.eu",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "KED Global · original report",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BR2M4MmlmMzVVSjczVmMtMFExcmw1eWlhOWZiWnZwcDZWN05BOXlQWXJoYjBFMUN6bkxNdy12YkRYQVRNMHhqOXcwQjV0NS1CY243cVpVNy1ZT0hpSFhsYU1zTVJQVEVjbWhKRFBxakhRM0ZBUU5yQ29Ya2JKZFE?oc=5"
+          "title": "KarloBag.eu · original report",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2Z6QV90NjM2M2o3bnFYeUFtTDRNLWpoUEtxVGQ4TjRlNy1UTWZTenA5dTBzX21BZk1FZ3JYUENNeDhFZERreHNxdWNVcDJQZVU5RlIwdFdRRzBDelpjeUZvQ3AzaHZZNGNPYWRwQ0huWFhTdXpTVGhWRkpKNHFheF93YlE4dlJYSExtc1FMcEtRLTF2WmxoaGJvV01nRHZ3NFY0QmNZNFpqLTdpTFo5dHRseWl0VWRja0ExQWlB?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs - saastr.com",
+      "status": "RSS report · Dec 5",
+      "publisher": "saastr.com",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "saastr.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeW1tZG0wVWhMR0xXdHoyZVZPRllycTVXWjJOUlJCNmZtcHpDN3hTYUZVYVN6aGdNRXZJQVptTnN2Ry16YlJ4MzU0VlhZamZzQ0pMODZmb0lmTkZHQjl6VGVaNnRjWnZTUnFFcUJodVktU1dnaWM0SEg5QmkyU0FQX0JiVmpXYnJMQnZRTUx0a3QxOElKWl93c2Q4aDQ5amQzNk1MaHhpSDI2dTBrQjRMOXpXYWZYZWZqd3ZVMnNyaXoyQnNqTTJDRktSMnRWUTg?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Olive Free Library adapts to artificial intelligence - Daily Freeman",
+      "status": "RSS report · Dec 5",
+      "publisher": "Daily Freeman",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Daily Freeman · original report",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcEFGYjNIREhlMWItOWpfd0tmOC0wQXJ5dk43OGxHMjlYOVp2M01JSGN5bzgxZHBXOWZoTDkzanBHZzVIanl2aWlGdHVCMUx4eE1sTjkxZnBvd0Niclk0S2NOZThRZVFuQkNENk9pdXE4TWcxR0tSVUdXS0xVNXJPcWdCT0h0alBwdGd1cXFWQUEtc3J1YXREaQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "status": "RSS report · Dec 5",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+        }
+      ]
+    },
+    {
+      "title": "AI and the Promise of Organized Knowledge - Issues in Science and Technology",
+      "status": "RSS report · Dec 5",
+      "publisher": "Issues in Science and Technology",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Issues in Science and Technology · original report",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBX0hZdUdDVlFRWnBka3BncVZfM29NNkhEN0JrMTVoOXFnZXRQTVdBY1NVMl8za051cmdRRnJocDJ1dW9NRkRVcGNBUjA1c0pzUFY0NS1FMkhCMGZ2VzFnUE9iQWlwbW92a3psMU9fLXhMQWFjaWo4MDRBQkFBQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Artificial intelligence fears cannot be ignored - Taipei Times",
+      "status": "RSS report · Dec 5",
+      "publisher": "Taipei Times",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Taipei Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nWi1mX25tcFQwMjkwbFI3U0t5Qlh1OTlyWHloZkZOSHRfRURPb2dvdmI3TmxOdEhYVE9GQnNkSkZhb2YwcFlrSktYRmdyZ0dub19hOURLRlRqRUEzLXg1VzlBVGpEdm0zSFFsSkRicWZLNnJveVM4dXByM1ZKQkk?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "What If AI Stood For Authentic Intelligence? Teachers Show Us The Way - Forbes",
+      "status": "RSS report · Dec 5",
+      "publisher": "Forbes",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Forbes · original report",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOajJNQTJoSnJ4WkloaEh5bHJpa0ZkV0JTNzFCYnpBNC05T2ZoVEpDV1NNVzduSGd0ZnZZQ19VY1Npa0ppMzdtdHIzNEdKN1BiU2djY2tqTi1BakxhZElfbFJiMWlkOXo3eWE5ZVZyZWIwcVg0a3FPYmhWT2F5Z0ZkLVV5Q3ZZTVl4aHBQQUFxTTJKQXltR2ZOR3NibnJMdTVVOHRmUzVtZlZmWkJUQV9JeXp5OWs1QWZVdlRBX3lMR0kycGhIUmlF?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Why Israel Matters in America’s Artificial Intelligence Competition with China - Middle East Forum",
+      "status": "RSS report · Dec 5",
+      "publisher": "Middle East Forum",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Middle East Forum · original report",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "status": "RSS report · Dec 5",
+      "publisher": "The Verge · AI",
+      "summary": "We have a fun episode of Decoder today: a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        }
+      ]
+    },
+    {
+      "title": "Cloud 2.0 builds AI primitives as agents become developers - SiliconANGLE",
+      "status": "RSS report · Dec 5",
+      "publisher": "SiliconANGLE",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "SiliconANGLE · original report",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOU9ILVpjcmp1X2hHcGFQVEZNRFRxcmt4N2JPUFpnMDBYdFZ3dmhoeWdLUDBCM3RYQWdjTEdVcXZJNzhtdl9YLUhfa0lBa1RONTJMekZfZjhMbGFrTUJ6OGNrbFBTODM3Q1FuZ0huMzN2Qlp5Vl9MQll3SjQza3JkQkNYSkJYZ0ZNTGdCa3hBUUdDa2VBZ3JyV0hpQl9lV3FpMHAxQw?oc=5"
         }
       ]
     }
@@ -142,98 +196,84 @@
   "giggles": [],
   "giggleMemes": [
     {
-      "image": "/images/ainews-giggle-2026-12-05-1.svg",
-      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
-      "topic": "AI workflows",
-      "title": "“Why Israel Matters in” looked like one click. The checklist disagreed.",
-      "lesson": "Break a broad request into steps you can review."
-    },
-    {
-      "image": "/images/ainews-giggle-2026-12-05-2.svg",
-      "alt": "A robot reaches toward a button while a small approval light stays red.",
-      "topic": "Human review",
-      "title": "“SaaStr AI App of” reached the button. A human kept the final click.",
-      "lesson": "Give an agent only the access needed for its task."
-    },
-    {
-      "image": "/images/ainews-giggle-2026-12-05-3.svg",
-      "alt": "A small robot stands beside a comically large server rack and an electricity meter.",
-      "topic": "AI infrastructure",
-      "title": "“Why the U.S. wants” invited the power meter to the meeting.",
-      "lesson": "Compute plans also depend on power, permits, and financing."
-    },
-    {
-      "image": "/images/ainews-giggle-2026-12-05-4.svg",
+      "image": "/images/ainews-giggle-2026-12-06-1.svg",
       "alt": "A smiling robot sits in front of a laptop surrounded by a few oversized browser tabs.",
       "topic": "Agent testing",
-      "title": "“How to train your” looked like one click. The checklist disagreed.",
+      "title": "“An OpenAI model could” looked like one click. The checklist disagreed.",
       "lesson": "Try a workflow end to end before handing it to an agent."
-    }
-  ],
-  "incidents": [
+    },
     {
-      "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-      "status": "RSS report · Dec 5",
-      "publisher": "The Decoder",
-      "summary": "",
-      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
-      "sources": [
-        {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
-        }
-      ]
+      "image": "/images/ainews-giggle-2026-12-06-2.svg",
+      "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
+      "topic": "AI agents",
+      "title": "“How one month with” reached the button. A human kept the final click.",
+      "lesson": "Keep a person in the loop for purchases and other consequential actions."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-06-3.svg",
+      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
+      "topic": "Vendor access",
+      "title": "“Chinese companies spend billions” asked who else could read the prompt.",
+      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-06-4.svg",
+      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
+      "topic": "AI workflows",
+      "title": "“Artificial Intelligence Companions, Loneliness,” looked like one click. The checklist disagreed.",
+      "lesson": "Break a broad request into steps you can review."
     }
   ],
+  "incidents": [],
   "oneIdea": {
-    "title": "Today’s lead: Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+    "title": "Today’s lead: Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
     "summary": "",
     "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
     "sources": [
       {
         "title": "MarkTechPost · original report",
-        "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"
+        "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
       }
     ]
   },
   "takeaways": [
     {
-      "title": "How AI Agents Are Making Smaller Businesses More Attractive Targets for Cybercrime - Cybersecurity Insiders",
+      "title": "US European Command Deploys More Than 1,000 AI Agents - The Defense Post",
       "summary": "",
       "sources": [
         {
-          "title": "Cybersecurity Insiders · original report",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0xMeGYtVmdmdjZaM1lZQm82dE9kZndnV1FmaVduRlJ0bWNVeHp0SGZlOW9KR2ZidHc5WTlpcGRxSDQyUVZBcDZ4M21HQnJ3RjBqUl9wdnV1UGpxaUhsWlo2WEhFR2M2X21UZFN4Skx3MWRKOVY2WDlQSmFJaDRTLXAycHM4cDEzTWMweDNmZFZFY1A2a0k5OHdVT0ZfNnZWSWhMVUNIT19aamdhcjZBaWxTVlloOHBTWDkxMjFNTQ?oc=5"
+          "title": "The Defense Post · original report",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVm9CR3pqSVRFRk9qNHR4OGZPdnk2VXdwYzc5NWgtTFlIZTNGSVhoWHVSaEdWQWQyWWhHTmJuWkpqMXFOYmR4c1lfTTdObGlsdm8tc25WSjZtc00tZ040MVl4VTlYSHJ6LU5ZMVlVb3d5cHIzbUsxbGkyaS1oeUFiWEpGNmtnVElUN3FlTHZqdy16VjFQQmfSAZsBQVVfeXFMTllsdjJRMU42dmFHTkhSVF96QXVZOGtubFkwc2xWV0RBUlY0cVNxTFJaM3RiN2RQTnJrdFlXLUpWVllCMGxfNDBlbG9TNzlKRkJsdUZ4YkZjeExBMmNNcWNZbmsyYXZOeGQ4eEpyTW5HQXFXQjgyVVZ4MHNiRTFQLUNOeVlHdTFtcmpUMkQ4Z0NqMWdRZ1FSa3BIOU0?oc=5"
         }
       ]
     },
     {
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "title": "Huge tungsten belt could double China’s reserves vital to AI chips and weapons - South China Morning Post",
+      "summary": "",
       "sources": [
         {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+          "title": "South China Morning Post · original report",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaWJkMWkyWFhfMV95bTRxLUJpUkxxMDJva3NGZEZJN1RQUm9GREYxcGliN2RNMXMwQUdXTUZsbVJ3SUdsMVFveFJRaXNBWjhuS0RjeVFwNndjSk9IRG9LbzVIR0xYNi1jR0JzSDIwNFI3eldSN2VqNlBFZ3NadWlBUlFqYkxROXJ1RDlUaG40cEJWQVlvVjNfd3MtVktFM2dHdEw5UGdjNXc0WmZqSUtEb3huYnJodkRVQW96MWNEaVJWeHd6dEV5bUtzY1FjWE3SAc8BQVVfeXFMUG15YzB1WnNWQ0oyYjA0RV9LeFgzVkhkYkVDWGJPWVRwa3Z5SXBTQ1RrenEybHJTbjZBdkZSSjZ0cE5EdHF2eDlLNF96Smp0TzJXVjd6SEZLVk5SVWkxUVF0NGtvNEh5RGJoQlFndWlYN1ZoM2JvS0lGU3BjWnp3RnpBUGhSaDJYbVUzTE8xTE5KcUxidVNuM3Y0UUZwRTJ0WTAxSFBRWDlBYzdkbDM4bnJEckNsdS1BMzQwNXVEWEdPdUw4blg4VjBOeDIyaVNJ?oc=5"
         }
       ]
     },
     {
-      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "title": "Pangram's own CEO says people trust the AI detector more than they should",
       "summary": "",
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
         }
       ]
     },
     {
-      "title": "AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next. - Logistics Viewpoints",
+      "title": "AI models may be building Plato's vision of one shared factual world",
       "summary": "",
       "sources": [
         {
-          "title": "Logistics Viewpoints · original report",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUEJqRk1ycm4zMnhfdXhWSlo3bzByZ0ZNRzBzSFpuQWFMTFRWVGJ5LUV3ZFVodExRZmlydXctVWRTVDY5QTRYNHVDRVFFQnMxdUYtUGZ0NWphYV84Z2FyVHRZZTR5N2Z5RGFrTjFYcHFnYVdQUjFySWdPN1ZiRXJiOEZQbDNBN0xfcDJqRHRqNzYzVDZKUTBjdHc3RThuQlhmbkRKSGJvR2VHRnc5TzVidGM0bVV5cmRTODFrMGRLcTZOTk5r?oc=5"
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
         }
       ]
     }
@@ -241,7 +281,7 @@
   "insights": [
     {
       "priority": "Read today",
-      "title": "Check the source behind: The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "title": "Check the source behind: Less news coverage pushed Claude users to seek more voting guidance",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
@@ -249,35 +289,35 @@
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+          "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "title": "Check the source behind: Are universities ready for the age of artificial intelligence? - UNESCO",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "The Verge · AI · original report",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          "title": "UNESCO · original report",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXk2Z0tTdmVqYkplSEN2emVsS2xiWEJheWhiWGNvV19yMHJWa0JsQ256bnpJcU84alZOdjVQWExDYjdXYXZQQWctcHpJcThkSnFKZm9RcjBlM1J6TjQ3S0hQWUN4Q2swaFZIRTFOTzJ3bVdKTHBOWncwdlptZjhBNVhFZndERThFZHhwU2J4RUJKa3lJMVJCU0RvSXRSLUVYYlFsRjNsNGtsVkxYZ2VFbUhLeTd5R2d5QThFYzh0RVZxN3hJaDFObmhoaG1qLUU?oc=5"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "context": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "title": "Check the source behind: Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
         }
       ]
     }

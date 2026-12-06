@@ -1,0 +1,335 @@
+{
+  "editionDate": "2026-12-06",
+  "timezone": "America/Los_Angeles",
+  "cutoff": "Morning edition",
+  "editionLabel": "Daily issue · RSS edition",
+  "lead": {
+    "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+    "status": "RSS report · Dec 5",
+    "publisher": "MarkTechPost",
+    "summary": "",
+    "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+    "sources": [
+      {
+        "title": "MarkTechPost · original report",
+        "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+      }
+    ]
+  },
+  "critical": [],
+  "launches": [
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "status": "RSS report · Dec 5",
+      "publisher": "TechCrunch AI",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "status": "RSS report · Dec 6",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+        }
+      ]
+    }
+  ],
+  "signals": [],
+  "briefs": [
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "status": "RSS report · Dec 5",
+      "publisher": "The Verge · AI",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+        }
+      ]
+    },
+    {
+      "title": "Freehand gives AI agents more autonomy at lower cost - KarloBag.eu",
+      "status": "RSS report · Dec 5",
+      "publisher": "KarloBag.eu",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "KarloBag.eu · original report",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2Z6QV90NjM2M2o3bnFYeUFtTDRNLWpoUEtxVGQ4TjRlNy1UTWZTenA5dTBzX21BZk1FZ3JYUENNeDhFZERreHNxdWNVcDJQZVU5RlIwdFdRRzBDelpjeUZvQ3AzaHZZNGNPYWRwQ0huWFhTdXpTVGhWRkpKNHFheF93YlE4dlJYSExtc1FMcEtRLTF2WmxoaGJvV01nRHZ3NFY0QmNZNFpqLTdpTFo5dHRseWl0VWRja0ExQWlB?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs - saastr.com",
+      "status": "RSS report · Dec 5",
+      "publisher": "saastr.com",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "saastr.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeW1tZG0wVWhMR0xXdHoyZVZPRllycTVXWjJOUlJCNmZtcHpDN3hTYUZVYVN6aGdNRXZJQVptTnN2Ry16YlJ4MzU0VlhZamZzQ0pMODZmb0lmTkZHQjl6VGVaNnRjWnZTUnFFcUJodVktU1dnaWM0SEg5QmkyU0FQX0JiVmpXYnJMQnZRTUx0a3QxOElKWl93c2Q4aDQ5amQzNk1MaHhpSDI2dTBrQjRMOXpXYWZYZWZqd3ZVMnNyaXoyQnNqTTJDRktSMnRWUTg?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Olive Free Library adapts to artificial intelligence - Daily Freeman",
+      "status": "RSS report · Dec 5",
+      "publisher": "Daily Freeman",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Daily Freeman · original report",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcEFGYjNIREhlMWItOWpfd0tmOC0wQXJ5dk43OGxHMjlYOVp2M01JSGN5bzgxZHBXOWZoTDkzanBHZzVIanl2aWlGdHVCMUx4eE1sTjkxZnBvd0Niclk0S2NOZThRZVFuQkNENk9pdXE4TWcxR0tSVUdXS0xVNXJPcWdCT0h0alBwdGd1cXFWQUEtc3J1YXREaQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "status": "RSS report · Dec 5",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+        }
+      ]
+    },
+    {
+      "title": "AI and the Promise of Organized Knowledge - Issues in Science and Technology",
+      "status": "RSS report · Dec 5",
+      "publisher": "Issues in Science and Technology",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Issues in Science and Technology · original report",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBX0hZdUdDVlFRWnBka3BncVZfM29NNkhEN0JrMTVoOXFnZXRQTVdBY1NVMl8za051cmdRRnJocDJ1dW9NRkRVcGNBUjA1c0pzUFY0NS1FMkhCMGZ2VzFnUE9iQWlwbW92a3psMU9fLXhMQWFjaWo4MDRBQkFBQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Artificial intelligence fears cannot be ignored - Taipei Times",
+      "status": "RSS report · Dec 5",
+      "publisher": "Taipei Times",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Taipei Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nWi1mX25tcFQwMjkwbFI3U0t5Qlh1OTlyWHloZkZOSHRfRURPb2dvdmI3TmxOdEhYVE9GQnNkSkZhb2YwcFlrSktYRmdyZ0dub19hOURLRlRqRUEzLXg1VzlBVGpEdm0zSFFsSkRicWZLNnJveVM4dXByM1ZKQkk?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "What If AI Stood For Authentic Intelligence? Teachers Show Us The Way - Forbes",
+      "status": "RSS report · Dec 5",
+      "publisher": "Forbes",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Forbes · original report",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOajJNQTJoSnJ4WkloaEh5bHJpa0ZkV0JTNzFCYnpBNC05T2ZoVEpDV1NNVzduSGd0ZnZZQ19VY1Npa0ppMzdtdHIzNEdKN1BiU2djY2tqTi1BakxhZElfbFJiMWlkOXo3eWE5ZVZyZWIwcVg0a3FPYmhWT2F5Z0ZkLVV5Q3ZZTVl4aHBQQUFxTTJKQXltR2ZOR3NibnJMdTVVOHRmUzVtZlZmWkJUQV9JeXp5OWs1QWZVdlRBX3lMR0kycGhIUmlF?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Why Israel Matters in America’s Artificial Intelligence Competition with China - Middle East Forum",
+      "status": "RSS report · Dec 5",
+      "publisher": "Middle East Forum",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Middle East Forum · original report",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "status": "RSS report · Dec 5",
+      "publisher": "The Verge · AI",
+      "summary": "We have a fun episode of Decoder today: a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        }
+      ]
+    },
+    {
+      "title": "Cloud 2.0 builds AI primitives as agents become developers - SiliconANGLE",
+      "status": "RSS report · Dec 5",
+      "publisher": "SiliconANGLE",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "SiliconANGLE · original report",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOU9ILVpjcmp1X2hHcGFQVEZNRFRxcmt4N2JPUFpnMDBYdFZ3dmhoeWdLUDBCM3RYQWdjTEdVcXZJNzhtdl9YLUhfa0lBa1RONTJMekZfZjhMbGFrTUJ6OGNrbFBTODM3Q1FuZ0huMzN2Qlp5Vl9MQll3SjQza3JkQkNYSkJYZ0ZNTGdCa3hBUUdDa2VBZ3JyV0hpQl9lV3FpMHAxQw?oc=5"
+        }
+      ]
+    }
+  ],
+  "giggles": [],
+  "giggleMemes": [
+    {
+      "image": "/images/ainews-giggle-2026-12-06-1.svg",
+      "alt": "A smiling robot sits in front of a laptop surrounded by a few oversized browser tabs.",
+      "topic": "Agent testing",
+      "title": "“An OpenAI model could” looked like one click. The checklist disagreed.",
+      "lesson": "Try a workflow end to end before handing it to an agent."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-06-2.svg",
+      "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
+      "topic": "AI agents",
+      "title": "“How one month with” reached the button. A human kept the final click.",
+      "lesson": "Keep a person in the loop for purchases and other consequential actions."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-06-3.svg",
+      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
+      "topic": "Vendor access",
+      "title": "“Chinese companies spend billions” asked who else could read the prompt.",
+      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-06-4.svg",
+      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
+      "topic": "AI workflows",
+      "title": "“Artificial Intelligence Companions, Loneliness,” looked like one click. The checklist disagreed.",
+      "lesson": "Break a broad request into steps you can review."
+    }
+  ],
+  "incidents": [],
+  "oneIdea": {
+    "title": "Today’s lead: Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+    "summary": "",
+    "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
+    "sources": [
+      {
+        "title": "MarkTechPost · original report",
+        "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+      }
+    ]
+  },
+  "takeaways": [
+    {
+      "title": "US European Command Deploys More Than 1,000 AI Agents - The Defense Post",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Defense Post · original report",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVm9CR3pqSVRFRk9qNHR4OGZPdnk2VXdwYzc5NWgtTFlIZTNGSVhoWHVSaEdWQWQyWWhHTmJuWkpqMXFOYmR4c1lfTTdObGlsdm8tc25WSjZtc00tZ040MVl4VTlYSHJ6LU5ZMVlVb3d5cHIzbUsxbGkyaS1oeUFiWEpGNmtnVElUN3FlTHZqdy16VjFQQmfSAZsBQVVfeXFMTllsdjJRMU42dmFHTkhSVF96QXVZOGtubFkwc2xWV0RBUlY0cVNxTFJaM3RiN2RQTnJrdFlXLUpWVllCMGxfNDBlbG9TNzlKRkJsdUZ4YkZjeExBMmNNcWNZbmsyYXZOeGQ4eEpyTW5HQXFXQjgyVVZ4MHNiRTFQLUNOeVlHdTFtcmpUMkQ4Z0NqMWdRZ1FSa3BIOU0?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Huge tungsten belt could double China’s reserves vital to AI chips and weapons - South China Morning Post",
+      "summary": "",
+      "sources": [
+        {
+          "title": "South China Morning Post · original report",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaWJkMWkyWFhfMV95bTRxLUJpUkxxMDJva3NGZEZJN1RQUm9GREYxcGliN2RNMXMwQUdXTUZsbVJ3SUdsMVFveFJRaXNBWjhuS0RjeVFwNndjSk9IRG9LbzVIR0xYNi1jR0JzSDIwNFI3eldSN2VqNlBFZ3NadWlBUlFqYkxROXJ1RDlUaG40cEJWQVlvVjNfd3MtVktFM2dHdEw5UGdjNXc0WmZqSUtEb3huYnJodkRVQW96MWNEaVJWeHd6dEV5bUtzY1FjWE3SAc8BQVVfeXFMUG15YzB1WnNWQ0oyYjA0RV9LeFgzVkhkYkVDWGJPWVRwa3Z5SXBTQ1RrenEybHJTbjZBdkZSSjZ0cE5EdHF2eDlLNF96Smp0TzJXVjd6SEZLVk5SVWkxUVF0NGtvNEh5RGJoQlFndWlYN1ZoM2JvS0lGU3BjWnp3RnpBUGhSaDJYbVUzTE8xTE5KcUxidVNuM3Y0UUZwRTJ0WTAxSFBRWDlBYzdkbDM4bnJEckNsdS1BMzQwNXVEWEdPdUw4blg4VjBOeDIyaVNJ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Pangram's own CEO says people trust the AI detector more than they should",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+        }
+      ]
+    },
+    {
+      "title": "AI models may be building Plato's vision of one shared factual world",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "priority": "Read today",
+      "title": "Check the source behind: Less news coverage pushed Claude users to seek more voting guidance",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Are universities ready for the age of artificial intelligence? - UNESCO",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "UNESCO · original report",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXk2Z0tTdmVqYkplSEN2emVsS2xiWEJheWhiWGNvV19yMHJWa0JsQ256bnpJcU84alZOdjVQWExDYjdXYXZQQWctcHpJcThkSnFKZm9RcjBlM1J6TjQ3S0hQWUN4Q2swaFZIRTFOTzJ3bVdKTHBOWncwdlptZjhBNVhFZndERThFZHhwU2J4RUJKa3lJMVJCU0RvSXRSLUVYYlFsRjNsNGtsVkxYZ2VFbUhLeTd5R2d5QThFYzh0RVZxN3hJaDFObmhoaG1qLUU?oc=5"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "title": "RSS feeds and source verification",
+    "body": "An RSS feed is a publisher’s machine-readable list of recent articles. It helps collect headlines in one place, but a feed excerpt is not independent verification and may omit important context.",
+    "tryThis": "Pick one item in this edition. Compare its feed excerpt with the linked article, note what context is missing, and look for a primary source before sharing a strong claim."
+  },
+  "notes": [
+    "Compiled from public RSS feeds. Feed excerpts are publisher-supplied and have not been independently verified; open the linked original before relying on a claim.",
+    "This is a curated scan of the feeds listed in the generator, not an exhaustive index of all AI coverage. Items are limited to dated posts from the last 72 hours; links already used in earlier editions are skipped.",
+    "Some configured feeds were unavailable at generation time; coverage may be thinner than usual."
+  ]
+}
