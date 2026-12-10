@@ -5,6 +5,9 @@ on:
     # Pacific-time retries from 6:00 through 8:45 a.m.
     - cron: '*/15 6-8 * * *'
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -33,8 +36,8 @@ jobs:
           echo "Currently published: $PUBLISHED_DATE"
           SHOULD_GENERATE=true
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            if [ "$CURRENT_HOUR" -lt 6 ] || [ "$CURRENT_HOUR" -gt 8 ]; then
-              echo "Outside the 6:00–8:59 Pacific retry window; skipping."
+            if [ "$CURRENT_HOUR" -lt 6 ]; then
+              echo "Before 6:00 Pacific; skipping this early scheduled event."
               SHOULD_GENERATE=false
             elif [ "$PUBLISHED_DATE" = "$CURRENT_DATE" ]; then
               echo "Today's edition is already published; skipping duplicate work."
