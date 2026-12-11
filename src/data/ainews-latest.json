@@ -1,221 +1,213 @@
 {
-  "editionDate": "2026-12-10",
+  "editionDate": "2026-12-11",
   "timezone": "America/Los_Angeles",
   "cutoff": "Morning edition",
   "editionLabel": "Daily issue · RSS edition",
   "lead": {
-    "title": "Instinct brings its AI agent to Google Messages with RCS support",
-    "status": "RSS report · Dec 10",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "status": "RSS report · Dec 11",
     "publisher": "TechCrunch AI",
-    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
     "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
     "sources": [
       {
         "title": "TechCrunch AI · original report",
-        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-      },
-      {
-        "title": "The Decoder · related coverage",
-        "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
       }
     ]
   },
   "critical": [
     {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "status": "RSS report · Dec 10",
-      "publisher": "TechCrunch AI",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "title": "Why the New Deal Playbook Won’t Work for Artificial Intelligence - The Heritage Foundation",
+      "status": "RSS report · Dec 11",
+      "publisher": "The Heritage Foundation",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+          "title": "The Heritage Foundation · original report",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRTJ2VXc1M1ZmMnhkTTlVVldFSGpGOHU5Vm9ibXpIbUlYY2g3S3RxWFhkeHNWbmhuQ000UDR4TGFMZnZZcGw5ZjRjNVFKbF9LanRmNEc5UGNXQzFEbWVPSUJRWHlRb2VqMXhtNHhxZFVjbWROd05xSXZONUx5LW01M2lFSmlSMlFPVEZUdF9QYzNRZDBVbUN5WnJrWjE2ajlSQ1B4MnNxMTVHZw?oc=5"
         }
       ]
     },
     {
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "status": "RSS report · Dec 10",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "status": "RSS report · Dec 11",
       "publisher": "TechCrunch AI",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
       "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
           "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
         }
       ]
     },
     {
-      "title": "Using Artificial Intelligence in the Practice of Law - Law.com",
-      "status": "RSS report · Dec 10",
+      "title": "Graphcore cofounder seeks funds for new AI chip startup: reports - Sifted",
+      "status": "RSS report · Dec 11",
+      "publisher": "Sifted",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Sifted · original report",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RekozRDBVbDdCZmhiY2R3VG53Ulc5R0hRa0JGNXd0dlFMSzROUllKWUd1RXRSUF9yTTVUSURnTmx2MWJ6cW5PVk0wRkNRSXZlbGU1TjhjMGRvbm9GLXhfYkdFdlFoSm1CRXJCM2lVMWRUZnlVSEE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "When AI Agents Trigger a Crisis: Preparing Before the Agent Acts - Law.com",
+      "status": "RSS report · Dec 11",
       "publisher": "Law.com",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
           "title": "Law.com · original report",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmRJOGxUN0RJREF0dmRvMzJ6MDYzd0VLMmpoZVd6ZkF4aUxMcW1RN3ZJM2pweFlFOTE0YXFpVk1KSm5WRER5akpQbFpCV1Y3cjdONVJzZ2VnWGNoNWdBYm42VV92RVNnLVBUZFFIeVhITENUaWlXUnRHLWJrM3FkaTFjanMtV0FScjkyS1BOZmhxX3NGZ2diQ1pUZUlBcTBGNmpqdXNBRjlpQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill - Bloomberg",
-      "status": "RSS report · Dec 10",
-      "publisher": "Bloomberg",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Bloomberg · original report",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb01EQThxM3pzLWdWTkxCWUhOYTdUbmx0NTdMQVFBdW42VXoyX1dWTV9RTDhfZ3hQZGRlbVlKOWZSOE01dWYwcmp3eVEtbUFUeHFjTnVBN2ZIVkRSYTZuLUZwVER6TkRkMWU0djhMQk1yMlcxQ2tmTU1tYnRZUW9raWVVRkhIZzNCWG4zR3dSRmh1WWhjX2NmMHRnM0plOE51dlJXeF9hbTVncmQwRTZ6UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWlJHU0liWlNtUmo0NkgySDFRV2tRU0xyamtRQVBkZWtUUGFfRGt4bDlTRTJVSlZQOGxsMGM2UXlHQnExMkkyS1JaMThBZTZLREhxdTFTNG5LUEY5UjZ0U055VHhqbUhKZTRuUC0xMTZCN1FKdWtQb3BBTEZFaEZsRVAyOVlrb2ZiX0lqWW5XUEJ1RksydXFxOVdjMA?oc=5"
         }
       ]
     }
   ],
   "launches": [
     {
-      "title": "What the TRACE Act and SAFE AI Act Mean for Open-Weight Models",
-      "status": "RSS report · Dec 10",
-      "publisher": "The Neuron",
-      "summary": "The TRACE Act would require registration for some AI model downloads. The SAFE AI Act draft could make frontier labs less willing to release model weights. Here’s what both proposals mean for who gets to run powerful AI and who gets to check the labs’ work.",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "The Neuron · original report",
-          "url": "https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/"
-        },
-        {
-          "title": "arXiv · Computation and Language · related coverage",
-          "url": "https://arxiv.org/abs/2608.20569"
-        }
-      ]
-    },
-    {
-      "title": "Singapore AI researchers release local laboratory for self-modifying artificial intelligence - Detroit Free Press",
-      "status": "RSS report · Dec 9",
-      "publisher": "Detroit Free Press",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Detroit Free Press · original report",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeVRjR1c5UzIyOUZyRHNfZkNXbEZyUGNpQVJMZ1hYN0w4NlJuRlV6R3hhVE0zRWJheXkzc2Znd0VmNkJaTENzZkRoaG1ha0h4Ti1UeUllSEh4X2ZHaHRRMndxSWlfZmFtczhLUW5mbm5nNHJFeGhBb3JLZDZlMkxvLU54c08zelRfeURQZTczcXRJWTVxOERYRGw5QWpPYjRZX29zU0RmLXZwQTFrM3ZIM3IxSkhjbVNjY3RKZFhNMkhYOFI0QUpSY2w1UjRrdWM2ZzZKWEtpVHMyZw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Everything That Happened in AI Today (Thursday, December 10, 2026)",
-      "status": "RSS report · Dec 9",
-      "publisher": "The Neuron",
-      "summary": "Mazda and OpenAI shared new results from AI-assisted automotive design; Exa raised $500 million at a $7 billion valuation; Google introduced Gemini Minis; and researchers reported promising results for AI-assisted rare-disease diagnosis.",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "The Neuron · original report",
-          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
-        }
-      ]
-    },
-    {
-      "title": "A Scheme-based Formalism for Explainable Argumentation in Decision Support Systems",
-      "status": "RSS report · Dec 9",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.14968v1 Announce Type: new Abstract: AI-enabled decision support systems (DSSs) increasingly shape how we make decisions, yet their reasoning often remains opaque to the people who rely on them. This paper introduces a novel formalism within computational argumentation designed to make DSSs more transparent and explainable. Our approach represents a domain explicitly through structured argument, attack, and explanation…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.14968"
-        }
-      ]
-    },
-    {
-      "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
-      "status": "RSS report · Dec 9",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.15170v1 Announce Type: new Abstract: Adding visual supervision reshapes the gradients of a gated language model, and we ask where. Shrinking one visual input toward zero raises its answer-loss gradient by up to twenty-three orders of magnitude, yet thirteen released multimodal checkpoints respond very differently. Some recover residual scale in the first block, while others stay near the normalization floor until a later…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.15170"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2612.14499"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2612.14657"
-        }
-      ]
-    }
-  ],
-  "research": [
-    {
-      "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
-      "status": "RSS report · Dec 10",
-      "publisher": "MarkTechPost",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "MarkTechPost · original report",
-          "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/"
-        }
-      ]
-    },
-    {
-      "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare - Harvard University",
-      "status": "RSS report · Dec 10",
-      "publisher": "Harvard University",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Harvard University · original report",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Meta brings the foundation model approach behind modern AI to brain research",
-      "status": "RSS report · Dec 10",
+      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "status": "RSS report · Dec 11",
       "publisher": "The Decoder",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/"
+          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2612.15631"
         }
       ]
     },
     {
-      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-      "status": "RSS report · Dec 9",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical,…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "title": "Arcjet Labs introduces new security tools for AI agents - MSSP Alert",
+      "status": "RSS report · Dec 11",
+      "publisher": "MSSP Alert",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.13797"
+          "title": "MSSP Alert · original report",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0o3Tnd1MldFOFdQNFJYQ3FSUnRld3BvZGg3Sms2THZuSWRKaEdUeUxLQzhYNThxZUVHWnJUOEdtbUlKdjZiN3Roc2xUS3pPTkpOaTJwTVhnUjZTODRtYUVVNFMyMTJ2MXBIYmNUWkRyMV9IeGQyb0F4c3h3ZzZJbUZMSEZvSnVLRmJVUmJheEsyZ1BGVkg4ZDJoUGJyU0JRQVRPaWR1dkpCems?oc=5"
         }
       ]
     },
     {
-      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-      "status": "RSS report · Dec 9",
+      "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+      "status": "RSS report · Dec 11",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/"
+        }
+      ]
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "status": "RSS report · Dec 10",
+      "publisher": "TechCrunch AI",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+        }
+      ]
+    },
+    {
+      "title": "Everything That Happened in AI Today (Friday, December 11, 2026)",
+      "status": "RSS report · Dec 10",
+      "publisher": "The Neuron",
+      "summary": "Midjourney introduces V9 with live image previews and 4K upscaling; Google expands Gemini plugins and AI-content detection; Xiaomi unveils AI glasses; and a study finds that radiologists and AI perform better together.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "Artificial Intelligence and the Ethics of Self-Study - The CPA Journal",
+      "status": "RSS report · Dec 11",
+      "publisher": "The CPA Journal",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The CPA Journal · original report",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXdpeGZKZjRHWGNHMUhuX3VmeGF6bjE0N3dtek9oVDBzZDN5MWdRdmxrbFFid3FWWE51SWh3SVYtandnc1o0YzJCNjZvbjZNSTAzbzdQNW5KWG5YVU5UWXdmSWNBdmNUUXFGZl9FeGFPNWNIOWtJQi1qRnhrVG1tU0hCRTE2SGREbWF3eTlSS21YZUNCRDRtWA?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "status": "RSS report · Dec 11",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
+        }
+      ]
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "status": "RSS report · Dec 11",
+      "publisher": "TechCrunch AI",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+      "status": "RSS report · Dec 11",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+        }
+      ]
+    },
+    {
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "status": "RSS report · Dec 10",
       "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision…",
+      "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce…",
       "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
           "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.13798"
+          "url": "https://arxiv.org/abs/2612.15841"
+        },
+        {
+          "title": "arXiv · Machine Learning · related coverage",
+          "url": "https://arxiv.org/abs/2606.21619"
         }
       ]
     }
@@ -223,356 +215,391 @@
   "signals": [],
   "briefs": [
     {
-      "title": "Accurate, robust transcription for real-world audio",
-      "status": "RSS report · Dec 10",
-      "publisher": "Google DeepMind",
+      "title": "Towards Artificial Intelligence in the Service of the Common Good - CounterPunch.org",
+      "status": "RSS report · Dec 11",
+      "publisher": "CounterPunch.org",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "Google DeepMind · original report",
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+          "title": "CounterPunch.org · original report",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSEE1WG03WXctY1NTTmQyNXVXd1JvUnFuQ2tTQ3VMOThZVFcwM1hVOUlYRG54WTI1NXQzSWtON1RxbFRvQl9rSkV6YVhLcjdjYmdWdWxrdVhwVC1jVXdCT2VuZVl3RTFPY3V3NGFCdVM2dDBmaG12VmR0TlBhS0NOY005WVBhWDJQcUZpTUhIcDFyNTZ2eE93T2ZUbUx2eDlDcGh3VVFtTXo5dw?oc=5"
         }
       ]
     },
     {
-      "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
-      "status": "RSS report · Dec 10",
+      "title": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence - Beth Israel Deaconess Medical Center",
+      "status": "RSS report · Dec 11",
+      "publisher": "Beth Israel Deaconess Medical Center",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Beth Israel Deaconess Medical Center · original report",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTFUV284cnEzZVl0bW9yejdlWkxGNWdZR0JVTTN6SmY5Q0hFaGMxMVhDLXpXMTVCVFFkaTZBbVcyNlY5U2VUSTJXQXJFaVVkODd4UlNZcGRjeGt5QUI5bWxzby1GMXFHM2JMc2piTWtTYVQ2V25DUU9pTmtsemtxaldNUmliMzc2eDBUTTlzOWp2bVRQdENlMVJrSkxHZWZlTWxvUnpWWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Artificial Intelligence - AI Update, December 11, 2026: AI News and Views From the Past Week - MarketingProfs",
+      "status": "RSS report · Dec 11",
+      "publisher": "MarketingProfs",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarketingProfs · original report",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOE1FME5KdVhySzVtZHl2ODdUMDZqZURYNWF3bEdueFQ4QVJERFNfQW5iUWFRWDBYYy1rdWpfcElYQjR3UG15eUVCU3gxLUNCV2NWMmtjTjVfcVFrZXZGTm5GdUVrY1FadGYzWE1Udnl4RVhlaTAzel85b3RaZ0lXTW50cHBHVzJWNklrRmM3WjBZRl9BNHc3MGtEcFR6YmNqSXBIQ3lkLWNnSXY4SUJwOFBpeVI?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+      "status": "RSS report · Dec 11",
       "publisher": "The Decoder",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/"
+          "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/"
         }
       ]
     },
     {
-      "title": "Role of Artificial Intelligence in Dental Patient Education and Its Influence on Trust, Accuracy, and Misinformation - Cureus",
-      "status": "RSS report · Dec 10",
-      "publisher": "Cureus",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Cureus · original report",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORVZwYUZKMTdQaUQ5VFZnaWFNN3VQY2Zuc000Z0dGUVNQem9ZelJPMmZxaEd3NVBvakN5S2R2UzlJelE1cExrVV9kWUUxWVJELURwdGJIQ0UwX2R2Y3FXT1RXX2RiQ2N5QVVGdVJyU0ZOREdiamZEdmIxUENBdHByQmhyWk9kRk91bjZiZDlqbkZyZjV4MkRlYnVpOUt0bVlTS1Q2TDNPd0VYeW1TTGlXUXhBVWtqd0JCYkdFeS15YmtVaE5yLS1GNmxJRTY5YkVFXzVDQURJYjRDUG9CX0x2MDVOX044aTJG?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Adobe Brings Photoshop Tools to Copilot Cowork and Expands Photo Editing in Claude",
-      "status": "RSS report · Dec 10",
-      "publisher": "The Neuron",
-      "summary": "Adobe’s Microsoft Copilot connector can use a OneDrive brief to prep campaign assets or an Outlook thread to guide PDF review. In Claude, Adobe’s expanded image editor lets you fine-tune a photo beside the chat.",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "The Neuron · original report",
-          "url": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/"
-        }
-      ]
-    },
-    {
-      "title": "The False AI Intelligence That Nearly Sent US Forces After a Chinese Ship - The Media Line",
-      "status": "RSS report · Dec 10",
-      "publisher": "The Media Line",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Media Line · original report",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbWRHbFlQREtDU01XOEl3dURnUXNRSVVvQ1V5aXdoNDR2dUJWTlQtT2V5THZQbUp4X2FCc2o5OWxFUWJQV2ZHeUV6SFNuTG1CMFh1WGVsRk1aSmw5a0J3aDhaY3F4aVpyci1HemFjZEhoT3JFdGVxc3o4RkNqdElFWVA2b0ZxejR0ajNHSU1ld3NxT1pWU3dTa3FHYndJTmdXbnFXVDIyV29JektEQThPb25XLXQwdWMtSTI1a2tB?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "AI-powered shopping could change how businesses win and keep customers - Texas A&M Stories",
-      "status": "RSS report · Dec 10",
-      "publisher": "Texas A&M Stories",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Texas A&M Stories · original report",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWpNM3NUUEpSNlY5NHJFT3FBSUtuTmpMbndKcHI2clZleDFRbmpDOTE3RmFsR1hLbUFLSHdsMkFxbVoxdUE2bG0ydnNxSC1wY01POGxpVmZ1b2dBVi16WHE1d0tLblktY0pqQkd0R2Z2OHAzT2xaMGFZTWYzWHhsbWhwZFpxSEZya1VzOGdJQXhrdjBtaHd2eDdqbkY0SWF4bF9zTGVZNHBqenN6MTN2Qzh3?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Broadcom’s Forecast Tops Estimates in Sign of Further AI Inroads - Bloomberg",
-      "status": "RSS report · Dec 10",
+      "title": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing - Bloomberg",
+      "status": "RSS report · Dec 11",
       "publisher": "Bloomberg",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
           "title": "Bloomberg · original report",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnRCeG9lNm5zUktkS1d0VmJMX3c3Z1lPRkVUTlM5d1ZBWUxPQ25adUhXLThmSUtWZzRMLVlVNUlNTzRNNmRWQ253Z1ZqTEs1ekdNN1gtd28tVkJ1SnRIZWxCSTVVdjdhUmFwYlUtRWFHcVA4bHBOVzVCbWtweXB6TVl1Z3R3SW0zRE5wZ01XQ2YzQzdyUVhqREdBUDg3WW1RS0FYS3NHcVRjbUFFeGJiMTFtb3l6Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5"
         }
       ]
     },
     {
-      "title": "Can cryptography help us trust artificial intelligence? - Tech Xplore",
-      "status": "RSS report · Dec 10",
-      "publisher": "Tech Xplore",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Tech Xplore · original report",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnZwaFRnTnhucGhES183b3Y5UWN5TVBYaGJvWExBNU5iWmE0VU13bzhONFVIV3RtR3F3cjFpMjNHOFhJck8yRG1LRl9DblNmaThpTXVSc0lKanQ1RmFCVVREV1k4QTRRWmN3bDQ3ZG9KMmdOMFhPUnJwUzNZdnFweDNTQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "status": "RSS report · Dec 10",
-      "publisher": "Hugging Face",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Hugging Face · original report",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-        }
-      ]
-    },
-    {
-      "title": "AI agents running on supercomputer dramatically accelerate the design of next-generation chips - Tech Xplore",
-      "status": "RSS report · Dec 10",
-      "publisher": "Tech Xplore",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Tech Xplore · original report",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0Z1cTREeDBSMDc0MFdPcWJhcE8zajVPbm9tTDJtNE5INmJlb1d6Z3ZSckw4TkVKZVBfaC1lbXF6b1BkSExueEVnS2l3VUtPNG5KRVNvSGV0Sjh5YkgtLUlfbkRteTlZM1hzbVFITm1uWnNtUm93R3JLS3NVa0ZodlVZUG5kUzl0?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Investing in San Francisco",
-      "status": "RSS report · Dec 10",
-      "publisher": "OpenAI",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "title": "The minimalist phones are starting to figure it out",
+      "status": "RSS report · Dec 11",
+      "publisher": "The Verge · AI",
+      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
       "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "OpenAI · original report",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing"
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
         }
       ]
     },
     {
-      "title": "ZoomInfo Acquires Lavender to Add Reply Intelligence to AI Agents - Unite.AI",
-      "status": "RSS report · Dec 10",
-      "publisher": "Unite.AI",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Unite.AI · original report",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTjhqOGxsNTNUUllXbkpVUWxVWGg5bnpwMmFFUkpFN1V3LVVfYngzaWFhS3JHLUlITE8zVlROWElPT2V3SGpDR3BwenVTWnBNX1ZMWFFQeGlMeml1QVdEaEhtQjVoUzAxYl8zSk9nMk44S0ZuMnNRVTcwRTFCMFc3bmplVnNGUWJhdHpGdTh0S0U?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Infinitus debuts AI chat agents for pharma brands, health plans - Fierce Healthcare",
-      "status": "RSS report · Dec 10",
-      "publisher": "Fierce Healthcare",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Fierce Healthcare · original report",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNW45aVhtdld6aDNmbE1MRFlYQWlsV3FyMC1qcHgzdm1hS25oN1ZDNE5TMUJ1X1o5Mi1ybkZtRFoyVV9nVlBWZ2NpV1ZkSndFNWRrYW5TcDJkN05xdHBGQXhadC1mLXhyZWxBMTlUVF9VRmU1M0JTYk1oQWNKRWhRRmIzdkx3LVJEcDlEZ01GM0dxajFHRnB0VE9lV2FzSi1iWjM1N3VpN3N5cDIzVnRSLXlBWE52QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "status": "RSS report · Dec 10",
+      "title": "Easing power grid congestion",
+      "status": "RSS report · Dec 11",
       "publisher": "Google DeepMind",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
           "title": "Google DeepMind · original report",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
         }
       ]
     },
     {
-      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-      "status": "RSS report · Dec 10",
-      "publisher": "The Decoder",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "status": "RSS report · Dec 11",
+      "publisher": "The Verge · AI",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/"
-        },
-        {
-          "title": "arXiv · Machine Learning · related coverage",
-          "url": "https://arxiv.org/abs/2612.15103"
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
         }
       ]
     },
     {
-      "title": "Artificial intelligence and the deterioration of the terms of inference in Latin America - Latinoamérica 21",
-      "status": "RSS report · Dec 10",
-      "publisher": "Latinoamérica 21",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "status": "RSS report · Dec 11",
+      "publisher": "The Verge · AI",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+        }
+      ]
+    },
+    {
+      "title": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Launches Security Cost Review Program - Nasdaq",
+      "status": "RSS report · Dec 11",
+      "publisher": "Nasdaq",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "Latinoamérica 21 · original report",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDN0clc4allUSlhIdWpUT0lYZkFQNlhoYXUwRFhvYW1jdmd0UkMtYllNRTE4YWFKSnlPZ181MWllRzVQUml3NE43Z1NYWlpmMW9xbXF3b1VpQTNoNURGQ09nTUhYc2NIdUkwSDZvWFhTVU54ZXhLYXNzamRSUUtRckREUHU5bWpVRkF0clh0T0hXN2E2dUpnVGl3NTNkMmZOd2Z6MnEwR0dHaG9iOEVpSkRZZ0sxaFR2T3p6eA?oc=5"
+          "title": "Nasdaq · original report",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTkkwbW1pa25mS2NrSXZyY1dhWnRuZHAzUVhQY09ZSDBHMEtpUkM3UGE4ZDBjb1NpZW1GWHQyWlo1THdSLTNoaG1kZHdETlVSVFBiUExZdnhUM281dEhaTk9aejJJVmt4V0dIWFJPaHo3WERpTGxKcF9BMVdaMDJqSnZIRGkyWDZiODh0NEFwRUh5TlQzVjlRc2xDLWVUdHp3T1RQQm1DblFtZ1hScm43eUVDbjhVRktzU2c?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Corvic AI and IndyKite Announce Partnership to Advance Enterprise AI Agent Intelligence and Governance - AiThority",
+      "status": "RSS report · Dec 11",
+      "publisher": "AiThority",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "AiThority · original report",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbUtZVUhYMURBRTYzenFFWlFuTXhQX3FieE4yMlJhSkxhdmhjOHdaTWVubW9IMFZyUHZWVWJCZmdldTZOY3lTSTFiLWtwTUNBWnJ4Tm9QMnBSR01EeGthcWNmcnpHclFnbEhqa2RJN0tNSERvNFVLV1ZvS2lQYlkzYklpSEZ6dmxVMWR5QzlLTWJ4MVhoSE1MZzlQTUxOb1hOZV84SHB6M1NBT3pUWFRiV081aWh0bkpnNVo1WVhBTDd4T2NiSlZCS1BoVFZiRXpVcGw2YzlURnhXV1ZzU1F2U0JqdU9SWVhmc0VkUA?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Artificial Intelligence and Explainability in Radiology: A Comprehensive Review of Trustworthy Diagnostic Imaging Systems - Cureus",
+      "status": "RSS report · Dec 11",
+      "publisher": "Cureus",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Cureus · original report",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLVZWc2d3b3VhY3Y0X2xqX09aRnAySW1iUmd6Tldzbnoya0k1UUVzMWQzcEZTNVlCSnFVbUgxTm1BdFZFQUxFVDZHRURoLXVjQWFqcWVvX0V5SUhPV3Y0YWZEU1FhNjhvYUpoNFNGUjd1b1RrdmMwZ1FJa3UwbjFTc2cyWHhYQjFuWlJfYXpORldZYzNTVTgxZUxsd3V0X01GMGVPbHJpUmZGRjFUVmlybVFJZnQxaHNOTHIxeFJiUFRfcUg0cklTdWdWbWhOWHRZMzRJdEJfc1lGQjVEYWR0Tk9NeHVuclBnVDRydHNpcU4?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "This Week In AI Chips - Quantum Computing Boosted by AI Collaboration Advances - Yahoo Finance",
+      "status": "RSS report · Dec 11",
+      "publisher": "Yahoo Finance",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Yahoo Finance · original report",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlhaak5WOUJCalFET3pLMnF1ZFhrSVRWUTQtbVphT2J6YWVyUEpBWUFubE9Eb1d4SDlpNHZXTVlmWkIyM1ktSERMd3Y4YTlnRHl3MkhsbnFlUVpfRHl2N3owUXo4Vng3eUdyRGJaS1QyQjRiQ3FZblRycFVJU2tpN0tRcFU4TktYS2g0ck9acWhZU1FldGh3bF9IYw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes - The 74 Million",
+      "status": "RSS report · Dec 11",
+      "publisher": "The 74 Million",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The 74 Million · original report",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR05vQXVpWW1oX0FsUnFVdnBza01DNnJ4Ykp1ZmpHTkZiZnVVbV9uR25XaGU0Z1lCZk9jZ3drc2VBSG56NFI4cDJzanFaVWk0MmRYUlhLRHdpQ043RnJEYmp2emV2WjYwWThtempESW8xUXo2YWxLdFhGem41TVZvTVVRaHZadXVGQ2pyTEp2Wjh5eHJqZWx6TGtzVFFNV0x6RnJsMWpnTEphcGptTnI4MDUzMnAyQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Short stories about strange futures of artificial intelligence by Zachary Mason - Scientific American",
+      "status": "RSS report · Dec 11",
+      "publisher": "Scientific American",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Scientific American · original report",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTkdYQ2pEd1VNN0swX3ppTkNCNEpKZzRITnV6bUg5V2sxSWdLNTBnQjlyMDVoemwtRE53Sk4tQ2p4TldQeHgwaUpPZUYzRklCWEY0RG5tUU5Gb1dfT183enl6NVZHR0pOZWhwVG5PVG5ES3puNTdMZ3ZRX3hROC1Ca1lOeUZwdUw2LTdfUW40aWNVb1NyX2xwVkZuWEhybFRxYTFGVTg1and5a1VDRUdscENDUG5KYkhGVDFsUk1QWXJwaC1YLXZHbEdLS2pGS2ozYmZCbmZ0d1lFQW5iS2RBckNDeEtDZEl2S3RKNEhGM3Boc1k?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns - Stratechery by Ben Thompson",
+      "status": "RSS report · Dec 11",
+      "publisher": "Stratechery by Ben Thompson",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Stratechery by Ben Thompson · original report",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMWlpeWxiZjRUMmxmU1ptNl84OWJDWEFhV3JQdzZhWUpEYUs3WHNPS3A2Z0JXVWVxek42RVdldzhxblU3b2FBMFE3RDgtZ1czWmFrWHFVS2V0LWFEOXh1RkZSNkJoZS1CWl9PVmtDNWtzNHVQZ0RUVEVqcW81dHFFOWFSak1pSVlHZkkwSXBZX3owZld0YjdCX21aUG1yN25kTjUwTjdlenBZTHEwNFM2ekt3VHJ1RHAtMGpZdDItUklGOE1LV25sNW9taHA?oc=5"
         }
       ]
     }
   ],
-  "giggles": [],
+  "giggles": [
+    {
+      "title": "Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning",
+      "status": "RSS report · Dec 10",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.13060v2 Announce Type: replace Abstract: For autonomous robots to operate effectively in dynamic and social environments, they must possess an understanding of their physical capabilities and the objects they can interact with, to determine which action possibilities they afford (affordances). While ontologies provide an interpretable foundation for knowledge representation in robotics, existing approaches often struggle to…",
+      "whyCare": "A small reminder that AI news has a blooper reel as well as a roadmap.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.13060"
+        }
+      ]
+    },
+    {
+      "title": "CDO: Conditioning Deformation Operators for Adaptive Multi-Task Trajectory Generation",
+      "status": "RSS report · Dec 10",
+      "publisher": "arXiv · Machine Learning",
+      "summary": "arXiv:2612.16581v1 Announce Type: cross Abstract: Multi-task trajectory generation is a fundamental challenge in robotics, as real-world robots must execute complex sequences of behaviors such as exploration, navigation, and dynamic obstacle avoidance. Yet the offline data available for this are mostly disjoint single-task fragments that lack any multi-task switching annotations, and exhaustively collecting datasets that cover the…",
+      "whyCare": "A small reminder that AI news has a blooper reel as well as a roadmap.",
+      "sources": [
+        {
+          "title": "arXiv · Machine Learning · original report",
+          "url": "https://arxiv.org/abs/2612.16581"
+        }
+      ]
+    }
+  ],
   "giggleMemes": [
     {
-      "image": "/images/ainews-giggle-2026-12-10-1.svg",
-      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
-      "topic": "AI workflows",
-      "title": "“The Open-Weight AI Outlook” looked like one click. The checklist disagreed.",
-      "lesson": "Break a broad request into steps you can review."
+      "image": "/images/ainews-giggle-2026-12-11-1.svg",
+      "alt": "A smiling robot sits in front of a laptop surrounded by a few oversized browser tabs.",
+      "topic": "Agent testing",
+      "title": "“Facing U.S. restrictions, Beijing’s” looked like one click. The checklist disagreed.",
+      "lesson": "Try a workflow end to end before handing it to an agent."
     },
     {
-      "image": "/images/ainews-giggle-2026-12-10-2.svg",
-      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
-      "topic": "Vendor access",
-      "title": "“Cybersecurity Executives Testify on” asked who else could read the prompt.",
-      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
-    },
-    {
-      "image": "/images/ainews-giggle-2026-12-10-3.svg",
+      "image": "/images/ainews-giggle-2026-12-11-2.svg",
       "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
       "topic": "AI agents",
-      "title": "“From approval to enforcement:” reached the button. A human kept the final click.",
+      "title": "“AI agents may be” reached the button. A human kept the final click.",
       "lesson": "Keep a person in the loop for purchases and other consequential actions."
     },
     {
-      "image": "/images/ainews-giggle-2026-12-10-4.svg",
-      "alt": "A robot uses a magnifying glass on a wobbly storefront sign and a long web address.",
-      "topic": "Link checking",
-      "title": "“Muse now integrates with” found a deal. The URL asked for ID.",
-      "lesson": "A fluent recommendation is not proof that a retailer is legitimate."
+      "image": "/images/ainews-giggle-2026-12-11-3.svg",
+      "alt": "A robot presents a server rack to a very unimpressed electricity meter.",
+      "topic": "Compute costs",
+      "title": "“Broadcom's mystery AI chip” invited the power meter to the meeting.",
+      "lesson": "Track energy and infrastructure alongside model performance."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-11-4.svg",
+      "alt": "A robot shopper compares a suspicious web address with a trusted store sign.",
+      "topic": "AI shopping",
+      "title": "“2026: The year shopping” found a deal. The URL asked for ID.",
+      "lesson": "Verify the exact domain and seller before entering payment details."
     }
   ],
   "incidents": [
     {
-      "title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
-      "status": "RSS report · Dec 9",
+      "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+      "status": "RSS report · Dec 10",
       "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.14245v1 Announce Type: new Abstract: System logs provide critical observability into modern software environments, yet extracting actionable insights is increasingly impeded by the rigidity of standard retrieval methods. Engineers are currently forced to rely on keyword-driven searches that lack semantic flexibility, making debugging workflows vulnerable to log evolution and ineffective when diagnosing unprecedented failure…",
+      "summary": "",
       "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
       "sources": [
         {
           "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.14245"
+          "url": "https://arxiv.org/abs/2612.15968"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2612.16703"
+        },
+        {
+          "title": "arXiv · Computation and Language · related coverage",
+          "url": "https://arxiv.org/abs/2612.17084"
         }
       ]
     },
     {
-      "title": "The Shelf Life of LLM Findings",
-      "status": "RSS report · Dec 9",
+      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+      "status": "RSS report · Dec 10",
       "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.14811v1 Announce Type: new Abstract: Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilities. Empirical LLM research has often focused on characterizing specific failure modes to track capabilities, risks, and biases, but these studies rarely follow up on such claims as new model generations are released. In this work, we present a longitudinal…",
+      "summary": "arXiv:2612.16090v1 Announce Type: new Abstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second case: given relevant experience, does a model take the action it implies? Experience often records cases rather than rules, so the model…",
       "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
       "sources": [
         {
           "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.14811"
+          "url": "https://arxiv.org/abs/2612.16090"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2612.17333"
         }
       ]
     },
     {
-      "title": "DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation",
-      "status": "RSS report · Dec 9",
+      "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+      "status": "RSS report · Dec 10",
       "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.13879v1 Announce Type: cross Abstract: Crashworthiness analysis relies on repeated finite-element impact simulations to evaluate how vehicle designs protect occupants, making fast AI surrogates valuable for design exploration. We study time-conditional prediction, which maps an undeformed mesh, its nodal features, and a query time directly to a deformed shape. Although GeoTransolver achieves state-of-the-art accuracy on…",
+      "summary": "arXiv:2612.16477v1 Announce Type: new Abstract: Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash, time out, emit malformed or schema-incomplete output, register a mismatched pattern, or fail to start. When no verdict is rendered, the harness decides whether the…",
       "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
       "sources": [
         {
           "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.13879"
+          "url": "https://arxiv.org/abs/2612.16477"
         }
       ]
     },
     {
-      "title": "Safety Gates for Vision Language Agents That Act on Screenshots",
-      "status": "RSS report · Dec 9",
+      "title": "Clustering Analysis for Error Detection in Named Entity Recognition Datasets",
+      "status": "RSS report · Dec 10",
       "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.14401v1 Announce Type: cross Abstract: Vision language agents that control computers from screenshots often click the wrong element. Existing guardrails check clicks before execution, yet report benchmark accuracy without bounding executed error rates and call a slow vision language model on every step. We study a two-stage visual gate that executes a click or holds it for user confirmation. A fast image-text encoder…",
+      "summary": "arXiv:2612.15763v1 Announce Type: cross Abstract: This paper introduces a method for the automatic detection of annotation errors and corrections in named entity recognition datasets using a novel two-stage dimension reduction of dense sentence embeddings. We first find the top-$n$ principal components of an embedding and then use UMAP for second-stage, non-linear dimension reduction and clustering using different distance metrics. We…",
       "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
       "sources": [
         {
           "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.14401"
+          "url": "https://arxiv.org/abs/2612.15763"
+        },
+        {
+          "title": "arXiv · Computation and Language · related coverage",
+          "url": "https://arxiv.org/abs/2612.16916"
         }
       ]
     }
   ],
   "oneIdea": {
-    "title": "Today’s lead: Instinct brings its AI agent to Google Messages with RCS support",
-    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "title": "Today’s lead: SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
     "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
     "sources": [
       {
         "title": "TechCrunch AI · original report",
-        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-      },
-      {
-        "title": "The Decoder · related coverage",
-        "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
       }
     ]
   },
   "takeaways": [
     {
-      "title": "U.S. Bank Finds AI Agents Shopping but Not Moving Deposits - PYMNTS.com",
+      "title": "Meta To Ban Third-Party AI Agents From WhatsApp Business API 12/14/2026 - MediaPost",
       "summary": "",
       "sources": [
         {
-          "title": "PYMNTS.com · original report",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNUVFdXVaZm5wR1pNZ1EzWVdPMXZ4eXVaTXFuUW42ZTBFcWdMcGkwaV9zNUptdWxoSmNPbklrLXBSMzVyWlY5aUdJc0lDSm0tY3Yxd1NhYWswLU53dXNDV3FuTUI3eEo1SVVWekhYNTdTSVk2STRLTUpXRkFTNEVmcE9qc1FnS2s5UmZkV1FrQ1oteWxKTW56V2dCVkdMZlQw?oc=5"
+          "title": "MediaPost · original report",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaW1JWVZXbU5QVXJ3Z042eXZETlJBQWRqd2xRSkdGR0ZhNU12XzlacXA1TDN6MldTRU5KMEoxYW5XWDN1cThHYXN6RjdqWkg5dC1WakVObHhJLWhIUi1fVkxhR2JtblIyeVpLdmVucEZWcDZtVFZBLWN2UUp5Q0dMTm1XRXVNVWRjOW5WNktGZ3EtQ1BjX1pOY2FhVWdiN3pGQVJvQlVMR1VESDZPTmc?oc=5"
         }
       ]
     },
     {
-      "title": "Context Packs: Built for Agent-Grade Decision-Making Intelligence - Oracle Blogs",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "summary": "",
       "sources": [
         {
-          "title": "Oracle Blogs · original report",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN2lMWlQ5OG0xNHp2em12dWdsbjBFQzRHbWtZLWE2T2RWWW5jQmhUQlphTEJyVFVIVlhUeUpCVy1ZbnhpcDRUOFZXcFI4UnpkLXUwLTcydDJKNlhDNXFzT05UZy1SVUl2c2puRGpobDlGelgtTVlIT1VCUGwtb0VPZWhvOGJ6MXVKRHc?oc=5"
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
         }
       ]
     },
     {
-      "title": "AI agents and trust: Oracle puts governance in the database - SiliconANGLE",
+      "title": "Introducing GPT‑6.3 Astra",
       "summary": "",
       "sources": [
         {
-          "title": "SiliconANGLE · original report",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFVLMDNWRDF2MzJ5M2tJTW82RUEtcGxjQTRNLXZCTm4xQlg1aG9LRXQ4cjllU1RjS2pWRmJJeEhNYU8tbFEyYkplMF9falVIQ25aWjllQ0V0TzA3RHpmM094UHk1Y2FJTmY0Q1lkSFFpZ050djMzNWtYT3RXakcwR0xJVDBKM19zREtZZkFCbEVtcjBiSFN2ZURFLXU4TUU?oc=5"
+          "title": "OpenAI · original report",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
         }
       ]
     },
     {
-      "title": "Before Unleashing an AI Agent Workforce, Understand the Risks - GovTech",
+      "title": "Governing autonomy: How to inventory, manage and control AI agents - SC Media",
       "summary": "",
       "sources": [
         {
-          "title": "GovTech · original report",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmVNa2VjMXdKZnFxdUJlM3VIVzlnZnMwZjNicnVwN2ZtaVQxZi10TXJrSzNXV3QxdS1mbDlNeWVOQWxOOWh6ZUcxSTFJQVoxTlVOM1ZubG1kejc2QkFmTk1HNGprSnRDSGZ3ZVZqbkZiaTdKNmhIRU1MbndVaVFYUWpoNlZhb2dtWG1KcXNnRnhydUZEcDFkTUFRSmVlRjJOYmw4N1IwVVVTMDhX?oc=5"
+          "title": "SC Media · original report",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYVRhOGxRZVFkU291Rngxd2ZONWg4WVh1T0JROF9kUUhUS21aWV9Gd196S01XQ25rTXZJZ1gwbk1xTGVZVEhvX20xLXF5anU1TUhsTzFVb09TUVVQalRrY1NVc181NnlNLVlpVmFCb3JDb3ppUzFTeEttLWJoOTNVb3JJV3ducGt0VDg3LTk1NG0zZnBZUGdGLXVkTEtrdw?oc=5"
         }
       ]
     }
@@ -580,43 +607,43 @@
   "insights": [
     {
       "priority": "Read today",
-      "title": "Check the source behind: The Open Data Behind Nemotron Models",
+      "title": "Check the source behind: What Can You Do with an Artificial Intelligence Degree? Career Opportunities Beyond the Hype - Keiser University",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "Hugging Face · original report",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+          "title": "Keiser University · original report",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXdGdGFGdHRLd3JLWGFGYm1DNHNMT2JZMi1VVkRnbXdQNXJydUpSSlc0NEdnRWlNUnpDeXlvSEdkekZFY0s2bGR2NDlrN1MzUHU1SkJBS1JVTmx0Y3VzamhRQTh6alJ6REE5eFc4M0wxOTNjWGU0N0lJVDlFNUx4TVk4blg0TGNCRng5RVkwbTZwSy0zUjRPa2p2R1JTdw?oc=5"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: Eric Wu Delves Into Artificial Intelligence Agents, Seek AI And Design - TechBullion",
+      "title": "Check the source behind: Artificial intelligence talks a good game, but it has nothing to lose - VTDigger",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "TechBullion · original report",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1dFQjlpdE9mdWdsTFBXcDB3VWctNkFUR0k1Z2FIMnNXaXE5YnFjeTZseXd4Umd4TFRyZmhpSlVoZnliS1E0T2paQTNnMDVHWVhONV9hMWtZMXoxVTExZDdFdWtNalBMWFh6elZydEx1MlJFZS1FcXI0N2tVWHpuT2RIemExS3JMQ3B3T25TbUlFdzZFX0xmdnhfQnM?oc=5"
+          "title": "VTDigger · original report",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUZsYmlvRGprT2FVUWE4bmxIeERIdkpzc01XZmdXajdsSXFyUTJyYmx4Rm1kVDU0V3hUTU9DUFhtbHVSNnd1ejRoQmg0eWZLS0VJT0E0NzFZX0hwdEpHNTkyZVF4MmNFZ0RrLVhFMTNMZ2xRS0FqRWwteE8zTU51U3dveXdST19SenBwVTFSUnRINlF6OFdhbHJ1Zmd6cGRQT3hr?oc=5"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: Gemini in Chrome can now automatically apply saved AI skills",
+      "title": "Check the source behind: Midjourney is back with a major V9 update to its AI image generator",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
         }
       ]
     }
