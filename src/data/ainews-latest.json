@@ -1,140 +1,100 @@
 {
-  "editionDate": "2026-12-12",
+  "editionDate": "2026-12-13",
   "timezone": "America/Los_Angeles",
   "cutoff": "Morning edition",
   "editionLabel": "Daily issue · RSS edition",
   "lead": {
-    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "title": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership? - Yahoo Finance",
     "status": "RSS report · Dec 12",
-    "publisher": "The Verge · AI",
-    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-    "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+    "publisher": "Yahoo Finance",
+    "summary": "",
+    "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
     "sources": [
       {
-        "title": "The Verge · AI · original report",
-        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        "title": "Yahoo Finance · original report",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjhQTjkyTk9xSERoMklwTXJhem9ERnRPYVgwQjlkalZ0cHR2YTZhS1N0VEFTUVFXUk90WVIwSjAyeVlxQk9iaHJUUE5kQTd2V2ZrQ2xtTmhRUWo5TDVtd3lBcFJvVlVQSkp4ZGFMWGhVS3ZpMzZyeWdBZ3RiaG9aVW1ZMHRqMjJQRHJKcWFhZmdoUEdFXzRXbllVZ0E?oc=5"
       }
     ]
   },
-  "critical": [
-    {
-      "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models - IEEE Spectrum",
-      "status": "RSS report · Dec 12",
-      "publisher": "IEEE Spectrum",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "IEEE Spectrum · original report",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwcDB6bm5iRTU4U0l1Y09tdF9vd2JtdGIzZ254NDkxdkJKOWxuRnNCSUd5S2xFeXR3ODZ1RU9HdnZJVnZQaU1hRTJHOVItc3VCMjJBeXJ1eHJ2Mzd2bjVEaXRDQzJ1cDRf?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Gulf AI Ambitions Face New US Chip Rule Ahead of G20 Summit - الحرة",
-      "status": "RSS report · Dec 12",
-      "publisher": "الحرة",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "الحرة · original report",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1nT0gwVXczS2ZTQ0Exbl9JOElFQmgwUzNtN1l4Uk1acjM2VDdXMjR3cGJzNzBrbHdyQ0gyaWNoUVd5QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post",
-      "status": "RSS report · Dec 11",
-      "publisher": "South China Morning Post",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "South China Morning Post · original report",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXTSAcwBQVVfeXFMTk85YndrS2xKX2NoQ3k1bWFHY09HVzN2VGU5R0oxNlZUcEg2bjdHR3IwRElkbkYxUGRJaHJhTExSUU9rYkdCYXBFWmlIUmtTTkNfWmk2SUFXZFR0eGRad2hxejY5VF94ck1pMnB0bXJxbldsV0tkX0VQM2g5UlZtdGlvWlMtRHo0TWlYdnpQMVBIeXlqV3V2SkFRU2NadHVycUk1WkRaRVZ3MUNlS3ZzTVExMTBDUERDdFJnOHJhX01EV0xkOGVBTFRxUC1K?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow - Bloomberg",
-      "status": "RSS report · Dec 11",
-      "publisher": "Bloomberg",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Bloomberg · original report",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEI5dng2ejhRNEZMVjl5dzFmSXV4RjF4aGhTMUY4SFp1bkVHNHN5OS1Sb3R6M1VtdFZMbmhaeEoyVnNxMUktMTY1MzZGTDNNZzExZF8tc0tUMFp1NC02Zkk2bkxQV0NTM21iZERBckZDanVYanl5TTdqcFJKZDNVek9NX09kOHc?oc=5"
-        }
-      ]
-    }
-  ],
+  "critical": [],
   "launches": [
     {
-      "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
-      "status": "RSS report · Dec 11",
+      "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+      "status": "RSS report · Dec 13",
       "publisher": "MarkTechPost",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
           "title": "MarkTechPost · original report",
-          "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/"
+          "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/"
         }
       ]
     },
     {
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview) | Amazon Web Services - Amazon Web Services (AWS)",
-      "status": "RSS report · Dec 11",
-      "publisher": "Amazon Web Services (AWS)",
+      "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "status": "RSS report · Dec 13",
+      "publisher": "MarkTechPost",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "Amazon Web Services (AWS) · original report",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGNCY0lwbFlIemw5N01SVV82cEgtbnAtR1B0dHVHN2U2OEd5T1JzZkJsT2lvSXJKd05YeVUzcThhUWhPYU1pYW1RbUJoTVluOWhfTUZ0RXdqam9Fd0xjSkRkRTBLakZRXzBHRm93NVQxT1JBZElGaU10ZkZKT3FZQlE3THVFOTFzbm1sSGZIb0NuRUdwOGRNcEIwY0dQZzdwT3dfa0I1dWVKbW8?oc=5"
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "status": "RSS report · Dec 12",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+      "status": "RSS report · Dec 12",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/"
         }
       ]
     }
   ],
   "research": [
     {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "status": "RSS report · Dec 12",
-      "publisher": "The Verge · AI",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "status": "RSS report · Dec 13",
+      "publisher": "TechCrunch AI",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
       "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "The Verge · AI · original report",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
         }
       ]
     },
     {
-      "title": "AI agents are speaking in a secret language. Should we be worried? - The i Paper",
-      "status": "RSS report · Dec 12",
-      "publisher": "The i Paper",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The i Paper · original report",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54T1prRTd0dFdHTk41TW1PNl9xRENTcnV1OS1kMVJ4TWFUSVBwTlFlTWxCdU1fdUJpSGt4djN3S1cxQi1NN3lVSEhGeW1mMGpQbV84eVhfYW95eFRjZDJvZlE4SVZlVHdwN2ZDSUxJVi1ieDc0QmVnZGJ6RTY?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-      "status": "RSS report · Dec 12",
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "status": "RSS report · Dec 13",
       "publisher": "The Decoder",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
+          "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/"
         }
       ]
     }
@@ -142,20 +102,137 @@
   "signals": [],
   "briefs": [
     {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "status": "RSS report · Dec 12",
-      "publisher": "The Verge · AI",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate - CNBC",
+      "status": "RSS report · Dec 13",
+      "publisher": "CNBC",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "The Verge · AI · original report",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+          "title": "CNBC · original report",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5"
         }
       ]
     },
     {
-      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "status": "RSS report · Dec 13",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+        }
+      ]
+    },
+    {
+      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+      "status": "RSS report · Dec 13",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/"
+        }
+      ]
+    },
+    {
+      "title": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia - NPR",
+      "status": "RSS report · Dec 13",
+      "publisher": "NPR",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "NPR · original report",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNnd2SHRyc0dwR1hfZWtsVDdkYms4NHZwVE5Va2tFbDlFR0xZT3FYYTVjM25YQlp3eDNYZVZkRWNDWDUwMGJzYjFlWlhPd0g2NFdIYWg3NURIdWpGMS05MjJWLWZDZXFtQUhWVUEtSVNSX3JOYW9jVE1FSWxDZjM4UUJ0MGk0MjlBN3NsaFdhNnhUdnJUYkg2TzF3LWtjMHBRVlo2TEQxZmEzX2ZmbDRLTzJBM00?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "status": "RSS report · Dec 13",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/"
+        }
+      ]
+    },
+    {
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "status": "RSS report · Dec 13",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
+      "status": "RSS report · Dec 12",
+      "publisher": "Robotics Tomorrow",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Robotics Tomorrow · original report",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Rogue AI agents are not the real danger for markets - AFR",
+      "status": "RSS report · Dec 12",
+      "publisher": "AFR",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "AFR · original report",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTRKSV9OVVNDa1JjU3h5OXZiZVZYd2o3cVcxNVNpYjBQOHJFX2R3OUlua2tkN3Q0TVNNaUFNYmhieTdldHA2NkxMcm5JYm05T2hkOEtkWVltakhZQUNBSGxZVl9faWZuaVNaY0lzNmhIdUQyWEtSQVU2d1BoOVlhSlFiVGNpSnhvZmc3NkE2cTRUTW1QUHV5NmhiMnZVLXRrNlVfM3BqNzVVMk0?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Europe is building artificial intelligence centres, and America will decide who may use them - Tomorrow's Affairs",
+      "status": "RSS report · Dec 12",
+      "publisher": "Tomorrow's Affairs",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Tomorrow's Affairs · original report",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGJpdUk2RDBCVjgwZGFIVUhlQW1OWkNSMlRpQ3huTDN0d3c4TnpTQXBfZElwZjl5b0paMEVNSzhUVkgxMk9qcTU5cnhQbnB1VzVRZ2lBLXNrcURuWXJod0QxZ19iZnJ0RkRETDlGUndza2dWTW1VdV9YUm5HOUZhU1JyaVloQ2Y3Z1pSN3VlYmVlZWFjM0cxeGt1SFlZZE5Iam5RNFhiMjRhYUZGV2ZTc2NmWDNHSTRxcVUtLQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Experts sound the alarm about AI-enabled toys ahead of the holidays - The Washington Post",
+      "status": "RSS report · Dec 12",
+      "publisher": "The Washington Post",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Washington Post · original report",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEk5TTNZOENxTm9oWEF5OG03a29mNjVOX2lpU3IyVkNTQW5nNEJDWDV5WHd2OVNXV21Yc1ZsR3BhblFwdS1WaGFCQm9kcWtfYS04UzNjV216ZG9lWEUzTnhzWHdDRTVmYzBjTVVoVHplNXR4NGlsbk9abjR6d2FVNERscjB1T1g4c3UtNG8wNFEyRTExbTB5LVcxMDJBcktDSE40cXNPSEJEOTdCWEhvVmJFTzQxNlBITFlRajR3?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
       "status": "RSS report · Dec 12",
       "publisher": "The Decoder",
       "summary": "",
@@ -163,201 +240,20 @@
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
         }
       ]
     },
     {
-      "title": "🔥 The bad news years of artificial intelligence - Exponential View | Azeem Azhar",
-      "status": "RSS report · Dec 11",
-      "publisher": "Exponential View | Azeem Azhar",
+      "title": "As holiday shopping picks up, more businesses are turning to artificial intelligence to help prevent shoplifting. - Facebook",
+      "status": "RSS report · Dec 12",
+      "publisher": "Facebook",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "Exponential View | Azeem Azhar · original report",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FeEU1TzVVU1pYZzREcTZNSXJ2d1hLYVI2RVctcHBJLWpkQjZCU0VjUEpHSzNNV00tWmw4VXhQWDZZeWdkMWtjMGlRdEZLRzNVRVpDV21BYUoxQm9rNENkZWhzQXBCemVVcHdzbGRNelA0OEN0aXJV?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "status": "RSS report · Dec 11",
-      "publisher": "TechCrunch AI",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-        }
-      ]
-    },
-    {
-      "title": "Guyana to Establish Safeguards For the Use of Artificial Intelligence - Caribbean Today",
-      "status": "RSS report · Dec 11",
-      "publisher": "Caribbean Today",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Caribbean Today · original report",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVHVuMGppaU8zUTB6Q3UxZEJLb0EwNUhjMkRaaUp3TDFTWVhXTlUtdE40cmg2STZJS3ltR01qZlQ3ODlnZklkZE1SUDN2UDA4SUhMcXVfbWNPSU5KUmRkTEVOYkVCT2RWYlFlV0t6TDRtTnZZTFduekVGNjhEdXl4RThUUEtMWDZISTd1MFd0S0ZFN0hnTzhpQmxUY1VKakE2MGxpX1lzQXlvSnFhXzIxaHRIY1gxWGM?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "What CIOs need to know about AI safety - CIO",
-      "status": "RSS report · Dec 11",
-      "publisher": "CIO",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "CIO · original report",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQVlzZmFZSUlLWjZzM0F4SlJpelhoUmtnMnA2ZTNYZThudDQ1QVJfb2dJT1pEd01VTVFId2xhYUtSbEpsT24yMzJEanNXZWVPRXd5cHZZNEtGSDFxa0NXSjlCbnI2cUhqZHVPYzdCcThnTFhBRlNzLS1XYmltMmkyRmQ5Q21rZw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Why the U.S. wants to keep advanced AI chips out of China's hands - PBS",
-      "status": "RSS report · Dec 11",
-      "publisher": "PBS",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "PBS · original report",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWFCc29VamMwM2pXMkNuUGZtaElWNWhxUklCNlc0Zl8ybHhRRXliUDlBdzJpNFI4S1NZS0JnMm41WVVGbXZzamxuN3l0VmliOFJVZGpvV1hoS2xNMkdnZnJfazRQUlVFbXRLSjhjV24zd0hPRDBFOXpBRVZ1YTdpNmFoQkZIMklMendWRGtaN3ZMcjEwTVFLdjJRb3lnM2tTNFlKU1RwMFMtNmwzX2hyejhfSjNaMmFjdkR3bVNuNWlYTUZHNERR?oc=5"
-        },
-        {
-          "title": "The Heritage Foundation · related coverage",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWFhWa19WWWFldUFZOWNqSFNqQ1RqeWRsWVFsN2ktTmFTa0hua0dDNjNLNVE3dEVkVUEtLTlwZ2NicWpHMTVocVYzWHBxNDZBLS1uai1IaDhrbzVEWWJ5QnVlN1RocEJybnE5d3BjendpV3F4Y0lPS3FBdjJtY1lJQTc4b1pPSHA4aTdSM3RZdnQyTE45YW5RTWFXal93QmxxZ0Q5eEdjQUh6QnJaX2VhYzJWZ2ZXeTBhVWRCLTg4Mzc?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Five key points for using artificial intelligence on dairy farms - Michigan Farm News",
-      "status": "RSS report · Dec 11",
-      "publisher": "Michigan Farm News",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Michigan Farm News · original report",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTVkZXhEVXJZR1AxeVBTOHRzdndtelh4VExHaEtEU19MenY3RkJJcXZpX09TcmhyMkk3M1loNW5vUTlQZng4LU9JTjZOUHV0MTgyd3dhMUxxbEVlY3lnamtWUklvR2FtRzhpNV9XbXZWQldxMzNNZmkyT1VjaU9DYkhabkd4TUVDTkQ2aVAwaVZkYlBwQkhDaXBwaTd0SVExbjVMNXJYblNsX1k?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Facing U.S. restrictions, Beijing’s AI sector turns to a familiar label: Made in China - NBC News",
-      "status": "RSS report · Dec 11",
-      "publisher": "NBC News",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "NBC News · original report",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejBsSVN3V0s2WE5lM2d5ZUNWNFAybkRQb2dmZDg5NHVjV3NPWVBKZkRPRXdmTTRlSTNkclVOOUNuanNZUU5uY2t4dlF0Rnl2X2FoZHFtaXpfN0tjdkhRNklUeUpma0I4c25sWUhVSjdrNHFvSDJhVnltQmpOT28wazZkSW1Xbk1rRmFha1ZLX0tNRGkyU3IwRndPU0RIQThZTkRQVEZlcGZEcnZFdUFtUTBEQkg?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Faculty Focus: Tiffany Clayton’s love of literature shapes approach to teaching and artificial intelligence - Polk State College",
-      "status": "RSS report · Dec 11",
-      "publisher": "Polk State College",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Polk State College · original report",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR3dWUVR0VFhvbkpYWW5jSTFSdGExQ0RnQXZNWk5YM0pVWUdIT01UdzdsN2JFYjJFeDJMNWhwVnptN2FRSlROclRxRE5mTkJSZHVnbWE4bFhZVFM3VHVoemZ3LWYzUzZWelB2Q0NCZE5UclB1SWdDNFNZb01rWWJpaWZmd0lQQWw5emxvQnRXSnlRaEoxYm9wcXVySzZJZFB1STU1bHptWVVGdTZ4Vi1sYnVRSlZLUHJKcTNPYlhFSHhLNWVvdnBDNzV1ZWQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos",
-      "status": "RSS report · Dec 11",
-      "publisher": "ABC News - Breaking News, Latest News and Videos",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "ABC News - Breaking News, Latest News and Videos · original report",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5"
-        },
-        {
-          "title": "Tom's Hardware · related coverage",
-          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "AI agents may be at an inflection point in healthcare - Healthcare IT News",
-      "status": "RSS report · Dec 11",
-      "publisher": "Healthcare IT News",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Healthcare IT News · original report",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVV0a2x3bnZWRl8xbGNXVlprdEdsVVFaM1hScnZNM3NsUEVSM09la09CUlh3NTFtbng4aXR1WkdDZGg5TWNRbzVfRnFGaFhRWHZ6cUkzM091MkxaN2RRNkhiUzdaQ3FiQ001R08zMW1uWldSNHBsc200YWNtOXpmME5WZ0lzM1AyN3JV?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Broadcom's mystery AI chip customer could be SpaceX, analysts say - Yahoo Finance",
-      "status": "RSS report · Dec 11",
-      "publisher": "Yahoo Finance",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Yahoo Finance · original report",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlZRTU8yTTVLbjFxbU83VjNUSlhOVzJ6S3g1LUlTdjVmalNtTkxfZzdqel9qRkIxbzJfdFM1UHlmand3Z2tTU2VBYnVXcGJ2Nkh5bVlxY01xaUt6Q1lkUVFjdG05alVQM0dpRmVNMnYwSEF3ODNCQnJUTUVfMzN4bE4tUURkbkRURE1OYkFjX0R0akpMWkJ2bGZrQS00OVRKaXhGdlBPdXJ2ZXVFLWFCX25iY1FuVVYxQnNmM0lkcV8?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "2026: The year shopping agents were everywhere – or were they? - Chain Store Age",
-      "status": "RSS report · Dec 11",
-      "publisher": "Chain Store Age",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Chain Store Age · original report",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQnFKVlBCeXFkaUZxWFlOWHh6U0J0ZUZXNFF3QWgtUmhhWFhTXzhVcEw1UWRlTVJjVGxIcTVweE5uQW5pUzFuSHVYMzE2SGQzRGIyYUQxVkswc1g5MU56U2JMLVNmX1RHOVZSdDFZNVVKVEk5T0U3eFlGUVJUOFN6Z2JOaWYyVEk?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy? - Nasdaq",
-      "status": "RSS report · Dec 11",
-      "publisher": "Nasdaq",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Nasdaq · original report",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSEh6RF8tMFZZRmtxR2s2aUVRSEEzT3VJbFZIQ3pkaHhJU2NHRjZNdnEwbTFBS1BlcVR4MHBNNnNNdFFWbG0xV2F5R2pGamhjZWlidjczWkNUQmtBS20teHctMVVtTUJval81TWZocTctcmh4Z1lETDZIeEw5QU4tdEJmSmpBaWxmZFdMemV0ZlBDMzQt?oc=5"
-        },
-        {
-          "title": "The Motley Fool · related coverage",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcnhhNEtQX3h0SnZsU2dTMjRFa21ZNnE4SFVjYWFFYjlqaUJmTlhXbld4YTIwbktlVjJkT2NlT2hHbURUb2FWelFXbklFbkpYREN3VnhxS2FLQkNPWDJrVnozcDFRRGpLaFdtY29FckpZTjFqUV9TNmFzY0xjMmY1ckg5MWdMNVZleUh2YlVJeC1IRnpoVVV1REU0VktWOUhFakVyd1RJZF9velF1X2t5SXAxNlNOVmJwN3hj?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Education Department change means AI will filter families' civil rights complaints - NPR",
-      "status": "RSS report · Dec 11",
-      "publisher": "NPR",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "NPR · original report",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlRlR1RycnZoamhOWUZiOUZpbTR2aVRBT01uWjEyc1V2cGVQMDh2X0QtWGVGbU9pYmRQQnlibkdFTUpMSERSSTI3S0VaNzJmX0t5M1VMdUtZd2RjS3pYMUNlaHJGS0NzMmdzRkd3OVAzcDl1V2RQUENEeVZYX2tjNnJHMmpndTZlRDdfZnZPcHdKZFhnclE?oc=5"
+          "title": "Facebook · original report",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZjNMbzlweFo3c2V3SHVBbjR4ZmFuZXc1NGdzQVBtZEcxc1B0M242ZHpnOHFfM0NyMWtheTlIWUNXamd3M0hxcFpHWVkzSktJLVc1dVlwdGdJT3M1aHVMTGpJNlg2QlhFaTVfdkxMT09ReXJsbVBLN250dW9MUjBsb1FLeFZ3QnJ6cDNXZ1cydE8zeEpKLThvQ3Fad1pWZTlQazRmaFByYUg1dXJvWlZCZ2p4aEhGMFdhaWhvb05EZHVhNWdFM3RLSHZsczgteEhHS2pXXzBFT0lkQQ?oc=5"
         }
       ]
     }
@@ -365,84 +261,84 @@
   "giggles": [],
   "giggleMemes": [
     {
-      "image": "/images/ainews-giggle-2026-12-12-1.svg",
-      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
-      "topic": "AI workflows",
-      "title": "“Molmo 3 brings open-source” looked like one click. The checklist disagreed.",
-      "lesson": "Break a broad request into steps you can review."
+      "image": "/images/ainews-giggle-2026-12-13-1.svg",
+      "alt": "A smiling robot sits in front of a laptop surrounded by a few oversized browser tabs.",
+      "topic": "Agent testing",
+      "title": "“There’s more to the” looked like one click. The checklist disagreed.",
+      "lesson": "Try a workflow end to end before handing it to an agent."
     },
     {
-      "image": "/images/ainews-giggle-2026-12-12-2.svg",
-      "alt": "A robot reaches toward a button while a small approval light stays red.",
-      "topic": "Human review",
-      "title": "“Real-world business test shows” reached the button. A human kept the final click.",
-      "lesson": "Give an agent only the access needed for its task."
+      "image": "/images/ainews-giggle-2026-12-13-2.svg",
+      "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
+      "topic": "AI agents",
+      "title": "“Nvidia's Nanolize uses AI” reached the button. A human kept the final click.",
+      "lesson": "Keep a person in the loop for purchases and other consequential actions."
     },
     {
-      "image": "/images/ainews-giggle-2026-12-12-3.svg",
+      "image": "/images/ainews-giggle-2026-12-13-3.svg",
+      "alt": "A robot uses a magnifying glass on a wobbly storefront sign and a long web address.",
+      "topic": "Link checking",
+      "title": "“AI hacking agents burn” found a deal. The URL asked for ID.",
+      "lesson": "A fluent recommendation is not proof that a retailer is legitimate."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-13-4.svg",
       "alt": "A small robot stands beside a comically large server rack and an electricity meter.",
       "topic": "AI infrastructure",
-      "title": "“Microsoft gives Copilot Studio” invited the power meter to the meeting.",
+      "title": "“Broadcom’s AI Chips Beat” invited the power meter to the meeting.",
       "lesson": "Compute plans also depend on power, permits, and financing."
-    },
-    {
-      "image": "/images/ainews-giggle-2026-12-12-4.svg",
-      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
-      "topic": "Vendor access",
-      "title": "“Google’s SynthID Detector is” asked who else could read the prompt.",
-      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
     }
   ],
   "incidents": [],
   "oneIdea": {
-    "title": "Today’s lead: OpenAI’s new water and power numbers are missing the big picture",
-    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+    "title": "Today’s lead: What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership? - Yahoo Finance",
+    "summary": "",
     "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
     "sources": [
       {
-        "title": "The Verge · AI · original report",
-        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        "title": "Yahoo Finance · original report",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjhQTjkyTk9xSERoMklwTXJhem9ERnRPYVgwQjlkalZ0cHR2YTZhS1N0VEFTUVFXUk90WVIwSjAyeVlxQk9iaHJUUE5kQTd2V2ZrQ2xtTmhRUWo5TDVtd3lBcFJvVlVQSkp4ZGFMWGhVS3ZpMzZyeWdBZ3RiaG9aVW1ZMHRqMjJQRHJKcWFhZmdoUEdFXzRXbllVZ0E?oc=5"
       }
     ]
   },
   "takeaways": [
     {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "title": "Bavaria's data watchdog puts AI agents on its 2027 audit list - PPC Land",
+      "summary": "",
       "sources": [
         {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+          "title": "PPC Land · original report",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMm1GalVINFF4czZBVkxFbmZ1cnMyZFFFQ3lybHVSNDk3TEtGOFEweEdDVG1IN0YyMkdIQXZ2R2hJenRWbXVmRkpaYU5ZbUdoU1ZRNktzWEQ3UXF3c0NwUkxGR2NGclJEeWc3Qkw0OFlkeFhTcWd6WHc0V0h3cHNTd2NpVm4?oc=5"
         }
       ]
     },
     {
-      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "title": "😺 Open-weight models took 62% of AI traffic",
       "summary": "",
       "sources": [
         {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/newsletter/open-weight-models-took-62-of-ai-traffic/"
         }
       ]
     },
     {
-      "title": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com",
+      "title": "Raimondo: Lutnick ‘enabled China to gain ground on us’ in AI race - ABC News - Breaking News, Latest News and Videos",
       "summary": "",
       "sources": [
         {
-          "title": "TIKR.com · original report",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0NmZGlkSnVNSGJ5bXVGU3lfR2RELVRWdnFwTzVQTlotSEsxM1Z5dWRJaWNlc3djdk5fcEhxVVpKYjA1R00zdGVjUFFic1lRbW1kWUhzNVFVX3lrLUExS1pYMGRQOTNIYXd4dkFKbkZQNTdIRTA0eVFLZm1yV1VQOGVOZjNCaUE?oc=5"
+          "title": "ABC News - Breaking News, Latest News and Videos · original report",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZW90SXI5X1VJZGRldmNlbVdTX2lWdDlhSXlUSllHYmIybWFDa0Mzc1JnTUhCMS04TU5Jbjh6XzZBU1RDZG5JcDhYUUx0MXVtWUpCRGRSLXZoemhtSDFXWFVjNWR4b09zTEFQSmFYZEdGb3RzRU5qVmtqX1pid1V5NzFfNkdPX25fd0ZuTUZBa1ZZZUI5VGJ4aUZLMFbSAaIBQVVfeXFMTmV4aWlpelJHZURQYjlmQjVWRFpCSEM1ZTlPaFRmWXBEREw4YWJzWjF3LTlpTklIMU1JMjZBU3RXX2hMN1ZSclZPNV9zOEFuVlhXR25qTUhQOFl1VlAwc3NDRmZqMVpJMDZ3SXdPREN6cmItRjhIeGIzZlJPbFR1QlZBQ1BISFlNYUlPNVg4aF9vSjlvZzNNSGs2eURRRTBGNEt3?oc=5"
         }
       ]
     },
     {
-      "title": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington - Fortune",
+      "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China - WSJ",
       "summary": "",
       "sources": [
         {
-          "title": "Fortune · original report",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzdw?oc=5"
+          "title": "WSJ · original report",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5"
         }
       ]
     }
@@ -450,21 +346,21 @@
   "insights": [
     {
       "priority": "Read today",
-      "title": "Check the source behind: Google may have paused its work with data labeling startup Mercor",
-      "context": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "title": "Check the source behind: Claude users’ biggest request is AI safety",
+      "context": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
           "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "title": "Check the source behind: People worry they'll forget how to think for themselves, Anthropic survey finds",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
@@ -472,21 +368,21 @@
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/"
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: California’s Catholics huddle in the shadow of Silicon Valley to ponder pope’s AI manifesto - Los Angeles Times",
+      "title": "Check the source behind: AI agents are damaging live systems: Why businesses need stronger safeguards - Digital Journal",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "Los Angeles Times · original report",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmRoSlBVQWp6VXlwd1N0Uy1udUJteG9ZbXkyZjJzMV9BbGhMaWlOTlJCdDRMdDc5M2F1T2dVcVJHcDk2RkVOQ0dlVTZWTVpnQUVfZkh5cVpTa3Nwblp5SFRzSmNlUWE1YW9zc2J5b0RQUTlqYVhPeUhxZ2hBaEo5S1J3d3FEZHJENjdIVXI5R2w3M0F4Vl9kZTh3RmJLckJzdDM1LXlGUlRNZXRkb1lJNTlLX2FldFVDZ1JfcFNTdzg3dDA?oc=5"
+          "title": "Digital Journal · original report",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdG1wSXNmNVI0dEEyaGFkM1ljaGF4MklhdmVDdUJvdkx2TnhWOGVTeU5FNlZvUDktMWdzelc1SFc1OE9uSzJmc2tEbGh3Rzd3enFOdEFuc1M5bE1UVUc1a3pQY19WMWNOSWJmWldDZHJFU1ZsQTlPTzZBcnRDVTA3NFBudVMycE9WaXJMN0R1a0JuMnJaX21MMUJ2RVNsblRhRkcxWThWVThmd09qZUVobkttVkhDZw?oc=5"
         }
       ]
     }
