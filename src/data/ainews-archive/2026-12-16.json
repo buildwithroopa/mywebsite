@@ -1,0 +1,642 @@
+{
+  "editionDate": "2026-12-16",
+  "timezone": "America/Los_Angeles",
+  "cutoff": "Morning edition",
+  "editionLabel": "Daily issue · RSS edition",
+  "lead": {
+    "title": "The 3,000-Year-Old Law That Could Tame AI - Time Magazine",
+    "status": "RSS report · Dec 16",
+    "publisher": "Time Magazine",
+    "summary": "",
+    "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+    "sources": [
+      {
+        "title": "Time Magazine · original report",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnNRMk1pRUtpazNOSDRBSFBCV2FwczZsdnByclRwNWRBWXpRZVJQdjVGTnNJTHJjMEptVzlUWlpTYlc1aURmUzZSVkd5OFZXUUEtWFpPaDVKRk1Bb0hmcEs2T0pDRGlkV3JnTmowcVBmdFpyVDRWaTRsNGxzaTlvTC04WVM?oc=5"
+      }
+    ]
+  },
+  "critical": [
+    {
+      "title": "AI Agents Could Change How Businesses Market Products to Consumers - Digital Information World",
+      "status": "RSS report · Dec 16",
+      "publisher": "Digital Information World",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Digital Information World · original report",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdDA5ZnBIb3I2MDBMWTEwODhvVHVfOHBJR3J4aDNXNjk3clNlOE5USmFBeTY0dy1vRXdLQWJXUWkxekFBS19VMzFqMFI2bmkwRkp3dVpaLVMtTUQ1b1hhaTUzOW03b3Y4cUV6RzNPMWZUQWd6MXNtTVhRUTNFYlVFcmFhb3NFN20wZ05vSDJsU3FoSVZvNG9UZFVybVNVRzBlb3FnVUdVcDkxV24wLWczUnBPdzVqLWpBSlV0YW4xdGY?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show - MarketWatch",
+      "status": "RSS report · Dec 16",
+      "publisher": "MarketWatch",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarketWatch · original report",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTm9ZZlhVTU9fVWJlY1c1UnhqSVdBQmFSWGl1YWxpTllYeEFfTjR6czc4cU92VTNuUW5FMld2MzAwWXZFNlZPa2c0NDFGU1ZRc05LWHptaDlYMWFfVWVMQl9sYkZYZFZUTWZjUFdWNG1IaTRRUmgyTjdmeDBYTGxlWUEwMmxEY3NYcUJ3UThveTl3c3NfWF81QjhpT1hITjctems5clZOaXBGZ0h2RFhBWDhwZWgxNnRqTVcwNjM1b2NNV0JfalNnTzF4Q3Y3dnBKVFY0NjdfNGE1ZG1QZy1ReEd0ZlB5bWk3N2VyMGFPekpIY1Nj?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Court bars WhatsApp limits on AI agents - Israel Hayom",
+      "status": "RSS report · Dec 16",
+      "publisher": "Israel Hayom",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Israel Hayom · original report",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTk5wZ1VLZDVmVVdEY2dxbUlPSkdMT3hXTXZQVm5LeEx3TFpOMFcydFBibVRESk1fQVdCeVFLZVhsLVY4NjYwdjAxb1RJVl9jWnJkMVVsUEJiV2hPSUtIdFdRLUJOMkFiOW1VWm9VTVotTENqb1lOTl8yc21BX2tlZVF1VUYybTBtOHZCYXZwU3loamtIaWVUdlZwUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips - Reuters",
+      "status": "RSS report · Dec 16",
+      "publisher": "Reuters",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Reuters · original report",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5"
+        }
+      ]
+    }
+  ],
+  "launches": [
+    {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "status": "RSS report · Dec 16",
+      "publisher": "The Verge · AI",
+      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+        }
+      ]
+    },
+    {
+      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+      "status": "RSS report · Dec 16",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
+        },
+        {
+          "title": "NVIDIA Developer · related coverage",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm1yRklYNUhyT2ExMDkwUVdUY3U3UlY3Q01XMW5idlFwNjd3U1JoOEROZHJUN25mYklFYTRWZ2Exb0k3LTh1b2xaQkFpUnNtanhqMWVYaGlhNXJtTmVNZXc4cFhCVVlWajhFMnNoMU1xZWlKcms0SjB2djl5U1ZWc0ZEajJMaElLTnFzOU1pV1E0SFRvb25GTGcxcFh2SjBjTDFhSUptd2pVWTg?oc=5"
+        },
+        {
+          "title": "Tom's Hardware · related coverage",
+          "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPcjFlZ0Z5bWhJSmpJMGNkSnhBQm9PRjlzSzUtdEpiX3NOc1RHM014UkttSXFOcVdWbVpjYlowdlVpUDVJcHlraTBPV0Z1empVN0pyWjdZR1lDWi1HTUVFM2tvR3h0ai1Xc3J4SlBRN2VxT041TFgxU2dWeEQ0X3R4MjNsWTBfNGxYU0VQdzZDWFExZ3d4cGpnRjJ1ZG5EMnlDT2tfcWpaNmhfeWRkdkJUNzZvNm8yaEd5MDlJNkNXUUhWeE5OM21Qb1JkVlN2WmFDWllfRXVLeGxVTzdWbnZQbldYX2lCMFB1Z0FVd3hCY0JraWJkYkZZZTVmM0VXZnp6cGU1U2xpdWQ3U2FfeEcwbTlXQnZoZkFIQnAzU0p6ZTJMX3VEbnpXV2RqOWQ4M01ZU2w5NHoyRWpneFhuRnRGRHVYZUcwV2RwcVJfamI0aU9EZXFuUGctYTAxZmphVlVzZmduT09XbGQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Certified Wrong: How Knowledge Representation Shapes Cost and Silent Failure Under Drift",
+      "status": "RSS report · Dec 15",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.23811v1 Announce Type: new Abstract: Modern agent stacks compile organizational rules into symbolic verifiers, semantic layers, or ontology gates. On volatile operational rules, keeping those compiled artifacts synchronized with moving upstream systems is hard, and the gap introduces two under-studied behavioral failure modes: verifier complacency and alarm rubber-stamping. Holding one supplier's rules strictly identical…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.23811"
+        }
+      ]
+    },
+    {
+      "title": "Certified Capability Identification in Controlled Probabilistic Automata",
+      "status": "RSS report · Dec 15",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.24038v1 Announce Type: new Abstract: A probing agent interacting with a system to decide which of its hidden properties is active often faces constraints that standard active testing ignores. For instance, a probe could become available only after earlier actions establish it, and it may irreversibly destroy evidence that a later decision would need. Despite usual setup with freely repeatable queries, this analysis focuses…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.24038"
+        }
+      ]
+    },
+    {
+      "title": "TutorForge: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma",
+      "status": "RSS report · Dec 15",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.24061v1 Announce Type: new Abstract: Large language models are increasingly used for tutoring, making one-on-one instruction available at scale. Recent approaches optimize pedagogical behavior or dialogue outcomes, but their objectives do not distinguish learner reasoning from reasoning supplied by the tutor; assisted success can therefore be misread as learning. We introduce TutorForge, a self-calibrating multi-turn tutor…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.24061"
+        },
+        {
+          "title": "arXiv · Machine Learning · related coverage",
+          "url": "https://arxiv.org/abs/2612.23707"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+      "status": "RSS report · Dec 16",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Jalapeño Chip Beats NVIDIA by Up to 17x Per Watt",
+      "status": "RSS report · Dec 16",
+      "publisher": "The Neuron",
+      "summary": "OpenAI ran Meta’s 816-billion-parameter AI model on its first custom inference chip and delivered up to 17 times NVIDIA Vera Rubin’s throughput per watt in a new SemiAnalysis benchmark. The implications for the cost of running AI agents could be enormous.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/news/openai-jalapeno-chip-nvidia-17x-per-watt/"
+        }
+      ]
+    },
+    {
+      "title": "Did OpenAI Really Solve a Million-Dollar Math Problem?",
+      "status": "RSS report · Dec 15",
+      "publisher": "The Neuron",
+      "summary": "OpenAI says its AI has solved Beal's Conjecture, a math problem that has stumped researchers since 1993. An MIT mathematician independently checked the formal proof, but there's still more work to do before anyone collects the $1 million prize.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/"
+        }
+      ]
+    },
+    {
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "status": "RSS report · Dec 15",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.22981"
+        }
+      ]
+    },
+    {
+      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+      "status": "RSS report · Dec 15",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver methods, configurations, and complementary procedures. This has made it increasingly difficult to identify which method to use on a…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.23020"
+        }
+      ]
+    }
+  ],
+  "signals": [],
+  "briefs": [
+    {
+      "title": "AI hasn’t just changed the rules. The game itself has changed. And the game is afoot - CIO",
+      "status": "RSS report · Dec 16",
+      "publisher": "CIO",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "CIO · original report",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkVYV3VDaF9zS1BpWmhvM3pmZXNYWFlLTWRpVS1DYW1hS1lvRFA4ek4xWHlvNk8wLUZ6THd4d0hxelZRdWxHUmF0V0ctNzM2R0lqb19BWlBtcmFFemozeEZybC0tYnJZSjhjcEExRXZwanRQazJlc3dINEowWmxMN2Y4NUtIZ3FfMGNBU0xTUVlkd3BQaXVpclpnVFB1U0FQZ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’ - The New York Times",
+      "status": "RSS report · Dec 16",
+      "publisher": "The New York Times",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The New York Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94OHdPU0lqMWotTHhvMTd4cDJBRmRvREhvUUIwNEFOLXUxSFhhSVhLb0k1d3JVTXk3V2I5Y250WUdkbzR6MEFCLVRLZEVvbFpLc0o3UG9PQ1JVaFYtOVZCWTVpY1BOYWZfWDFBek9vMkNhR1dGNVBzdk5n?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "status": "RSS report · Dec 16",
+      "publisher": "Hugging Face",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Hugging Face · original report",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+        }
+      ]
+    },
+    {
+      "title": "Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing': Riley Walz even used AI assistance to dodge one-on-one instructor…",
+      "status": "RSS report · Dec 16",
+      "publisher": "Tom's Hardware",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Tom's Hardware · original report",
+          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOR3ViZGN5VHZpaF9YLWZnWk1LRkw1eUlVaDF6eTR3aVZKamxZbnl2OHZsZkNndDQ5OTlZLVRQWF9qR0lqZHBjNkVpRERNNGlhd3lpa0E0ejUwZXR4bW9GaFpPdm9nWjFHc3VRYjBlSEpkMUtGb0JWWjdQUElfcjlQdURhcmZEOUp6dENrQnVBZ2l5Wk5Cb0FFSjlmVDdFLUg4TVhfUndIZXU4OE12clBUUmZnc05ZUE5mUmZBcm1nMkVmSlluSDQ0b0hUUzExNG5may0zRnBzbUtqOFlzSTg3dEJxRUJmdFFJWFBjSkNPR3k4MmVBWlVmcVUxcmFRd1BSaHpRRE1jV04yVzQwd2hNeXRkSGIxQnlzbldTZjZaeVJFU2g4em1yOW8xbWNhMHZfc2ktMTU1NmZBMFpZQkVYMEx4MlNaVUJHQ2JVUUhSLThxTC14MGJrcUxldXh2QThBcHN3TzZ4YTMzMXFMUTc2RXUtSGpmQ2xiLS10Q2RseFM1MDQ?oc=5"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2612.16607"
+        }
+      ]
+    },
+    {
+      "title": "'Things Will Actually Start to Get Wild': Box CEO Predicts AI Agents Will Upend Software Built for Human Users - Benzinga",
+      "status": "RSS report · Dec 16",
+      "publisher": "Benzinga",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Benzinga · original report",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWTBmZ1ZFR3JpUk94c0x4X0xKODZnemlxQWVTbFEwWVdtaENKQ2wzYkxCUmhaSEhrMTMyRlJBQ2hrYUh0Uk5vR3FULTJOMDhvQTluYW9wcmtqVkxNVGxacnNuX0gzQjlkOXRCNkZFeXIzTkFraDhsTkl0cklTZUlSNmdLSjNPWmV3eGwxZVlVd0pXdzRJUllPQ1dpc09fMkoxRGFmeG5JTlF0ZjVCaDNtVUxvUE1nVTVJUzF1RC1naml1aklXaXc1WF9SdTNOTERZeFRTUTQ4aUEzXzRmWWppd0ZGZkEtWHl6OXlQV0Z2OXVZQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+      "status": "RSS report · Dec 16",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/"
+        }
+      ]
+    },
+    {
+      "title": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens - Axios",
+      "status": "RSS report · Dec 16",
+      "publisher": "Axios",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Axios · original report",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95UlI3Um5NQTdqSTVwV1h0RDhvdm1QQXZpMDM5TmZ4czB5YWZxaFI5STduMV8tMG0xd0ZfOUVrdnlCX1REa0hxY1c0RnlHV29SYnIwdVlnMWN4RzFHWGFDbmJsMHkyaDhZbUNmRzNJelZpR2ZqNVhodVVmbw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Why Are Nvidia’s Chips So Important to the A.I. Race? - The New York Times",
+      "status": "RSS report · Dec 16",
+      "publisher": "The New York Times",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The New York Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FeGYyUjJkMlROZmtDUG8zdGZZeHM1bnlIQjQ5ZFJvY3llVXV5OWFRU0JmMU44SjZja0YwdkRJcEhvTXR1anFLRDF4cEtleG42OUlPcVNjTE1hQlZUNnd1N2hYTzJ6WU9hMXQwNnN6Q0txUElVdWZZ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Video: How Nvidia’s Chips Transformed A.I. Technology - The New York Times",
+      "status": "RSS report · Dec 16",
+      "publisher": "The New York Times",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The New York Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS2dqQTZPQVV2S01sMy1Najh3UWJTYTV2NFdDSFlzSUkyaXdfSVB6MnNtOG1qV0FVOE1lYl93QVBLY2xaeml5OVY2Mm1GdDVaaV9hY2ZYb0xkR2hVNTdTaFBYc3h2Q0M3OVdEa3NKOUVzY2JUQlA5MVEyNHFtbU1nZQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Actions employers can take to address higher costs from artificial intelligence - Substack",
+      "status": "RSS report · Dec 16",
+      "publisher": "Substack",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Substack · original report",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFRQQlhzXzM4M1d6RlRmeWJGS20tWEdTN3NEbEh2aGNzQ0hVSnBoSWdta1I3Yk5UV3JkUFJYdENGZUpMWkg0MnRFMEtRWVVtYS1jd1UwNjhRVTVOeTFNdVdLdWdZV2dsQ3F4aExqeHBGM2dKM1AzTVVxejJ1WlRod1BhUWs?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Meta barred from blocking rival AI agents on WhatsApp in Israel - CTech",
+      "status": "RSS report · Dec 16",
+      "publisher": "CTech",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "CTech · original report",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oczdWalYzbFkxckNOQlhPOFRxOXNGdnJsNFg1Nk9vNzh1bEVoMGtkQmxIWmM0eGRYTGk3MklISmtyTmpZSFFmamdDTXhjRGV5RGlYd3VYbWd4WjNxeFAtUEowNHZnWk0?oc=5"
+        },
+        {
+          "title": "MediaPost · related coverage",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0poY2stRlBISXlRbTNXbG5XRXVYMnVjYzVVTUdhRENuQVlDMVYtTmQ3QmhkdGppcGxRdTMzWEdaWGdSdGdaeUk1NTE5TGNPejhhQ0ZGWVNNd0czQ2Ytd18yZTRDUFB5SDFqbjRjWE4wbWY3YWRPelVvbzBuRHpkZWlWZlNNRHNJdFMtLTNNYk9FMDhZOFZZbmg4YTZXeTFaTDAzRW1B?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "😺 Anthropic has 43,000 AI agents at work",
+      "status": "RSS report · Dec 16",
+      "publisher": "The Neuron",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/newsletter/anthropic-has-43-000-ai-agents-at-work/"
+        }
+      ]
+    },
+    {
+      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "status": "RSS report · Dec 16",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/"
+        },
+        {
+          "title": "The Neuron · related coverage",
+          "url": "https://www.theneuron.ai/news/google-lyria-4-rewrite-song-without-starting-over/"
+        },
+        {
+          "title": "MarkTechPost · related coverage",
+          "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/"
+        }
+      ]
+    },
+    {
+      "title": "AI agents move into BI’s ad hoc query queue - TechTarget",
+      "status": "RSS report · Dec 16",
+      "publisher": "TechTarget",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "TechTarget · original report",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazV4dFNBMzZhcmk1MjlBdkJiZ2JvSURBTmpKN2VIdGRESjgyRU9OTGNUcWFHRDBfV3dZTnNueU9rSXhPZ2ZidjlIT1lsNFBHTl96QUFNSGdCV0VoSnUxUUdZeVFuZG5MVGd6amFxSzVDZXNVd2JmaDlzZ3ItSVNnRGJCRGQyRGk1d1E?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Before deploying agentic AI, every enterprise needs a ‘Bezos memo’ - CIO",
+      "status": "RSS report · Dec 16",
+      "publisher": "CIO",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "CIO · original report",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWkRNWGthaE5oQ2ZHbW5adlV1S3ExaEUtUHRCaTU2Y3pDZXRuTV9kWjBTTUpVZ1MzeGRRcW9rWml1U2kxTU41SkI3aTNZdk1sbXZ6UVRuakVmTnhPS1BkdWExblNCUkFNUUhRWmNXbGxiVzUxOVVDM3p0ZVF4SXpuMnFmam5JVnQ0OHdWTFpCRF9abEp3WHlfeWFZNmF3R1BTbUVUOUtDcw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI swarms are here. What security teams should know. - CSO Online",
+      "status": "RSS report · Dec 16",
+      "publisher": "CSO Online",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "CSO Online · original report",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDZCN3VucWdBaE5RVEQ3c01NU0xmVjNsa1liM0lBNzB0elVFaVFXaFN2bjBqeHFIVjQzdWZvSGJzeF9DcHJNbmVJU0M1R1Vmek1oZlBERVhjNlJrb1Q4WXh0WGdwNHRlSDZJSGU4dmU1b3NiaEN1b3RvSzVQU25fX3FHcDRVUmlRdUlsWmhRVl9hZ2ItMWY4RDRxM1ctZw?oc=5"
+        }
+      ]
+    }
+  ],
+  "giggles": [],
+  "giggleMemes": [
+    {
+      "image": "/images/ainews-giggle-2026-12-16-1.svg",
+      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
+      "topic": "AI workflows",
+      "title": "“Artificial intelligence drives divergent” looked like one click. The checklist disagreed.",
+      "lesson": "Break a broad request into steps you can review."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-16-2.svg",
+      "alt": "A robot presents a server rack to a very unimpressed electricity meter.",
+      "topic": "Compute costs",
+      "title": "“ChatGPT’s Skydive is a” invited the power meter to the meeting.",
+      "lesson": "Track energy and infrastructure alongside model performance."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-16-3.svg",
+      "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
+      "topic": "AI agents",
+      "title": "“BankThink Banks must place” reached the button. A human kept the final click.",
+      "lesson": "Keep a person in the loop for purchases and other consequential actions."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-16-4.svg",
+      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
+      "topic": "Vendor access",
+      "title": "“Artificial Intelligence and Cybersecurity:” asked who else could read the prompt.",
+      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
+    }
+  ],
+  "incidents": [
+    {
+      "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released - AP News",
+      "status": "RSS report · Dec 16",
+      "publisher": "AP News",
+      "summary": "",
+      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
+      "sources": [
+        {
+          "title": "AP News · original report",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "status": "RSS report · Dec 16",
+      "publisher": "The Verge · AI",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+        },
+        {
+          "title": "NPR · related coverage",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+      "status": "RSS report · Dec 15",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe before advice, allows only prior exclusions from the quality count, and treats missing proof as unknown, not known failure. It locks the…",
+      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.23011"
+        }
+      ]
+    },
+    {
+      "title": "TraceGym: Failure-Driven Environment Synthesis for Training Terminal Agents",
+      "status": "RSS report · Dec 15",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "",
+      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.23755"
+        }
+      ]
+    }
+  ],
+  "oneIdea": {
+    "title": "Today’s lead: The 3,000-Year-Old Law That Could Tame AI - Time Magazine",
+    "summary": "",
+    "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
+    "sources": [
+      {
+        "title": "Time Magazine · original report",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnNRMk1pRUtpazNOSDRBSFBCV2FwczZsdnByclRwNWRBWXpRZVJQdjVGTnNJTHJjMEptVzlUWlpTYlc1aURmUzZSVkd5OFZXUUEtWFpPaDVKRk1Bb0hmcEs2T0pDRGlkV3JnTmowcVBmdFpyVDRWaTRsNGxzaTlvTC04WVM?oc=5"
+      }
+    ]
+  },
+  "takeaways": [
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents - Bloomberg.com",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Bloomberg.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/"
+        }
+      ]
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "priority": "Read today",
+      "title": "Check the source behind: OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Advancing frontier cyber defense with Gemini Titanium",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "Google DeepMind · original report",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Eightfold AI launches workforce intelligence that puts enterprise skill and talent knowledge to work - SiliconANGLE",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "SiliconANGLE · original report",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTnh2cEhxN05SRGhTWEJBUkg5TkNuWjU1TjBYbFM3M1B2U0xsWHB3VC03TkFodGx1MEl2OVI4RXBDZlZGY0JJbTFsaXhid1hLZkFESmUzZjU1ZFAyTDVobnVNVDU2U0pqb01iY0JPZG15X0Y1ZHNzVzRweTY4YU1YT0k1UlJOV0FSRzVWcExtY0xsUE5TZk9ZaG1VY3EzTTBTX2NVWVR3d2U1YnhsWThuT0RBdEhHbXBYTDMySG9qUUd6X2tKN1l0bF93U2Qxb1dhSl9F?oc=5"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "title": "RSS feeds and source verification",
+    "body": "An RSS feed is a publisher’s machine-readable list of recent articles. It helps collect headlines in one place, but a feed excerpt is not independent verification and may omit important context.",
+    "tryThis": "Pick one item in this edition. Compare its feed excerpt with the linked article, note what context is missing, and look for a primary source before sharing a strong claim."
+  },
+  "notes": [
+    "Compiled from public RSS feeds. Feed excerpts are publisher-supplied and have not been independently verified; open the linked original before relying on a claim.",
+    "This is a curated scan of the feeds listed in the generator, not an exhaustive index of all AI coverage. Items are limited to dated posts from the last 72 hours; links already used in earlier editions are skipped.",
+    "Some configured feeds were unavailable at generation time; coverage may be thinner than usual."
+  ]
+}
