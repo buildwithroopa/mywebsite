@@ -4,6 +4,7 @@ on:
   schedule:
     # Pacific-time retries from 6:00 through 8:45 a.m.
     - cron: '*/15 6-8 * * *'
+      timezone: "America/Los_Angeles"
   workflow_dispatch:
 
 permissions:
