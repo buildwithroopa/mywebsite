@@ -1,0 +1,583 @@
+{
+  "editionDate": "2026-12-20",
+  "timezone": "America/Los_Angeles",
+  "cutoff": "Morning edition",
+  "editionLabel": "Daily issue · RSS edition",
+  "lead": {
+    "title": "Concerto Biosciences is tapping into the power of microbial communities",
+    "status": "RSS report · Dec 18",
+    "publisher": "MIT News · AI",
+    "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+    "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+    "sources": [
+      {
+        "title": "MIT News · AI · original report",
+        "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
+      }
+    ]
+  },
+  "critical": [
+    {
+      "title": "Artificial Intelligence Reaches 25% of Energy Work Tasks - Environment+Energy Leader",
+      "status": "RSS report · Dec 18",
+      "publisher": "Environment+Energy Leader",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Environment+Energy Leader · original report",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGd5NjhPRDZRdW9DdHhYanUycmNYOXczaFBKSUdhbHRwREtadVVTZTNwWG5BLUxFczA3NUVwek5YdXhDQzRaanJjZVhLWVF0eEIxNE1GMHluWmUxcm40ZU82bUxON2VJWGQ4U0xMS01xbGs5bzlNTGd2aWo1WUNvZENBY0dfVnRrZkpZTzVKMEYxS2lzRHpPd2otTmtjR3d2SXkzeQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals - Nature",
+      "status": "RSS report · Dec 18",
+      "publisher": "Nature",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Nature · original report",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet - CNBC",
+      "status": "RSS report · Dec 18",
+      "publisher": "CNBC",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "CNBC · original report",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdy10dF91Tjg1SjFJS21JWEs4Q0JLMVczd0hDYjA2WHAtY01sZTRpWUNuSjZMdVpONl9LaUJmdWNfa0R3TUpLMndqcHN2QW11aFZ2OExsV3VDZVVYT2h5VFZxX1ZhNEFRWnZqZkw2SlFIVllxZl9UckNwN1J0X3FWOGxqOEF5dkMwQ2ZJb1A2MzlXeVZrQmZNNEw5Q3hPWjDSAaQBQVVfeXFMUEZOVmxkWktfQnpEdkZZYnpQcjhXTkdCM2p2NlpzWFh0M3JQSS02c2NkSm5UWDNabm9zSTJkdGl2RW5ld2RZRGVOWHFnMndyUzVjTm1VbzdFTUdBaElSTmlvamY4WlJWUmlyU2FhZ05JcEdmXzVXcTcyWmpUZGhEZHFlNHF5NC1xMzJGYkdPNEY0bV9QZDJSQXZZQ2dpcjUyc1VUVFA?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports - WSJ",
+      "status": "RSS report · Dec 18",
+      "publisher": "WSJ",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "WSJ · original report",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTlCV1RVNUdTeFRCb3pVU3hEMEk1VV9xSDlGNFpDUG1aVi13Mkw0N2tkSXZ6MXp5cGlDUWMtdUtnS09IT3RjTEdUeDVoSnhWZ21UZjdIZG1aZllRc0JoNE44R1pobkhHQmJ3ZDF2cEFBOWVRdDJiZjQ5THU0RURkNlRfbVg5TDUxMmNwc0F0VEc4VXdVMHpiekJXT0UzTXNG?oc=5"
+        }
+      ]
+    }
+  ],
+  "launches": [
+    {
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "status": "RSS report · Dec 19",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"
+        }
+      ]
+    },
+    {
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "status": "RSS report · Dec 19",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/"
+        }
+      ]
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "status": "RSS report · Dec 19",
+      "publisher": "The Verge · AI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+        }
+      ]
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "status": "RSS report · Dec 18",
+      "publisher": "TechCrunch AI",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        }
+      ]
+    },
+    {
+      "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence - Georgetown University",
+      "status": "RSS report · Dec 18",
+      "publisher": "Georgetown University",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Georgetown University · original report",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlE0M2ZnWno0SzExRk1HOURxVTNvaDhLWW5CNzdZaWdZSjhFZDkzczZuZGVZNURoNTZsS0V0UkNJdFF1RXhKblQ2Ull5WS0yQThkTlJTM0d3UDU1YnJBbllyRjlBRndrT2d0ai1CeFZIUTRsWFdReGtjaUx6RHM4NnJ2dVViSTB6cTd2Mzl4cWZFS0xfTGNoN2VRYk5kSzJRWXE2bnB5Q0cxSS1ZUE9mUXRsa0dfNG41UklZSnd1MXdlVnI1LTU0cHVZTFdsc1E?oc=5"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "Is Anthropic restricting AI research for safety: or to ‘kneecap’ its competitors?",
+      "status": "RSS report · Dec 19",
+      "publisher": "TechCrunch AI",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI says its researchers struggle to understand decisions made by AI agents - Anadolu Ajansı",
+      "status": "RSS report · Dec 19",
+      "publisher": "Anadolu Ajansı",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Anadolu Ajansı · original report",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFIcGNRaVFiZDFYQ2dpY3BuMkMtZkNHRHNoSUtFajlKRl9zNUt2TVc4bHR1TFZkQkdfNmtyaWlKWWIxcExPTXRWcGk5aUlfV3lTVnJfZGxZYTRwbnJJZU1EMFZhVVBBRWhHS1RRbDNQMU92LWoxNk5DSVFzSV9OODFMOVVMY3pUc012eEcwY2ZNemlpamU5VGtRdEF0M015UlRQdWRXV0RCODcyVWhLRVFDTzZDdmxCLTFuSTZOcmxhTElUMkVtZmdlM3B4TExm?oc=5"
+        },
+        {
+          "title": "Türkiye Today · related coverage",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTzJxWjRVd3luemN2OVkxOFBwSE9ZWGV2Nk14aVVPeVEwOFQwQkM0c2dlaXZoenMwa0JxMzlsNnZSbWlpczdvNDNHVnFhckNaaFEtVWpLYk1pclVtbWdTM3FMSVB1cjlEdjkzN0QtUGZEMjFFbHlMZ05YU3pEUUkxSmJDY2JzN0xKUzNRZkpqVlp3dUs2WVduQkRzaFBaYUhSbWE0M2ozVHdsNTJwdXVNbzVR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "News - Army researchers pioneer design for future energy-efficient AI chips on the battlefield - DVIDS",
+      "status": "RSS report · Dec 18",
+      "publisher": "DVIDS",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "DVIDS · original report",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkR2eXFJc2gzemVxSDhBNDJYV04tckNRUzVQYnVEcGRPamplbWNTblZiNGt1Snl1Zi1ab1JGbldmdXRURHJsXzVHUGNWTWFmWFM4T3dhTkw4cnZhVXdTX21UVEozZThUcExrZUhOZU0xQXpEVHZWVzJhYjN5bm9vTV9LcF9TT2kyTHpwLUlBdWpYaGZYZGtadERBVU90dXZ2OU4tWVdYY1pab2w3d19QYTNLSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "status": "RSS report · Dec 18",
+      "publisher": "The Verge · AI",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        },
+        {
+          "title": "The Neuron · related coverage",
+          "url": "https://www.theneuron.ai/news/anthropic-claude-conjectures-biology-grants/"
+        }
+      ]
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "status": "RSS report · Dec 18",
+      "publisher": "OpenAI",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "OpenAI · original report",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ]
+    }
+  ],
+  "signals": [],
+  "briefs": [
+    {
+      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "status": "RSS report · Dec 19",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/"
+        }
+      ]
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "status": "RSS report · Dec 19",
+      "publisher": "The Verge · AI",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+        }
+      ]
+    },
+    {
+      "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure - ABC7 Los Angeles",
+      "status": "RSS report · Dec 19",
+      "publisher": "ABC7 Los Angeles",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "ABC7 Los Angeles · original report",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UdIB5gFBVV95cUxONG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Artificial intelligence is catching hidden lung cancers in South Florida - Sun Sentinel",
+      "status": "RSS report · Dec 19",
+      "publisher": "Sun Sentinel",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Sun Sentinel · original report",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXFFOFhibzYxbXl5U0NYSFdUY05mazBmNm9ybjg3QzE1bV84WUxDdElWUm5FeEdLZ0x6eUhsLVd1eC1xNnZodlljUEZxNmNEblppSTdicWVTX2JvQ2RnUnVxdDNma2QwcU44Qnl5VXl0eXJjNVYxNEItQzhiTE1yUk83TC1aZFR4eWJHVHJrOGg4czRZd0RGMXM3LWNaR1piLVVBUE11cnd4dlJzRUlqZUoyTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "A surprisingly simple way to stop the AI race - Vox",
+      "status": "RSS report · Dec 19",
+      "publisher": "Vox",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Vox · original report",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjBkLVJGdnVUa214QmhRVHBYTUxXZmprcnlGSFlDOFdXd3JrcXIxS1FuVVA5dEZHcUFmNVRGQ1lsNWh3bnNFQzB6MFJGRXZUWWxCWDZxTlZ3X0NlU0kzSm5meFRZdWp6Sm5uWGZlSW82M3VBcm92T2IwdDNONVFULVBqMC1ybldZ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "The Case Against Banning AI Chips to China - The Atlantic",
+      "status": "RSS report · Dec 19",
+      "publisher": "The Atlantic",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Atlantic · original report",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUk9sZXg4MlVfNGxRX0F2QWE0ZXRZMEt2QVlrd3U1eUh1NHA0X2RxNTg0M0Z6SjQ1MWhrakdlS2JMYV9qdDUzOWVSWl9hMXQ5RmxJaXR3WTAtaV9KeWtFZGh1MmpjdXM3MGxEbHVveFBZbmZGZkpZeUcwbXFnWElhZDRvMHZ5MU1xY1hRRA?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic’s 43K internal AI agents create gridlock as automated bureaucracy expands - Beinsure",
+      "status": "RSS report · Dec 19",
+      "publisher": "Beinsure",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Beinsure · original report",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3UG9SWnA5U3h1aUxMZkR6SnJFVFczd2stQndQR2FiU0ZhS09hZENlNVZWQ3pnb3JPcGtWSTZURF9ERWNmWGZ6REdfTURKZDBGM2g0M3hnWno0dlpBdEpfeDY2cGlSVUR5Y21wSzRwdVZieFlsUjdoRldmZnE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Why is the world fighting over AI chips? - Al Jazeera",
+      "status": "RSS report · Dec 19",
+      "publisher": "Al Jazeera",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Al Jazeera · original report",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "status": "RSS report · Dec 19",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/"
+        }
+      ]
+    },
+    {
+      "title": "Who Signed Off on That AI Agent's Action? - HackerNoon",
+      "status": "RSS report · Dec 18",
+      "publisher": "HackerNoon",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "HackerNoon · original report",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UWkNOVkt1NDVCZzdRMHZ0YXk5SlpmUkhmNUlPRW95MEJjT1NnTm93Rk5kdGVhVW9pd0hvTmdBeTV0ZXVPeU9LUm5ZczNnTUkwcU51dUxCWDJYZVBISjNnckdWOVFGN3Y2eW00SHVPVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties - The New York Times",
+      "status": "RSS report · Dec 18",
+      "publisher": "The New York Times",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The New York Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Re The Tech Topic Index: \"Artificial Intelligence\" Falls 37% as \"AI Coding Agents\" Jumps 448% - HackerNoon",
+      "status": "RSS report · Dec 18",
+      "publisher": "HackerNoon",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "HackerNoon · original report",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHZHVVFOTlZDcVVVZkh3V3dFWEpPeGN3YTNXaGdYdUhpSUNvaDlVSzZtdDBQODhmVWJ4Mk9RaU5jY1JsQ2xpZWdiZW5Xc3ZPTWlwUEhwZHQ1anZlSHFWOUhsbTZ5bTB1bE9HeE42U3MxV2pXLUlVX3M5MEFFMjBVY3ZSbDJDWV82UTlhbXdDY0xpdF94dERHWnNLbFl3WXlVV2RQTWE1YTg5dENzZ05ScXpDQm5CcVBTSW9WR3Q4ZXpTaUx5Q3F4Q1lSc3hIQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "status": "RSS report · Dec 18",
+      "publisher": "The Verge · AI",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        }
+      ]
+    },
+    {
+      "title": "Brookhaven, Microsoft Hackathon Yields AI Agents for Synchrotron Data - ExecutiveGov",
+      "status": "RSS report · Dec 18",
+      "publisher": "ExecutiveGov",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "ExecutiveGov · original report",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1BWQnFaWTRod0NWY1U4OHd5ZDF1N3pEMDc3aFAxNGp3eEp1bmNJS0hBalNzWEtSbWVaLWtNUUVQU0hJdHZwR0xDVmpfNElpUHZLVWtzdUkta1JwTUd5TXVWWTd3MWFuaFZ1X3NIT0hUVThRUGZ1bEpILTJlaWRtVlY2eWlsWEpmZFBVQ0FGVE1zY21aQVZJ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "York Students Explore Readiness for Artificial Intelligence - York College",
+      "status": "RSS report · Dec 18",
+      "publisher": "York College",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "York College · original report",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Warner Bros. Discovery Hands Invoice Errors to Seven AI Agents - PYMNTS.com",
+      "status": "RSS report · Dec 18",
+      "publisher": "PYMNTS.com",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "PYMNTS.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEpHaHNNc3dpQ0VJOUF1QlUxZTNIc3NaOEdQSWIwa2J2WjFOcTlocl9femc0Tl9BcXVIelZGazFLLWM0OS1ac2VtbW5kVUtSalRkM0VtZUVyMjdGemF4NE1DLW9kbzdMYzV2RGlTSU0zMnZiYVVubG5fckloNE1KWEhiOE04dVVtTmVmcy11Qkl6cFJhVERldks2VFRqdU90ZmJBMnlqMmxtcHY1d1BoUEFGMmVqeEE?oc=5"
+        }
+      ]
+    }
+  ],
+  "giggles": [
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "status": "RSS report · Dec 20",
+      "publisher": "TechCrunch AI",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "whyCare": "A small reminder that AI news has a blooper reel as well as a roadmap.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+        },
+        {
+          "title": "TechCrunch AI · related coverage",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+        }
+      ]
+    }
+  ],
+  "giggleMemes": [
+    {
+      "image": "/images/ainews-giggle-2026-12-20-1.svg",
+      "alt": "A smiling robot sits in front of a laptop surrounded by a few oversized browser tabs.",
+      "topic": "Agent testing",
+      "title": "“FAA whistleblower says AI” looked like one click. The checklist disagreed.",
+      "lesson": "Try a workflow end to end before handing it to an agent."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-20-2.svg",
+      "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
+      "topic": "AI agents",
+      "title": "“Anthropic AI agents asked” reached the button. A human kept the final click.",
+      "lesson": "Keep a person in the loop for purchases and other consequential actions."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-20-3.svg",
+      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
+      "topic": "Vendor access",
+      "title": "“‘Everyone is a target” asked who else could read the prompt.",
+      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-20-4.svg",
+      "alt": "A small robot stands beside a comically large server rack and an electricity meter.",
+      "topic": "AI infrastructure",
+      "title": "“Our favorite Installer things” invited the power meter to the meeting.",
+      "lesson": "Compute plans also depend on power, permits, and financing."
+    }
+  ],
+  "incidents": [],
+  "oneIdea": {
+    "title": "Today’s lead: Concerto Biosciences is tapping into the power of microbial communities",
+    "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+    "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
+    "sources": [
+      {
+        "title": "MIT News · AI · original report",
+        "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
+      }
+    ]
+  },
+  "takeaways": [
+    {
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ - WSJ",
+      "summary": "",
+      "sources": [
+        {
+          "title": "WSJ · original report",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        }
+      ]
+    },
+    {
+      "title": "Artificial intelligence strengthens business representation in Bolivia - International Labour Organization",
+      "summary": "",
+      "sources": [
+        {
+          "title": "International Labour Organization · original report",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbGNPdUZPQUZhV2YwZHR3ZHc3Y3lER1NQNEtVVnVlT3A2ekdOME1xNGtTNF9lMGJaY0g1OTA0TjhMSUY2YXFhdHROS3JaWnBvRDlQYXY0b1RkOXNydU94SDRDRl9Td3NVS2dBTlRraW1Sck1rWTFYMElJWDNYNU9xTW52TDFuOThvaG9CZ2dkUHdTaERqTGRlb2V2YVJORV9hQlZj?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying U.S.-China Tech Race and Nvidia’s Scandal - Broadband Breakfast",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Broadband Breakfast · original report",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZVdha21Lb3RxWlJOV2xlMjItVGM3dGVwc3ppakdKU3pGQzF3cGNfSWZxV2h6NkR0WUhXMDZra3ljemNfZVg2Nmc4Y2JuNG1vWGlxQk5OZVIxQ0NtbUFpdVBydk5IUGt6clZBT2pMeWxMVlhaV2c1NC1QVDBEUG5PeTlxWXN3WWJTanRBNW41THFrYVlSNFBLX1BkNExUdjV2eDRsdlVkVVg1Qmh6NUgzbFBweEMtUldTdXRR?oc=5"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "priority": "Read today",
+      "title": "Check the source behind: Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "context": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: How should NYC prep for an artificial intelligence boom or bust? - Gothamist",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "Gothamist · original report",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk1qVE10TWg2bVNUWEZNRE14c2Vtd1FJbGNiNnNxVnBpR1pGamdBaVFKZkVTQ1ppSWg5eE5CdldCaVAzaXR2OWdHdzZIS2NUaUFmT3VtakNiblQ4UnhSdEJNSUlCU3k4ZlVhV0RLMTM2OU1DM0I1ZnRjS0ZDdk5KWTdZcXZPckFxMHkxeGJKQzdYLWVX?oc=5"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "title": "RSS feeds and source verification",
+    "body": "An RSS feed is a publisher’s machine-readable list of recent articles. It helps collect headlines in one place, but a feed excerpt is not independent verification and may omit important context.",
+    "tryThis": "Pick one item in this edition. Compare its feed excerpt with the linked article, note what context is missing, and look for a primary source before sharing a strong claim."
+  },
+  "notes": [
+    "Compiled from public RSS feeds. Feed excerpts are publisher-supplied and have not been independently verified; open the linked original before relying on a claim.",
+    "This is a curated scan of the feeds listed in the generator, not an exhaustive index of all AI coverage. Items are limited to dated posts from the last 72 hours; links already used in earlier editions are skipped.",
+    "Some configured feeds were unavailable at generation time; coverage may be thinner than usual."
+  ]
+}
