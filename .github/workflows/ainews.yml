@@ -6,10 +6,6 @@ on:
     - cron: '*/15 6-8 * * *'
       timezone: "America/Los_Angeles"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/ainews.yml'
 
 permissions:
   contents: write
@@ -37,7 +33,7 @@ jobs:
           echo "Expected edition: $CURRENT_DATE"
           echo "Currently published: $PUBLISHED_DATE"
           SHOULD_GENERATE=true
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "push" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ]; then
             if [ "$CURRENT_HOUR" -lt 6 ]; then
               echo "Before 6:00 Pacific; skipping this early scheduled event."
               SHOULD_GENERATE=false
