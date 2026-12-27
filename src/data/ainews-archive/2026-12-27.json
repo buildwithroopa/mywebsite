@@ -1,0 +1,326 @@
+{
+  "editionDate": "2026-12-27",
+  "timezone": "America/Los_Angeles",
+  "cutoff": "Morning edition",
+  "editionLabel": "Daily issue · RSS edition",
+  "lead": {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "status": "RSS report · Dec 26",
+    "publisher": "TechCrunch AI",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+    "sources": [
+      {
+        "title": "TechCrunch AI · original report",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      }
+    ]
+  },
+  "critical": [],
+  "launches": [
+    {
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "status": "RSS report · Dec 27",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "status": "RSS report · Dec 27",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+        }
+      ]
+    }
+  ],
+  "signals": [],
+  "briefs": [
+    {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "status": "RSS report · Dec 27",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+        }
+      ]
+    },
+    {
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "status": "RSS report · Dec 27",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+        }
+      ]
+    },
+    {
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "status": "RSS report · Dec 27",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+        }
+      ]
+    },
+    {
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "status": "RSS report · Dec 26",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/"
+        }
+      ]
+    },
+    {
+      "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza - Palestine Chronicle",
+      "status": "RSS report · Dec 26",
+      "publisher": "Palestine Chronicle",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Palestine Chronicle · original report",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Meet Orion: A New Superhuman Optimization Software",
+      "status": "RSS report · Dec 26",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/"
+        }
+      ]
+    },
+    {
+      "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message - 13newsnow.com",
+      "status": "RSS report · Dec 26",
+      "publisher": "13newsnow.com",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "13newsnow.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5"
+        },
+        {
+          "title": "11Alive.com · related coverage",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVmh3SGxyNWtvVG1kY1J1R0h2Yzd0Tm4tWlZrOVRhWHRMSmNNZWFMa2FHMEFTS1hUN1JtYTloWXRzVDBTY2xPSDZSTU0ySTZUTWVOaEJUNVZZRmM0ZHlzT0N2VUNPMkxXMTQyZm05eEQ1dkJXMzZsQWt6dnk4SE5MeEptSUV1Tll0MG9YOWJuUTlWVWNDdzZ2VjRuTnBBdW5qVmtnMFhWNkpoWEZUN1hDaHAxcnowR1dDbUsxUVA5bC1jNHhUVVRSSkRDV3h6RU1kbkNCcHhjOVV5TzZKdWZDYzBOejFzQzE4VzZBMjBCck81b1BNLU1iUjlYSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "status": "RSS report · Dec 26",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/"
+        }
+      ]
+    },
+    {
+      "title": "Artificial intelligence is catching hidden lung cancers in South Florida - Tampa Bay Times",
+      "status": "RSS report · Dec 26",
+      "publisher": "Tampa Bay Times",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Tampa Bay Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "status": "RSS report · Dec 26",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
+        }
+      ]
+    }
+  ],
+  "giggles": [],
+  "giggleMemes": [
+    {
+      "image": "/images/ainews-giggle-2026-12-27-1.svg",
+      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
+      "topic": "AI workflows",
+      "title": "“Meet Superintelligence 1: A” looked like one click. The checklist disagreed.",
+      "lesson": "Break a broad request into steps you can review."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-27-2.svg",
+      "alt": "A robot uses a magnifying glass on a wobbly storefront sign and a long web address.",
+      "topic": "Link checking",
+      "title": "“The AI agents created” found a deal. The URL asked for ID.",
+      "lesson": "A fluent recommendation is not proof that a retailer is legitimate."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-27-3.svg",
+      "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
+      "topic": "AI agents",
+      "title": "“Is Hong Kong ready” reached the button. A human kept the final click.",
+      "lesson": "Keep a person in the loop for purchases and other consequential actions."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-27-4.svg",
+      "alt": "A robot presents a server rack to a very unimpressed electricity meter.",
+      "topic": "Compute costs",
+      "title": "“Can the US block” invited the power meter to the meeting.",
+      "lesson": "Track energy and infrastructure alongside model performance."
+    }
+  ],
+  "incidents": [],
+  "oneIdea": {
+    "title": "Today’s lead: North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
+    "sources": [
+      {
+        "title": "TechCrunch AI · original report",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      }
+    ]
+  },
+  "takeaways": [
+    {
+      "title": "AI-generated images and words still require human oversight - The Guardian",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Guardian · original report",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlPTHV4ZEpwMl9EMzV2QjVpcTdmaC0xMjdzUEtBRDZrMUxuQUdvVFlUMFd3V3k5TE50N280bnY3aGRLNWdhWV9JbEp5Y2gtTjdOeFg4aFluOEhDc3pXbm9jblhyMFg5eW1jTWI2eUZmVVNHV3cyUGJUUXB3RUVWOW1vZE9VREM4WlB2eHN1bms0eHVxZnk1bUV3MXQ4WnRLeTZ1bnFlTTBMTGVzdDJZ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
+        }
+      ]
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Google DeepMind · original report",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "title": "Will 2027 Be the Year When Artificial Intelligence Breaks the World? - WhoWhatWhy",
+      "summary": "",
+      "sources": [
+        {
+          "title": "WhoWhatWhy · original report",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNzJhMnl5am1aYzJldjA0cmFGVlpmcWs5VndKV1NoSGlkMmR2S0thV09kS19taThac0ZEelNGRUVGVUgzVnN1UFp0amxiejAwamRwZk1VeHpVLWF6dC10QnR4dU1DTF9rR1VzUE5zOGF1VW03ZmtlLV9wQUpfUlFTWVg5QnZvRHg0RFJQSVJxaGFQMHpNQ3lJX0IyMlRkZDRNeGxTSTV2ekZJaGRqSVE1eThueThrVDlTT2tjdGtTNXk?oc=5"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "priority": "Read today",
+      "title": "Check the source behind: 😺 Your first job might be managing AI",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/newsletter/your-first-job-might-be-managing-ai/"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Asia-Pacific ends 2026 on high cyber alert",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Britain’s safeguards against AI attacks are too weak | Letters - The Guardian",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Guardian · original report",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlVKUTZkSzJRclk2Si0tdGs1RFJvbGVMcEVYWXZoTTFaNEF0dnRfLWh5RHdialZjWGN5cElDcTNWaURia21IOEdON1BSZ2JKOVR2OWx3Zk5nWjUtUXFPZ2NKdWVMOUZ4OUhEczRwLXNuVHJJaVQ4emp5SVVycHhDaktXRkVqZWU0OXU3UWptdzRvQWt4WU5KTmNGR2xtcGZrOWhCWQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "title": "RSS feeds and source verification",
+    "body": "An RSS feed is a publisher’s machine-readable list of recent articles. It helps collect headlines in one place, but a feed excerpt is not independent verification and may omit important context.",
+    "tryThis": "Pick one item in this edition. Compare its feed excerpt with the linked article, note what context is missing, and look for a primary source before sharing a strong claim."
+  },
+  "notes": [
+    "Compiled from public RSS feeds. Feed excerpts are publisher-supplied and have not been independently verified; open the linked original before relying on a claim.",
+    "This is a curated scan of the feeds listed in the generator, not an exhaustive index of all AI coverage. Items are limited to dated posts from the last 72 hours; links already used in earlier editions are skipped.",
+    "Some configured feeds were unavailable at generation time; coverage may be thinner than usual."
+  ]
+}

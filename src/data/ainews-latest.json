@@ -1,221 +1,48 @@
 {
-  "editionDate": "2026-12-26",
+  "editionDate": "2026-12-27",
   "timezone": "America/Los_Angeles",
   "cutoff": "Morning edition",
   "editionLabel": "Daily issue · RSS edition",
   "lead": {
-    "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-    "status": "RSS report · Dec 25",
-    "publisher": "arXiv · Artificial Intelligence",
-    "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We…",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "status": "RSS report · Dec 26",
+    "publisher": "TechCrunch AI",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
     "sources": [
       {
-        "title": "arXiv · Artificial Intelligence · original report",
-        "url": "https://arxiv.org/abs/2612.39836"
+        "title": "TechCrunch AI · original report",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
       }
     ]
   },
-  "critical": [
-    {
-      "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40264v1 Announce Type: new Abstract: A netlist specifies which terminals connect, but leaves the drawing to the engineer. GUARD is a circuit design kit (CDK) [1] that turns analog netlists into verified schematics. A deterministic engine places devices, routes wires, and reconstructs connectivity from the drawing. When several layouts are plausible, a foundation model acts as a policy over a constrained set of structural…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40264"
-        }
-      ]
-    },
-    {
-      "title": "Feedback in International AI Research: Blow-up, Coexistence and Exclusion in Two Models of AI Capacity",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40335v1 Announce Type: new Abstract: Validated output expands AI research capacity, which in turn raises output. When computing resources are reallocated across countries, does existing AI capacity move with them? We compare two models with the same aggregate accumulation law. One assigns unshared capacity in proportion to current compute. In the other, each country accumulates capacity from its own output. With matched…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40335"
-        }
-      ]
-    },
-    {
-      "title": "MOSAIC: Multi-task Orchestration via Sparse Atomic Interpolated Control",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40343v1 Announce Type: new Abstract: Multi-task robot learning is not limited only by policy capacity, but also by the structure through which tasks share control. Dense sharing couples incompatible task dynamics in a common pathway, while expert isolation reduces transfer and scales poorly. We introduce MOSAIC, a sparse basis-sharing framework for scalable multi-task manipulation. MOSAIC learns a shared low-coherence…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40343"
-        }
-      ]
-    },
-    {
-      "title": "MMedVLM-GR: A Task-Aware Group-Relative Optimization Framework for Medical Visual Question Answering and Radiology Report Generation",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40579v1 Announce Type: new Abstract: Ranking responses to a single medical image does not directly teach a model how the likelihood of a finding should change across examinations. We propose MMedVLM-GR, which uses group relative policy optimization to train separate models for medical visual question answering and radiology report generation. For question answering, we reward normalized matches for closed answers and use…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40579"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2609.05090"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2612.36346"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2610.09355"
-        }
-      ]
-    }
-  ],
+  "critical": [],
   "launches": [
     {
-      "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40043v1 Announce Type: cross Abstract: In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "status": "RSS report · Dec 27",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40043"
-        }
-      ]
-    },
-    {
-      "title": "DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2608.00554v3 Announce Type: replace-cross Abstract: Dexterous object rotation is a sequential contact problem: each support, release, and re-contact decision must both produce the desired object motion, and prepare the hand configuration for continued rotation. Existing reinforcement learning methods discover such movement patterns through trial and error on specific robotic hand embodiments, without explicitly accounting for…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2608.00554"
-        }
-      ]
-    },
-    {
-      "title": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Computation and Language",
-      "summary": "arXiv:2612.39962v1 Announce Type: new Abstract: A language model can use context to choose how many and which groups of feed-forward units process each token. How much of the benefit can a new model recover if it knows only which groups each token type usually uses? We extract a lookup table from a trained router, discard the model weights and train a new model with the table fixed. On OpenWebText, the table recovers 85% of the…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Computation and Language · original report",
-          "url": "https://arxiv.org/abs/2612.39962"
-        }
-      ]
-    },
-    {
-      "title": "smqBERT: A small, specialized encoder for the Kazakh language",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Computation and Language",
-      "summary": "arXiv:2612.40523v1 Announce Type: new Abstract: Recent Kazakh language models based on the BERT architecture predominantly rely on conventional architectures such as BERT and RoBERTa, which lack several architectural improvements introduced in more recent encoder models. Inspired by ModernBERT, we propose a compact monolingual encoder model specifically designed for the Kazakh language. Our approach incorporates modern architectural…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Computation and Language · original report",
-          "url": "https://arxiv.org/abs/2612.40523"
-        }
-      ]
-    },
-    {
-      "title": "TRIDENT: Enhancing Large Language Model Safety with Tri-Dimensional Diversified Red-Teaming Data Synthesis",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Computation and Language",
-      "summary": "arXiv:2505.24672v3 Announce Type: replace Abstract: Large Language Models (LLMs) excel in various natural language processing tasks but remain vulnerable to generating harmful content or being exploited for malicious purposes. Although safety alignment datasets have been introduced to mitigate such risks through supervised fine-tuning (SFT), these datasets often lack comprehensive risk coverage. Most existing datasets focus primarily…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Computation and Language · original report",
-          "url": "https://arxiv.org/abs/2505.24672"
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
         }
       ]
     }
   ],
   "research": [
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "status": "RSS report · Dec 26",
-      "publisher": "TechCrunch AI",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-        },
-        {
-          "title": "The Decoder · related coverage",
-          "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
-        }
-      ]
-    },
-    {
-      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-      "status": "RSS report · Dec 26",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "status": "RSS report · Dec 27",
       "publisher": "The Decoder",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
-        }
-      ]
-    },
-    {
-      "title": "Researchers test AI agents on cloning popular open-source software without source code",
-      "status": "RSS report · Dec 26",
-      "publisher": "The Decoder",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
-        }
-      ]
-    },
-    {
-      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-      "status": "RSS report · Dec 26",
-      "publisher": "The Decoder",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
-        }
-      ]
-    },
-    {
-      "title": "Safe Automated Research",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.39815"
+          "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
         }
       ]
     }
@@ -223,7 +50,102 @@
   "signals": [],
   "briefs": [
     {
-      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "status": "RSS report · Dec 27",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+        }
+      ]
+    },
+    {
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "status": "RSS report · Dec 27",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+        }
+      ]
+    },
+    {
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "status": "RSS report · Dec 27",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+        }
+      ]
+    },
+    {
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "status": "RSS report · Dec 26",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/"
+        }
+      ]
+    },
+    {
+      "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza - Palestine Chronicle",
+      "status": "RSS report · Dec 26",
+      "publisher": "Palestine Chronicle",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Palestine Chronicle · original report",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Meet Orion: A New Superhuman Optimization Software",
+      "status": "RSS report · Dec 26",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/"
+        }
+      ]
+    },
+    {
+      "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message - 13newsnow.com",
+      "status": "RSS report · Dec 26",
+      "publisher": "13newsnow.com",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "13newsnow.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5"
+        },
+        {
+          "title": "11Alive.com · related coverage",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVmh3SGxyNWtvVG1kY1J1R0h2Yzd0Tm4tWlZrOVRhWHRMSmNNZWFMa2FHMEFTS1hUN1JtYTloWXRzVDBTY2xPSDZSTU0ySTZUTWVOaEJUNVZZRmM0ZHlzT0N2VUNPMkxXMTQyZm05eEQ1dkJXMzZsQWt6dnk4SE5MeEptSUV1Tll0MG9YOWJuUTlWVWNDdzZ2VjRuTnBBdW5qVmtnMFhWNkpoWEZUN1hDaHAxcnowR1dDbUsxUVA5bC1jNHhUVVRSSkRDV3h6RU1kbkNCcHhjOVV5TzZKdWZDYzBOejFzQzE4VzZBMjBCck81b1BNLU1iUjlYSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
       "status": "RSS report · Dec 26",
       "publisher": "The Decoder",
       "summary": "",
@@ -231,382 +153,118 @@
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+          "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/"
         }
       ]
     },
     {
-      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "title": "Artificial intelligence is catching hidden lung cancers in South Florida - Tampa Bay Times",
       "status": "RSS report · Dec 26",
-      "publisher": "The Decoder",
+      "publisher": "Tampa Bay Times",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+          "title": "Tampa Bay Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5"
         }
       ]
     },
     {
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "status": "RSS report · Dec 26",
+      "publisher": "MarkTechPost",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.39780"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2612.41143"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2612.41338"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2611.05559"
-        }
-      ]
-    },
-    {
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.39826"
-        }
-      ]
-    },
-    {
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.39837"
-        }
-      ]
-    },
-    {
-      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billable categories, distinguish observed costs from reference-valued and estimated counterfactuals, and separate mechanism…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.39856"
-        }
-      ]
-    },
-    {
-      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates generic candidates. We present Graph-Aware Relation-Conditioned Multimodal Retrieval (GRAM), a training-free, parameter-free framework that…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.39857"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2612.40789"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2603.21846"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2609.35806"
-        }
-      ]
-    },
-    {
-      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.39907v1 Announce Type: new Abstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.39907"
-        }
-      ]
-    },
-    {
-      "title": "Inference-Time Attention Manipulation",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.39943"
-        }
-      ]
-    },
-    {
-      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40074v1 Announce Type: new Abstract: Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40074"
-        }
-      ]
-    },
-    {
-      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40075v1 Announce Type: new Abstract: Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. Across 18 AI systems (3 trials per game each) and a five-person human panel, a…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40075"
-        }
-      ]
-    },
-    {
-      "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40123v1 Announce Type: new Abstract: We consider an agent who acts autonomously in a finite-state system, executing actions to change the system's state. Starting in a unique initial state, the task of the agent is to execute a sequence of actions, such that the system reaches some goal state. We assume that (i) the agent knows a truthful model of the system, but (ii) actions might have non-deterministic effects, and (iii)…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40123"
-        }
-      ]
-    },
-    {
-      "title": "Agentic AI in Project Management",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40131"
-        }
-      ]
-    },
-    {
-      "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that image quality is a key factor in understanding this discrepancy. Across five benchmarks, nine image degradation types, three severity levels and seven multimodal…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40152"
-        }
-      ]
-    },
-    {
-      "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40172v1 Announce Type: new Abstract: Activation-based safety monitors use a language model's hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can alter these representations, deployed monitors may require adaptation. Prior studies explored retraining with labeled prompts and activation realignment using the original model or its stored activations. We introduce Archive Porting…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40172"
-        }
-      ]
-    },
-    {
-      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40230v1 Announce Type: new Abstract: A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \\in \\mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Separated logs yield a rectangular…",
-      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40230"
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
         }
       ]
     }
   ],
-  "giggles": [
-    {
-      "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.36514v2 Announce Type: replace-cross Abstract: Intermediate representations offer a way to transfer the visual-semantic knowledge of pretrained vision-language models (VLMs) to robot manipulation by connecting task understanding with execution. We introduce HingeTrace, a hierarchical framework for articulated object manipulation that uses 3D part-keypoint trajectories as motion guidance. Focusing on hinged objects, the…",
-      "whyCare": "A small reminder that AI news has a blooper reel as well as a roadmap.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.36514"
-        }
-      ]
-    }
-  ],
+  "giggles": [],
   "giggleMemes": [
     {
-      "image": "/images/ainews-giggle-2026-12-26-1.svg",
-      "alt": "A smiling robot sits in front of a laptop surrounded by a few oversized browser tabs.",
-      "topic": "Agent testing",
-      "title": "“From Decision Models to” looked like one click. The checklist disagreed.",
-      "lesson": "Try a workflow end to end before handing it to an agent."
+      "image": "/images/ainews-giggle-2026-12-27-1.svg",
+      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
+      "topic": "AI workflows",
+      "title": "“Meet Superintelligence 1: A” looked like one click. The checklist disagreed.",
+      "lesson": "Break a broad request into steps you can review."
     },
     {
-      "image": "/images/ainews-giggle-2026-12-26-2.svg",
+      "image": "/images/ainews-giggle-2026-12-27-2.svg",
+      "alt": "A robot uses a magnifying glass on a wobbly storefront sign and a long web address.",
+      "topic": "Link checking",
+      "title": "“The AI agents created” found a deal. The URL asked for ID.",
+      "lesson": "A fluent recommendation is not proof that a retailer is legitimate."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-27-3.svg",
       "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
       "topic": "AI agents",
-      "title": "“Mistral 5 Nano jumps” reached the button. A human kept the final click.",
+      "title": "“Is Hong Kong ready” reached the button. A human kept the final click.",
       "lesson": "Keep a person in the loop for purchases and other consequential actions."
     },
     {
-      "image": "/images/ainews-giggle-2026-12-26-3.svg",
-      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
-      "topic": "Vendor access",
-      "title": "“Design and Analysis of” asked who else could read the prompt.",
-      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
-    },
-    {
-      "image": "/images/ainews-giggle-2026-12-26-4.svg",
-      "alt": "A small robot stands beside a comically large server rack and an electricity meter.",
-      "topic": "AI infrastructure",
-      "title": "“OOCO: Objective-Oriented Content Optimization” invited the power meter to the meeting.",
-      "lesson": "Compute plans also depend on power, permits, and financing."
+      "image": "/images/ainews-giggle-2026-12-27-4.svg",
+      "alt": "A robot presents a server rack to a very unimpressed electricity meter.",
+      "topic": "Compute costs",
+      "title": "“Can the US block” invited the power meter to the meeting.",
+      "lesson": "Track energy and infrastructure alongside model performance."
     }
   ],
-  "incidents": [
-    {
-      "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40254v1 Announce Type: new Abstract: Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[\\tau]$. Through a layer- and component-level diagnostic study on Granite-3.1-3B-A800M-Instruct, we show that after sharing target KV caches,…",
-      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40254"
-        }
-      ]
-    },
-    {
-      "title": "Improving Attacks on Agents with Adversarial Decision Support",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40277v1 Announce Type: new Abstract: LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a…",
-      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40277"
-        }
-      ]
-    },
-    {
-      "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40347v1 Announce Type: new Abstract: Physical AI safety depends not only on perception, but on what an action will do and whether a response can take effect in time. From classical decision, identification, and testing results, we compose a unified risk bound for an irreversible decision that separately budgets: (i) continuing while the consequence model is valid, (ii) continuing after it has silently failed, and (iii)…",
-      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40347"
-        }
-      ]
-    },
-    {
-      "title": "Titrate: Evaluating LLM agents with fewer executions",
-      "status": "RSS report · Dec 25",
-      "publisher": "arXiv · Artificial Intelligence",
-      "summary": "arXiv:2612.40453v1 Announce Type: new Abstract: How many more tasks we ought to run in evaluating a large language model agent depends, among other things, on what we mean by an accurate score. On SWE-bench Verified one can be off by twenty successes and still be within four percentage points of the full score. On CORE-bench Hard an error of two successes is already too large. We give the evaluator a choice of tolerance, in points,…",
-      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
-      "sources": [
-        {
-          "title": "arXiv · Artificial Intelligence · original report",
-          "url": "https://arxiv.org/abs/2612.40453"
-        },
-        {
-          "title": "arXiv · Artificial Intelligence · related coverage",
-          "url": "https://arxiv.org/abs/2612.40708"
-        }
-      ]
-    }
-  ],
+  "incidents": [],
   "oneIdea": {
-    "title": "Today’s lead: Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-    "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We…",
+    "title": "Today’s lead: North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
     "sources": [
       {
-        "title": "arXiv · Artificial Intelligence · original report",
-        "url": "https://arxiv.org/abs/2612.39836"
+        "title": "TechCrunch AI · original report",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
       }
     ]
   },
   "takeaways": [
     {
-      "title": "Andy Jassy says Amazon is 'pretty far along' with some AI agents - The Next Web",
+      "title": "AI-generated images and words still require human oversight - The Guardian",
       "summary": "",
       "sources": [
         {
-          "title": "The Next Web · original report",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MdHV3TmI1anliYnl0ODlleGpody1oWGRZNmFKUDFmM29UalZEMC1yNkZFVmxTYV9SeUc2UGMxV1VfaWIwUWQxWUZtbk5NZFpLWm9nZ0pJUGxsS0M4QUZYaWxwMDJXNTdOdjdOR051V05mNndLa3g3SmdSY2pRYUU?oc=5"
+          "title": "The Guardian · original report",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlPTHV4ZEpwMl9EMzV2QjVpcTdmaC0xMjdzUEtBRDZrMUxuQUdvVFlUMFd3V3k5TE50N280bnY3aGRLNWdhWV9JbEp5Y2gtTjdOeFg4aFluOEhDc3pXbm9jblhyMFg5eW1jTWI2eUZmVVNHV3cyUGJUUXB3RUVWOW1vZE9VREM4WlB2eHN1bms0eHVxZnk1bUV3MXQ4WnRLeTZ1bnFlTTBMTGVzdDJZ?oc=5"
         }
       ]
     },
     {
-      "title": "City of Bettendorf officials eyeing uses for artificial intelligence - The Quad-City Times",
-      "summary": "",
-      "sources": [
-        {
-          "title": "The Quad-City Times · original report",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmpGd3NiUEZvRFV6WDRqTmkwdWhjRHZxdHllM2FsdHNzNUt6YV8xeDRvRmRsSUdjdjE1azlIV3FJTFg2TVRjaHBvUUxPMjJqZEl5aUpFU1VqeGtPVnJtaUJ0ZlRmQllINTV0dW11Szh4T0NYZjFWczByeGFSZy10Nmk2bGlOZURGZXhpNVNfdldhanBHZGdDWEozS0tUNDRHTVE?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "AI Q&A Part III: Artificial intelligence, science, robots and the economy - New Castle News",
-      "summary": "",
-      "sources": [
-        {
-          "title": "New Castle News · original report",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdW50Z0t3TE9KVWhOOHhHRXJ3UGVIS2xtREF4aTYzSEliRTd1LURyZHlDOGRkdjBTWEkweGp0dk9DNWpod01paDhzc3VYSWpPYXBhTVZvakVFaVZyanJseWZ4Rl9KWmV6WFVCVUR2ZU9ncXJfbDRTS3lXMVA1dWFWWUJzUkNyM0VseWQ2Sk9lTUJ5anp1QXREN3MxOTktYTJ6d2U1bDlxajR4djdVdFREX21HWFEwWWRLd2xPaE9pS1ZycExXUVE5NFhLdFBtbHRyNDNiYmIyY0RZU0NOVWd6SWIzU2c0enVQekpJTW4xTWh1VEhZTlNBNw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
       "summary": "",
       "sources": [
         {
           "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
+          "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
+        }
+      ]
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Google DeepMind · original report",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "title": "Will 2027 Be the Year When Artificial Intelligence Breaks the World? - WhoWhatWhy",
+      "summary": "",
+      "sources": [
+        {
+          "title": "WhoWhatWhy · original report",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNzJhMnl5am1aYzJldjA0cmFGVlpmcWs5VndKV1NoSGlkMmR2S0thV09kS19taThac0ZEelNGRUVGVUgzVnN1UFp0amxiejAwamRwZk1VeHpVLWF6dC10QnR4dU1DTF9rR1VzUE5zOGF1VW03ZmtlLV9wQUpfUlFTWVg5QnZvRHg0RFJQSVJxaGFQMHpNQ3lJX0IyMlRkZDRNeGxTSTV2ekZJaGRqSVE1eThueThrVDlTT2tjdGtTNXk?oc=5"
         }
       ]
     }
@@ -614,35 +272,35 @@
   "insights": [
     {
       "priority": "Read today",
-      "title": "Check the source behind: Americans have a secret shopping weapon: AI agents - Toledo Blade",
+      "title": "Check the source behind: 😺 Your first job might be managing AI",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "Toledo Blade · original report",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1dnTWtfUWthVVFsc2llLUVsa3NUWm1LRzQ3VnpsZG8za0hBWXhkTW9icDVQc2JicG9xeFpmN19tQnlZemx2RlhHNnRwRGFPa294bkg1Q3RoT3QtbEZIaEhmOUlRbkF0NmJabUdyMDZoRW9idjJSd2xHUWV0U2pGaG1fRVMwV0pyaTJ4X0pVdFlfU091UXFfVndxcFJhQ2RmUHhrTVlQX28xQ3pQMnNEc2ZKN0R0bVltQUFUSVdLYnF1UQ?oc=5"
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/newsletter/your-first-job-might-be-managing-ai/"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: The Third Mind Summit, One Year Later: Pre-Event Field Notes - Stark Insider",
+      "title": "Check the source behind: Asia-Pacific ends 2026 on high cyber alert",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "Stark Insider · original report",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEY4UFZYRERLa3dHc3U3Y09nSlZvOWVOTEVpeVJPSHloRGI5WXp1OGYwSXIyN2x5bFRDdW9SWVQ3SDFkNkkxdXFyd2R6SUpUMUNHR0tLMEh6Rlk4VzhIbGdMck41bm40N3cwaDE3UUphcGtXWWNwc2pzdTNvMFZsUW56cjlXSTVQZjVpOTdOZw?oc=5"
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: If AI is so good, why is no one using it? | Eduardo Porter - The Guardian",
+      "title": "Check the source behind: Britain’s safeguards against AI attacks are too weak | Letters - The Guardian",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
@@ -650,7 +308,7 @@
       "sources": [
         {
           "title": "The Guardian · original report",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlVKUTZkSzJRclk2Si0tdGs1RFJvbGVMcEVYWXZoTTFaNEF0dnRfLWh5RHdialZjWGN5cElDcTNWaURia21IOEdON1BSZ2JKOVR2OWx3Zk5nWjUtUXFPZ2NKdWVMOUZ4OUhEczRwLXNuVHJJaVQ4emp5SVVycHhDaktXRkVqZWU0OXU3UWptdzRvQWt4WU5KTmNGR2xtcGZrOWhCWQ?oc=5"
         }
       ]
     }
