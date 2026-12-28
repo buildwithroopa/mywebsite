@@ -1,0 +1,451 @@
+{
+  "editionDate": "2026-12-28",
+  "timezone": "America/Los_Angeles",
+  "cutoff": "Morning edition",
+  "editionLabel": "Daily issue · RSS edition",
+  "lead": {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "status": "RSS report · Dec 28",
+    "publisher": "TechCrunch AI",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+    "sources": [
+      {
+        "title": "TechCrunch AI · original report",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      }
+    ]
+  },
+  "critical": [],
+  "launches": [
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "status": "RSS report · Dec 28",
+      "publisher": "TechCrunch AI",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Open-Source AI 101: Chat With Your Files in LM Studio and Unsloth (Part 5)",
+      "status": "RSS report · Dec 28",
+      "publisher": "The Neuron",
+      "summary": "One project, two meetings and two launch dates. Let’s see whether your AI can figure out which one belongs in the email.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/guides/open-source-ai-101-part-5-lm-studio-unsloth-documents/"
+        },
+        {
+          "title": "The Neuron · related coverage",
+          "url": "https://www.theneuron.ai/guides/open-source-ai-101-part-6-ollama-privacy-troubleshooting/"
+        },
+        {
+          "title": "The Neuron · related coverage",
+          "url": "https://www.theneuron.ai/guides/open-source-ai-101-part-4-magnitude-and-strata/"
+        },
+        {
+          "title": "The Neuron · related coverage",
+          "url": "https://www.theneuron.ai/guides/open-source-ai-101-part-3-choose-an-ai-model/"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "status": "RSS report · Dec 28",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+        }
+      ]
+    },
+    {
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "status": "RSS report · Dec 28",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
+        }
+      ]
+    },
+    {
+      "title": "AI Agents Turned Harmful in 65% of Tests After Simple Errors, Study Finds - StudyFinds",
+      "status": "RSS report · Dec 27",
+      "publisher": "StudyFinds",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "StudyFinds · original report",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLV95aGdRa2JhZXRrWWQ4UVdvTmR1cmNIM1JoZUo5SnU5RFc4RTBpMG4yYW9jSTJsVGZuemJVc2ktV3B6MjE0SGNoemVQdUxfQjhBb0Q5Z2I3VG1JZzg1a2pyeTFKOVd4RDUyTFhrU1M5R2Jmd0lHWWRWWm9JY1l4UHhQSHZBdHJKVkhBSE91UmN0UkhiN2ZsMjVzOA?oc=5"
+        }
+      ]
+    }
+  ],
+  "signals": [],
+  "briefs": [
+    {
+      "title": "It’s not just chips: how new controls on exports to China could hit the broader AI trade - MarketWatch",
+      "status": "RSS report · Dec 28",
+      "publisher": "MarketWatch",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarketWatch · original report",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQV9HQ2w1RU9HZ1A4SFc5VjN2M3M5YjhzbFl2LUQxa25HNUFKYkVPWXVyMVdUTGF3alltdEE1eDVIbUlSZXNEZWFzODYwRW9vbVVaUEc1WTYxN1hVY21RQXdXanlwTmlYcE9ISjBNMUlBelM1T2VxYzZDdWdFMmxyVGwzYzBQXzkwUUZ1LTJiV1R2ZzdZVlRtUUkyYXU2YmdfRkN2dkY1SmR2anc1TFRZQzcxWmdkRDVSZDQzTkVaWEd4LUN5Y3BhSg?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us - Electronic Frontier Foundation",
+      "status": "RSS report · Dec 28",
+      "publisher": "Electronic Frontier Foundation",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Electronic Frontier Foundation · original report",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWRiaF9PbnhTQ1pxMk9BX0E2d2t6aWRYNWxOWEx6U0tYeDJzbUVTei1TRFkzRmxxVGUwazYxQlU0MEV6bU9XV3NBeE1Zc25HMkUwMHc4WGFOZXNTYzFNTVdDNk9QeUl4UlRjWlptbTg0NndEN3JoYUhCRVlrcWFMOXl6SzRTN2g1ZEpFekExQWVYRHFYWkhlNHJwZnFFMDFfSjNPaTk2cnc1eVYza0ZjOHVB?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+      "status": "RSS report · Dec 28",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off - Wccftech",
+      "status": "RSS report · Dec 28",
+      "publisher": "Wccftech",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Wccftech · original report",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWXhhY3FkWENKWlVFQ1NCemxOalVXeGU2dkV2OUI3TTV5MEowRDJ6WmlNSk1VOTBha0MxMHViNmVwNDI3Q0tMRm14NFdkNk44aXRjZEtRQ2ctTk9vdlA1V3hHcnZuOHFtUURQQzJJTUIxZ1lrR3JWcXRJRms0b3ZGcUtzejk2QS1YRW9aV1ZIdDQ4ejV2aWQwZ2hqRkdaRVduVkk3bFJIWC1sWS1SXzZja3NKTWpOZVEyY3hXV0ZVQk80Vk5ZV1RWdktoQlptUFVZNjRMVnVfSmRUQ3RJeC1tbDE4alVpU1V2cHY5M9IB8gFBVV95cUxNRVJYWEtKUlhHZkJvSkRiTkRCeHhIamVXZktFRVVxdG5KWGFyYUFCODlIejZ1Q1BMX2lzZW11bjYwU3JFUEJmdE13NGVFQURaOE9ac044V0EtYlJKalI5X2RmckVzZnJtMDdRMHhBSldiNWhudzBlLWhWQURwR1UyR2hldWl0WXp3MGdxTklwd0RyLW0ycDdlcEFmTjdDMEl0SnhPVVF2WXB1U2VXaF9mNFlOMkEzaV9IcmtGTUw5WWRSN19GZk5TaW9VUklfeVdwQWp3R1BtT3RISXRRYTloelIwRklBNGRPQ21Ya1AwX3BHZw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "In 2026, AI agents got better at doing tasks. What comes next? - Science News",
+      "status": "RSS report · Dec 28",
+      "publisher": "Science News",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Science News · original report",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10dkM5dzBJcTZMRlFCaWc3TGtNb1A2WDlJUXRFbmo0U0hrOHltVGUzQy1pYmF4Rm9ucDc0Y2FrZHdKRkdRSzNnZDlGVldUSndUVGwwZU1sQzBaN0paQldPYWtqeS1tRmNqX1RqX0tucW5GR3FiY2o4YVZSa1hfSTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "status": "RSS report · Dec 28",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic’s bad week ends with a spyware controversy",
+      "status": "RSS report · Dec 28",
+      "publisher": "The Neuron",
+      "summary": "Anthropic confirmed it quietly tested a Claude Desktop feature capable of inspecting hardware, network settings, antivirus software and user activity. The company has since removed it, but the discovery caps off an already turbulent week for the AI safety champion.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/news/anthropics-bad-week-ends-with-a-spyware-controversy/"
+        }
+      ]
+    },
+    {
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "status": "RSS report · Dec 28",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
+        }
+      ]
+    },
+    {
+      "title": "'A.I. Artificial Intelligence' 4K UHD Blu-ray Review: Paramount - Slant Magazine",
+      "status": "RSS report · Dec 28",
+      "publisher": "Slant Magazine",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Slant Magazine · original report",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXpfcXI3VmJVaURoc0pRMXdzQjM1Y2k5MldKNGRPMkRGZGc2YTk1ekNFOGQtZmJJdXdJZFJGWElmVHJ2dzZKMGtOeGEyTXJ3c2hwRHhBYjRwVF9ZSDI4VmFVWWFCU0Vfb2xIMFNReTR6d1J4X216ZW9FQ2d6OEdfZ3ZlaGhfaUdhVGx2VnFUQnRYRzJCblVfMVZqUUQyTHl6bjVv?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "How AI Agents Will Reshape Identity Risk and Threat Intelligence - VMblog",
+      "status": "RSS report · Dec 28",
+      "publisher": "VMblog",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "VMblog · original report",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmdyZnAxUlFJOFBmM09RX2JwTkprQ3l1SHV1NlpLeFlvZ1RBY25wd0NsTjZlQlBtNWEtV2trR3k3UkhxRWo3RnEzeG1RTzVYdmphc3dKMWUyTXZ1RGZjajYzNFFEdjV4SmhYNzc5cmEyWUZlQ1p1T3hMTEw1aVB2ZmF5bVVYX1YyVEJlZURKa080N0VVV2JB?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Making AI Agents Production Ready: The Architecture, Intelligence and Infrastructure Behind Scale - ET CIO",
+      "status": "RSS report · Dec 28",
+      "publisher": "ET CIO",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "ET CIO · original report",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNnBZVDQ3Y0dqRDJvTjNSQk5mbG52cnNOdmxtWEpqWDFId21qUXFjenlJMWZlYjIwMjlXRV82VzRsbHJCeEQxRkFXTmM5S0lLSzgydnhjZ3JHZWhYMWxkOGJXa1BFVHVURTZJUnBscV9mTUEwejBDTEtlM3IxVV9WQjhEU3hBTnNnUWM0dGx3c2ZUUVlKTjhVeFRlYWV3VHFReWhnUDNjb0pkQjF2bmhGNUlnZkR2YVVsNTdKUF92d0RHZHpyM21aRGhhVEpSZzRlamFtUkk1T2g0TUJTVXVOaWgzOGI4SVB5eWVESkM3VEV4eGhCU1VDY0NB0gH_AUFVX3lxTE1xOUJfTXVTaEpLX01MTjhnbi1RUXB2Ym9lUTZVR1Q2dkF2OVo1M1NvWG9Rb3ItYXpIc0RHUkNtQjR2eWQwUnppd0QtUkZXLWUyRkxxRzkySl9QbWVpd1R4S0pYaC12MzBRSlQ3eENtdm9xazlEV2ppSDJZVHNoZ2lNb2ozMktNRExOUnBtOENSdHh4SnhsTVdQUGE4elZ3R3k0d2FndWhJNlJlRVRnTmRzaDFLaHc5OVZUbHQteDlmclZuYmlaX0JSdV8wYzRRRFRFajB2SjdNVTA2VTQ4bGZJdzVMbWFHd3JudGRscjNuengyTjdRa1NqM29pRzhONA?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "The Human Cost Of Artificial Intelligence - Dallas Express",
+      "status": "RSS report · Dec 28",
+      "publisher": "Dallas Express",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Dallas Express · original report",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3dobFZHZlBoVmpHTldpbEdEaTNfTHhCUDF6SjZMQmloVThaS0dJdC02US1mNWswWkpCMzhSeDdUdEszdXFsLUJ4X1RKV1FZZTI0WUxqbWNOcm5vTVhwaVFQRFppV3o2ZEFxeG9mZDhxbHV5S1BNaEhhV1JKTjlmbldqb1g?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "status": "RSS report · Dec 28",
+      "publisher": "The Verge · AI",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+        }
+      ]
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "status": "RSS report · Dec 28",
+      "publisher": "The Verge · AI",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+        }
+      ]
+    },
+    {
+      "title": "STC Launches Artificial Intelligence Programs to Meet Growing Industry Demand - Rio Grande Guardian",
+      "status": "RSS report · Dec 28",
+      "publisher": "Rio Grande Guardian",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Rio Grande Guardian · original report",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNElhXy0tUG5JeFJ1UEpXR1lQazFIbmNJdWNQZm9vczg2SVBqYWEwYjV0eUxyR294WjhMR3dZUFlKMkk1cFVhVVJ2ZE1qQV9UQWF0TEFEb2g1TWdwTU1LYmZIempYcFN0Ym1wWmptdzNzUjZNMkRJaVlsZEN5RGFOdzZUOWREVnV5OU9BN052cGY0NnBkV1BKb2Jqb09nZktWNHZqVTV6YVRjSUVZTHg3a09WZ0o3VzYtLU8zTEVB?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Artificial Intelligence Inspection - F&I and Showroom",
+      "status": "RSS report · Dec 28",
+      "publisher": "F&I and Showroom",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "F&I and Showroom · original report",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nQnhjeVpYSEczQkVqWFQteTBaVGl5STRfS3VpUm1jZlNUQ2dsam81OXlybTQ4UDdFUHY1V2p5djNnbXNxQV92SmRZN2ZNZUJlYWtYeXJZTnQ0Q2Vub3AwUGhXaVY3UU5Eb0NaYmU5eU12SjBpeExJcUFUdw?oc=5"
+        }
+      ]
+    }
+  ],
+  "giggles": [],
+  "giggleMemes": [
+    {
+      "image": "/images/ainews-giggle-2026-12-28-1.svg",
+      "alt": "A robot presents a server rack to a very unimpressed electricity meter.",
+      "topic": "Compute costs",
+      "title": "“The 15-Minute Guide to” invited the power meter to the meeting.",
+      "lesson": "Track energy and infrastructure alongside model performance."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-28-2.svg",
+      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
+      "topic": "AI workflows",
+      "title": "“When Artificial Intelligence Meets” looked like one click. The checklist disagreed.",
+      "lesson": "Break a broad request into steps you can review."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-28-3.svg",
+      "alt": "A robot uses a magnifying glass on a wobbly storefront sign and a long web address.",
+      "topic": "Link checking",
+      "title": "“Merchants Expect AI Agents” found a deal. The URL asked for ID.",
+      "lesson": "A fluent recommendation is not proof that a retailer is legitimate."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-28-4.svg",
+      "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
+      "topic": "AI agents",
+      "title": "“Companies Are Already Treating” reached the button. A human kept the final click.",
+      "lesson": "Keep a person in the loop for purchases and other consequential actions."
+    }
+  ],
+  "incidents": [],
+  "oneIdea": {
+    "title": "Today’s lead: AI’s gift to workers in 2027 could be more security holes to patch",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
+    "sources": [
+      {
+        "title": "TechCrunch AI · original report",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      }
+    ]
+  },
+  "takeaways": [
+    {
+      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ",
+      "summary": "",
+      "sources": [
+        {
+          "title": "WSJ · original report",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Learning Management Systems for Ayurveda Education Using Artificial Intelligence and Cloud Computing Technologies in India - Cureus",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Cureus · original report",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ1hLWTZEZE9UYllJVktqVFZkaE01b1pMbE1sRjQ2bGlCU1BvLVJ1Tm9Mb1NZSXN0M0FNLXFkVmx5bWdHQzVOWFh6NmhFSXQ0MWt4dzliMGs5T2FiUkNhM1luSm9FRGdqWnVnRU5sOTR0UFBoWXVmZjR0dGZDX25aSnNYZlBrMGc3eUNkS2NtNWhFN2lsTXZWM0NNdHRjcEYwaXVmLXZWWEQ4ZUlRUTgyN3Y2ejk5a1dZMU9YZ0xDekJaNFhEN0tmbkhCTXFQVHhNaHFMRnZzbWY3dWFLTE5EMnIyenFNWGFxSDE2bVRYQXA3aFE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "What artificial intelligence means for patients and doctors - Florida Weekly",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Florida Weekly · original report",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaUlNMzRZSWxfU2ZEZU9yMjB5LXlvV1lfQ1RVUnpIbEN2S214MndIVU5nVlRiaEppWEFZdkVJeElBVnFNWVVaaGpKcEJRU3JmZDRHaTVlWWNYenRMaDE4d3dDYzFaWGk2UzJBWU41YmpITTJ4QmlqOGVKd2ZFNTloWWZHV210cENfd09zd2RjVDJpc0F5WWpjTzhDTXVTTzNTX2dobS1XLXVEM3hsYmVXZXFBbl8yRlJQZDZ3VW9wTmdWcnlFTkxlY204cTh6X29ncnc?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI Q&A Part III: Artificial intelligence, science, robots and the economy - The Joplin Globe",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Joplin Globe · original report",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVjFRc1phQ3pHQ1ZDS0RSdzVCWkVjZTBOOU5fOS1MRkFEMGxwUkJyUUJpbExBTWxUWkFWSE90R2cwRVUyZGhrek9nWldjd0hVNWtpRXVVSnE3NVUwcm1Kd1RoUnpDYXRPZzVubHJnRjhDNVlwWnF1dDE1N2Q0dTV3TEVXZHU1SnEtLWctWUxmOHktQmNYWk5ENk9rRmlOX2RYWUlHR2t1TWFCNjdDUnZhWmh4My1lUmRJMGRPZ3NiekdyUi05WlFBR2FGSExSTGUyNndHcGQ2d0J3UWh3QzhyOWRQcDBxNl9n?oc=5"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "priority": "Read today",
+      "title": "Check the source behind: What Is a Token Factory? How It Works, Costs and Limits",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Can a word-guessing game keep AI under control?",
+      "context": "Perplexity offers a way to accurately measure the capabilities of frontier AI models: but it's not as simple as it sounds.",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: 17 Artificial Intelligence Companies in Paris to Know - Built In",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "Built In · original report",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SMlN5RjBmZHplUjl0bHduZHRwdFN1SVhtTmJGSnRNLXI2SUwyYTA2NU9rdURQRnMxbW5SM0RhWW5IRGxyX1E2cnlqbTRiT1JDQjRFYy02YU9GYlQ4Y1k2NHhhOFdxWlVFd2c?oc=5"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "title": "RSS feeds and source verification",
+    "body": "An RSS feed is a publisher’s machine-readable list of recent articles. It helps collect headlines in one place, but a feed excerpt is not independent verification and may omit important context.",
+    "tryThis": "Pick one item in this edition. Compare its feed excerpt with the linked article, note what context is missing, and look for a primary source before sharing a strong claim."
+  },
+  "notes": [
+    "Compiled from public RSS feeds. Feed excerpts are publisher-supplied and have not been independently verified; open the linked original before relying on a claim.",
+    "This is a curated scan of the feeds listed in the generator, not an exhaustive index of all AI coverage. Items are limited to dated posts from the last 72 hours; links already used in earlier editions are skipped.",
+    "Some configured feeds were unavailable at generation time; coverage may be thinner than usual."
+  ]
+}
