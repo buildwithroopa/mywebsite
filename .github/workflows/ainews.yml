@@ -2,9 +2,15 @@ name: Publish Daily AI News
 
 on:
   schedule:
-    # Pacific-time retries from 6:00 through 8:45 a.m.
-    - cron: '*/15 6-8 * * *'
+    # Off-quarter-hour morning attempts and spaced same-day recovery attempts.
+    - cron: '7,19,31,43 6-8 * * *'
       timezone: "America/Los_Angeles"
+    - cron: '17 9,10,11,12,15,18 * * *'
+      timezone: "America/Los_Angeles"
+  push:
+    branches: [main]
+    paths:
+      - '.github/ainews-fallback.json'
   workflow_dispatch:
 
 permissions:
@@ -17,8 +23,17 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
     steps:
+      # Resolve the branch after this run acquires the concurrency slot.
+      # Queued automated runs must not inspect an obsolete triggering SHA.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -33,27 +48,40 @@ jobs:
           echo "Expected edition: $CURRENT_DATE"
           echo "Currently published: $PUBLISHED_DATE"
           SHOULD_GENERATE=true
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then
             if [ "$CURRENT_HOUR" -lt 6 ]; then
-              echo "Before 6:00 Pacific; skipping this early scheduled event."
+              echo "Before 6:00 Pacific; skipping this early automated event."
               SHOULD_GENERATE=false
-            elif [ "$PUBLISHED_DATE" = "$CURRENT_DATE" ]; then
-              echo "Today's edition is already published; skipping duplicate work."
+            elif [ "$GITHUB_EVENT_NAME" = "push" ] && [ "$(node -p "require('./.github/ainews-fallback.json').editionDate")" != "$CURRENT_DATE" ]; then
+              echo "Fallback request is not for today's Pacific date; skipping."
+              SHOULD_GENERATE=false
+            elif [[ "$PUBLISHED_DATE" == "$CURRENT_DATE" || "$PUBLISHED_DATE" > "$CURRENT_DATE" ]]; then
+              echo "Today's edition is already published or the data is newer; skipping duplicate work."
               SHOULD_GENERATE=false
             else
-              echo "Today's edition is missing; this scheduled run will generate it."
+              echo "Today's edition is missing; this automated run will generate it."
             fi
           else
             echo "Manual run requested; generation will proceed."
           fi
           echo "should_generate=$SHOULD_GENERATE" >> "$GITHUB_OUTPUT"
+          echo "edition_date=$CURRENT_DATE" >> "$GITHUB_OUTPUT"
       - name: Research and prepare the issue
         if: steps.schedule_check.outputs.should_generate == 'true'
-        run: node scripts/generate-ainews.mjs
+        run: |
+          for attempt in 1 2 3; do
+            if node scripts/generate-ainews.mjs; then
+              exit 0
+            fi
+            echo "Generation attempt $attempt failed."
+            if [ "$attempt" -lt 3 ]; then sleep $((attempt * 20)); fi
+          done
+          exit 1
       - name: Confirm today’s edition was generated
         if: steps.schedule_check.outputs.should_generate == 'true'
+        env:
+          CURRENT_DATE: ${{ steps.schedule_check.outputs.edition_date }}
         run: |
-          CURRENT_DATE=$(TZ=America/Los_Angeles date +%F)
           PUBLISHED_DATE=$(node -p "require('./src/data/ainews-latest.json').editionDate")
           echo "Expected edition: $CURRENT_DATE"
           echo "Generated edition: $PUBLISHED_DATE"
@@ -64,11 +92,23 @@ jobs:
       - name: Validate Astro build
         if: steps.schedule_check.outputs.should_generate == 'true'
         run: |
-          npm install --no-package-lock
-          npm run build
+          for attempt in 1 2 3; do
+            if npm install --no-package-lock && npm run build; then
+              exit 0
+            fi
+            echo "Build attempt $attempt failed."
+            if [ "$attempt" -lt 3 ]; then sleep $((attempt * 20)); fi
+          done
+          exit 1
       - name: Publish issue to the site
         if: github.ref == 'refs/heads/main' && steps.schedule_check.outputs.should_generate == 'true'
+        env:
+          CURRENT_DATE: ${{ steps.schedule_check.outputs.edition_date }}
         run: |
+          if [ "$(TZ=America/Los_Angeles date +%F)" != "$CURRENT_DATE" ]; then
+            echo "Pacific date changed during generation; not publishing an outdated edition."
+            exit 1
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/ainews-latest.json src/data/ainews-archive/ public/images/
@@ -77,19 +117,26 @@ jobs:
             exit 0
           fi
           git commit -m "Publish AI News daily edition"
-          CURRENT_DATE=$(TZ=America/Los_Angeles date +%F)
           for attempt in 1 2 3; do
+            if [ "$(TZ=America/Los_Angeles date +%F)" != "$CURRENT_DATE" ]; then
+              echo "Pacific date changed; stopping publish retries."
+              exit 1
+            fi
             if git push origin HEAD:main; then
               exit 0
             fi
             echo "Push attempt $attempt lost a race or hit a transient error; fetching main."
-            git fetch origin main
+            if ! git fetch origin main:refs/remotes/origin/main; then
+              sleep $((attempt * 10))
+              continue
+            fi
             REMOTE_DATE=$(git show origin/main:src/data/ainews-latest.json | node -e "let data=''; process.stdin.on('data', chunk => data += chunk).on('end', () => console.log(JSON.parse(data).editionDate))")
-            if [ "$REMOTE_DATE" = "$CURRENT_DATE" ]; then
+            if [[ "$REMOTE_DATE" == "$CURRENT_DATE" || "$REMOTE_DATE" > "$CURRENT_DATE" ]]; then
               echo "Today's edition is already on main; another run published it."
               exit 0
             fi
             git rebase origin/main
+            sleep $((attempt * 10))
           done
           echo "Could not publish after three attempts."
           exit 1
@@ -97,7 +144,12 @@ jobs:
         if: always()
         run: |
           CURRENT_DATE=$(TZ=America/Los_Angeles date +%F)
-          PUBLISHED_DATE=$(node -p "require('./src/data/ainews-latest.json').editionDate")
+          LOCAL_DATE=$(node -p "require('./src/data/ainews-latest.json').editionDate" 2>/dev/null || echo unknown)
+          PUBLISHED_DATE=unknown
+          if git fetch origin main:refs/remotes/origin/main; then
+            PUBLISHED_DATE=$(git show origin/main:src/data/ainews-latest.json | node -e "let data='';process.stdin.on('data',c=>data+=c).on('end',()=>console.log(JSON.parse(data).editionDate))" || echo unknown)
+          fi
+          echo "Local candidate: $LOCAL_DATE"
           echo "Job result: ${{ job.status }}"
           echo "Expected edition: $CURRENT_DATE"
           echo "Published edition: $PUBLISHED_DATE"
@@ -105,5 +157,6 @@ jobs:
             echo "### AI News publication check"
             echo "- Job result: ${{ job.status }}"
             echo "- Expected edition: $CURRENT_DATE"
-            echo "- Published edition: $PUBLISHED_DATE"
+            echo "- Local candidate: $LOCAL_DATE"
+            echo "- Edition on main: $PUBLISHED_DATE"
           } >> "$GITHUB_STEP_SUMMARY"
