@@ -1,0 +1,479 @@
+{
+  "editionDate": "2026-12-31",
+  "timezone": "America/Los_Angeles",
+  "cutoff": "Morning edition",
+  "editionLabel": "Daily issue · RSS edition",
+  "lead": {
+    "title": "2026’s biggest power play",
+    "status": "RSS report · Dec 31",
+    "publisher": "The Verge · AI",
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+    "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+    "sources": [
+      {
+        "title": "The Verge · AI · original report",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      }
+    ]
+  },
+  "critical": [
+    {
+      "title": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs - South China Morning Post",
+      "status": "RSS report · Dec 30",
+      "publisher": "South China Morning Post",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "South China Morning Post · original report",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI in 2027: What experts and investment banks predict - Al Jazeera",
+      "status": "RSS report · Dec 30",
+      "publisher": "Al Jazeera",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Al Jazeera · original report",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcHdmRS1hVHVXOEhFX196d081UE9oYkJkWFU4SFhzM3BTTUpDUi0zWnp1XzJEUERqb001ZkZieWtxS0NpV1ZNVmttQ0dhYnp3TXpnVUMyUHNMcUc5REV6bzIySFNwQnhJUnF3aEN4ajdMQW4zOEtPc2xEVFA2S0s4UXlVVFZNWWRXN25XQ2pZZkhhOFgycy1qU2130gGfAUFVX3lxTE1ha1hSNGdNSnNWaXJFZGtLNWM1VXUtMC1TMXNVQzZudlZOdGN0dUx3Y2pld3l0eWw1SFR4eXZ2cmJVM1JHbG5rQmJBVjB4Qzl2QnVaRmtYT2dVaHUzTVk5a2Zrc19vTzJMNlBleTBvdVFWeXNsTVViUXdOMDlWczljZlR4WE9Kdk56T2tTOXA4MDJtWU1uYjhFdGpjQ2xlQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "10 jobs artificial intelligence could transform in 2027 - Ticker News",
+      "status": "RSS report · Dec 30",
+      "publisher": "Ticker News",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Ticker News · original report",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXRvdFJ4aVZ2Rk9zN1A1SWk2blE1VmZKc3Z3dlIzRXhOQ2plYUZZY0JoeWFfNFl1QmxkWGd0OHA2R3VhWTBGRVdOTmtuR0stOTdmcHNoN2pmZWVONVFjS1N1V1RXR3lET3VCbGd5bGVpTzJQd3BncG02VllBQnRGdHRVcTg?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027. - The Motley Fool",
+      "status": "RSS report · Dec 30",
+      "publisher": "The Motley Fool",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Motley Fool · original report",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcW5iN2xQNE55VWd5eHVfS25fcEh5RUY2YTRodFZTdVhiWG9oSUpjT2tqNTNxZnVMdzJMbVlXQ1oyTzBjazZweUtTS2xZNG1tOXFQN3N4OHY5TlF1d0NaOWlDZllCemNLLU5IY1Vhb3Q0N0Z2TFFqc1l4bXg5UEhXUmtaenhfTWloT2c0aXBabkx1SXZ2ejlOUFNuQ1V5ZnZuVHFVUzhkY1lYV1VNRFBJeTQwMEFCSkdFVnZYSlIzcGMxQnhsYVdQRnpXMWhHQQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "launches": [
+    {
+      "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+      "status": "RSS report · Dec 31",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
+        }
+      ]
+    },
+    {
+      "title": "2027 Issue Preview: Artificial Intelligence in Public Safety - Conduit Street Blog",
+      "status": "RSS report · Dec 30",
+      "publisher": "Conduit Street Blog",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Conduit Street Blog · original report",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWVRPN0VaQ0t5NjBHXzh4b1pQNFJ2UE5TczMwdTZaLUhUMG9DeTVrT09fUG9oZXNVdkdfNXhHbzNJem85Q0dqbWtVRXV5MUlKcU1aOUdHdDY2bi1TZV92U1poc0MycmFVbDVJa1JxMndaVUpRR0QzZ2xJbU43S0N3RTE5TW5sdFdrQzNUSzI4TkpDUUotYmxlck16elF4Wk9EdVFjS3ZUaE9hbFhM?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Getting AI agents under control (hopefully): 2027 preview - Breaking Defense",
+      "status": "RSS report · Dec 30",
+      "publisher": "Breaking Defense",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Breaking Defense · original report",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3Rvd3ZkazhHbFBjRVUxSDZLakNDamJDdkd3TTc0UXk4N3FRVXdSay01Zzl0UXpNVlhQYk5QS1B3djd2N1FxZU9wX0VmSkVUSFMtV3MxLUlma25aeE5DTnpNQ2FBQjZ2N1R0dE9fek1iQ1JPV2hncFZ5TTNGcHdCNlJEaG1UQTc3WGduZGVGS2NGTDBLVnc?oc=5"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "status": "RSS report · Dec 31",
+      "publisher": "MIT News · AI",
+      "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "MIT News · AI · original report",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
+      ]
+    }
+  ],
+  "signals": [],
+  "briefs": [
+    {
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "status": "RSS report · Dec 31",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+        }
+      ]
+    },
+    {
+      "title": "How Artificial Intelligence Changes the Work of Software Engineers - infoq.com",
+      "status": "RSS report · Dec 31",
+      "publisher": "infoq.com",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "infoq.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+      "status": "RSS report · Dec 31",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "status": "RSS report · Dec 31",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+        }
+      ]
+    },
+    {
+      "title": "Artificial intelligence in 2026: A year of shifting agency, authority, autonomy and authenticity - The American Bazaar",
+      "status": "RSS report · Dec 31",
+      "publisher": "The American Bazaar",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The American Bazaar · original report",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHg5NkxhNERCRWZTdTcxVGZ5d2ppN3J5Z0VoeHFaU09TckJ4R29mdm1xYkpkZndaUUdzREppcGFIUHFFVjJHZEJYVWQ5SlRaXzRaaFkxV1VyUTFZV3hPVkVnaEtGV0hGazVhZjR1VXlkWmgtbjBaQWtGOFF6VzRkTmR2Vmx2SVFNbTJv?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Biotech firm can use AI agents with health data, French privacy watchdog says - MLex",
+      "status": "RSS report · Dec 31",
+      "publisher": "MLex",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MLex · original report",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcWJDTlhWR2FyNXhBRjR6SHFLZVZON0hkNTdxN29zYUFDWEVJSjJ0enVjX3pHeGhiZ2dNbXAweGdCSkk1N1h2YTNFUkRiV1Q4UWttbXVWR3JSLWVCa2JDNVQ1dDFzQ3pHaVVhN1dybUZlQ3Fyb1IzckNKeHFlWWRUQ2VoZWxJOVBXZDh2WnBvUnlEX1pYM1VqaFVPY2lpSjN1WnVQNTJXX05vZTFCUDFjZmNHNW1HOG9lMjZkUFR2eE5MbXRTZUVIc2R6OUhuRnUzVXlfQi1RTmtob1XSAVpBVV95cUxOM184Q3lmc3pnS1U2MUZ5NUZYczFUaUMxcEdTYjloSUZYTU1ER3ZDRGFtZ0M4dnhiUVNGTU0zdk5ubWtFTXlrSlFSSmEtcGxnWHpEZFpWWkczOUE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI is advancing colonialism and slavery. Do Americans care? - National Catholic Reporter",
+      "status": "RSS report · Dec 31",
+      "publisher": "National Catholic Reporter",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "National Catholic Reporter · original report",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDdnSnRmY3FEYlZuZUVVaUgzRllVeFZiWWxBa0VIOHhQSlZ1bXN1UFFNRFZjbUI3S0Z0T1R0dzhQYXFOTVBzV211bFF2M0JkYkdWSnJKVVNhVGtDdjB4ZTJfWExfWDA4X01ua09Ca09kX2ZReldjME9MaENneV8wQk5DMmFOSWlybFdUaWNLNXlrcjhuVGxaMlhCbkJocEhEWkR3?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Rogue agents, data centers, the Huang affair: 3 themes that defined AI in 2026 - MySA",
+      "status": "RSS report · Dec 31",
+      "publisher": "MySA",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MySA · original report",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZmxxWG9BVFFDd2JZbl9kNzZWZ2tyX1FRM1NueTJXRjdEc3NSelpVVkVRdDEzRVBUaVJDWk56dVRPOThsYnkzcTd3OGFBTTZsR0RYTHBvWi01OXVEdUlKSF9rclNlb1lhNU1IWFRTTERSRzhHcEpEX2JUTWZ6TUg3aXVQVTUxSlAxaXlJQXR1aldIdkhWM2hWam9kM1AyYUdF?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "“Everyone wants to use AI. But we lack the tools to control it” - Technology Org",
+      "status": "RSS report · Dec 30",
+      "publisher": "Technology Org",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Technology Org · original report",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1keEtDRVVJUHZNd09xc1lOdjZwdVlycWpneFc3Z0lReVJiTTdaR0h6YVhsWUptRWpBNGlCaERJX1B2eVlvYkh5ZzJqZTVkWjYyRWRDQ3FpWEVFdm0xdGh2TGFDblVUMUhYM2RoX1BHaUk4Y2pHcG9qSg?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "‘Artificial intelligence is not God and cannot be God’: What LDS Church is teaching about AI - East Idaho News",
+      "status": "RSS report · Dec 30",
+      "publisher": "East Idaho News",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "East Idaho News · original report",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNW4tSGo5T2E4ZWdLLThjeTFiVVYyZ2FGdlNiaXBVM08xcUY3eENxUzhqM1c0dEpQQkpqdWxoU0N1Q1UyN0NLWWdfMmZyODl3UHhRTnRjbFMxaDU1c3FLcU9kUzA5UTJXUFU5RWNXQzB2cjdLYm9GUEw5X05scm05Ri1KT3BQbk1ibkFCcFVTR1lpMG4yeGJsQ2VzcHlyV1lCNE9NRVZ1TDB1TWxHaVRKVk1zWWg4NmpVeHNNaXNqc2RWamJiUWhR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+      "status": "RSS report · Dec 30",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/"
+        }
+      ]
+    },
+    {
+      "title": "[2026 AI Year-End Review] The Era of Actionable AI Has Arrived... Social Costs of Various Side Effects Are Increasing - Aju Press",
+      "status": "RSS report · Dec 30",
+      "publisher": "Aju Press",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Aju Press · original report",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBULW80SWRWUVRBY2pjS1hPWTEtb0tNeElNQjY0dEk3U1gzaGVQNE1FSUlqMm1pT2Z1dEl5Ymt2aXhoUU9KV3NldGxvMEtueHNwcVdFLW1ESjdtUVE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks - Microsoft",
+      "status": "RSS report · Dec 30",
+      "publisher": "Microsoft",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Microsoft · original report",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcjkxbzRoYzkyb1FncktvUDlyWkNSWnFJNFBjdnU5TXQtMGc2aWVwSnFZWGQ0ZHVIRXc4REhUdXZoQ1Iyd3lwN0p6LS1PNThfdXA1em5wUld3VHBCRkFsSFIzN2MxUGtrdGZrbDFfWVhNaEowaURlcVMyclJ0SUVoWF9QLXQwQVk4VWRTYXBKeEhReWplUF9saEp0UnNQWGJKdmtkT0tCSDViSS1rUjJXeHlIYmYtNDZCZU5uT3VoTDFJZnJMTGdRNHFxZ0p4SUVUbmtrMXRzVmo0Y09vOWdnekFQYU9CclVVOFdWeQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Artificial Intelligence and Our Uncertain Future - The Fayette County Record",
+      "status": "RSS report · Dec 30",
+      "publisher": "The Fayette County Record",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Fayette County Record · original report",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlhPVXo0YzdKUEF6Z0xHSS1weHZRMEZZdWxNWlBkWEdXZ1hZaW5XM0ZLTkhNdGctLW54RGZhaENOb0RQbFNHc01LVjBKeVBTMUxYUVFJU1psT2xnR2hvX2k1LWRTbE52aTBIck9wY0toSWE2STRwMUFKdHc3MkgxMGdtbm4yWG9EdlI3UFNFdGF4bGQ4cFZR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WCBD News 2",
+      "status": "RSS report · Dec 30",
+      "publisher": "WCBD News 2",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "WCBD News 2 · original report",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeGNrQjBKdC16OEt3cHo3RVlqVG9TdTk1UU9weG5YbkFDVFJZSndCSERaR0dRRXlldkY3cnZSMTAySVRpcEZsLUdVMm1BVjh1LWlUa1d2Qi1YNmxOUG5WYnJHckNkRHc5S3ZGbXdVZTJhNUFmWldUOGduR1l0UWlGTXhNeEx1UUdRQlFfekZOVGxZT19kMExqanlJUDZnYkhVVmdlakwxVnFKMHlTY254MlBzdEhtY0NjYmNzcExoQVpPX1JCbUFhS0w0ZnE4YVhGWWJnUE81anV4YTjSAeABQVVfeXFMTkp1cVpjMGZZRVJORXd1b2dtYVVUUDZmZjdJZHZUcXZmNG1OczltUUQ5UUtpTDB3WmhSb2VFNnloNXpWWmxaV3hRS3ZFOU1jZ1c4d0otTEo3cFZWaFc2aGlVc1Bhc014YVJWQ083X1BhdFJ0R1FfUUJ6SHZFT2hEZ3hFOWRiS3ptR3BiNS02ZlJyWklScTFmaEw4dlctekR2Y2ZhcGhGX01WcUhScFJPaVBzX3FBT0F4YXBydWk5N0N0N25Yak9kaGNjd0IzZlctYWx2N0NoVFlnTENIYm9EWHU?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI executives predict a 2027 breakout. Economics, physics and prediction markets tell a messier story. - R&D World",
+      "status": "RSS report · Dec 30",
+      "publisher": "R&D World",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "R&D World · original report",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrYUQxdnpGVEc0cU5scUVpREFoazVUcVUwNzJSdmpVdjlVQWlyNHVUa2tXbVE2azRWWlJiOVkyUmdJOGdKYjJLQmIwd2E3TDVJSTI4dVRDamg2bHo3cnVVQjJocDFtMWpRTW0wWmlwSzBDam9p?oc=5"
+        }
+      ]
+    }
+  ],
+  "giggles": [],
+  "giggleMemes": [
+    {
+      "image": "/images/ainews-giggle-2026-12-31-1.svg",
+      "alt": "A smiling robot sits in front of a laptop surrounded by a few oversized browser tabs.",
+      "topic": "Agent testing",
+      "title": "“Experts make bold predictions” looked like one click. The checklist disagreed.",
+      "lesson": "Try a workflow end to end before handing it to an agent."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-31-2.svg",
+      "alt": "A robot pauses at a large red button while a human holds a simple approval card.",
+      "topic": "AI agents",
+      "title": "“AI Agents Could Start” reached the button. A human kept the final click.",
+      "lesson": "Keep a person in the loop for purchases and other consequential actions."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-31-3.svg",
+      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
+      "topic": "Vendor access",
+      "title": "“Anthropic fends off hackers” asked who else could read the prompt.",
+      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
+    },
+    {
+      "image": "/images/ainews-giggle-2026-12-31-4.svg",
+      "alt": "A small robot stands beside a comically large server rack and an electricity meter.",
+      "topic": "AI infrastructure",
+      "title": "“Google Now Expects to” invited the power meter to the meeting.",
+      "lesson": "Compute plans also depend on power, permits, and financing."
+    }
+  ],
+  "incidents": [],
+  "oneIdea": {
+    "title": "Today’s lead: 2026’s biggest power play",
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+    "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
+    "sources": [
+      {
+        "title": "The Verge · AI · original report",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      }
+    ]
+  },
+  "takeaways": [
+    {
+      "title": "FAU launches AI+X undergraduate degrees, bringing artificial intelligence expertise to high-demand disciplines - Refresh Miami",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Refresh Miami · original report",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWHowcHEyMTNMb0VnX3FnNUg1NjFnaFR4NUNlV3JoaVNOaExFT1R6QkdrTW12eGhmWDVyQXR1V210WDAyeFBUZTZEWUhJcHUyQ08wek5sZ0pKRUhIUmF6ZEpEQlY3MnhyVVdvRnRkN3Q5MjhiMmpFc3VsQW43d1VVdmdrNlNHYUtnalBjRjk2TnFhcWNuRjVwYVJySVc0RHVGTjdTd2NnN0Z3UXdnckczS2xvSlAtN0VyZW5RTDlEczlISHBTRHZLY3NPWUQxcWhmMFpmOTZR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/"
+        }
+      ]
+    },
+    {
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "summary": "",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/"
+        }
+      ]
+    },
+    {
+      "title": "News | Hoteliers see industry-wide impact of artificial intelligence - CoStar",
+      "summary": "",
+      "sources": [
+        {
+          "title": "CoStar · original report",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTJZRzVnQTZhNEkxOEVFVlpDcGJ5cFp4blYteDA5THFaUF96dVM1N2l5LUxfRWk4QzdtNEQ3NThtbTRyazlVS19wRTNob2lDajJvaVNaRUJFeWlVUmZpcE5pdHVyYmR5b19VZUZDV1Ftdk8yTGJkVWdQSjhnUTJoZVNYb3hDekdIX0FrcGRPeTJIbl9aZjdKeHhDZmwzdFdHN2syYw?oc=5"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "priority": "Read today",
+      "title": "Check the source behind: Experts name Nvidia, AI agents, drones as top events of 2026 - The Jerusalem Post",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Jerusalem Post · original report",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ablg3aEk2YzhQZkZGUFhZTnBIX0RUcHM3MDJ0Vm0ydEE1M0pUcno3aEJsajk5SzllZGpNeHZlZnpKeFg1YUhJUFloZEFjelZxSmZ0QmhnaHduY3pyNmE3Q2tFZ1pGTzNmWGJuQ1hBeG9kOVFsdmtVTg?oc=5"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Artificial Intelligence trailblazer says AI must be stopped from earning money on its own - Los Angeles Times",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "Los Angeles Times · original report",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2U1Mk9FaW82U2Nzcy1jc1pna0ItSDdoWjQ1ZWp2aXBJX1lzSWF3NlE0THNZdGVUZ0QydGE4U2tUa3A1Tl9iVzlxazFLTndtVU9YZE94ZzlCaHZudUR4LTJRai1jdHBpM2oybzB6dEdYLUJEVUpOMmowdkFxY1JhTUtRb29Gd1ZUdUt3UWRFVHJ6ZndGcEttWXBObGhuUDVLUXRRckI0UGdldmVoM001bllRemx3Y3p0dnJGS2ZjeloxeEVzSjV0M0VTalgwOTl1aVJUeVVlelJXZW5EZmVn?oc=5"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: My 14 AI Predictions for 2027 (Including a Few I May Regret)",
+      "context": "I’ve already burned through a billion tokens in a day. A trillion is my long shot for late 2027. But a good bit of what I think happens next comes from watching a handful of coworkers figure out what to do with AI.",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/news/ai-predictions-2027/"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "title": "RSS feeds and source verification",
+    "body": "An RSS feed is a publisher’s machine-readable list of recent articles. It helps collect headlines in one place, but a feed excerpt is not independent verification and may omit important context.",
+    "tryThis": "Pick one item in this edition. Compare its feed excerpt with the linked article, note what context is missing, and look for a primary source before sharing a strong claim."
+  },
+  "notes": [
+    "Compiled from public RSS feeds. Feed excerpts are publisher-supplied and have not been independently verified; open the linked original before relying on a claim.",
+    "This is a curated scan of the feeds listed in the generator, not an exhaustive index of all AI coverage. Items are limited to dated posts from the last 72 hours; links already used in earlier editions are skipped.",
+    "Some configured feeds were unavailable at generation time; coverage may be thinner than usual."
+  ]
+}
