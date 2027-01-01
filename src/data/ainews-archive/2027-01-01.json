@@ -1,0 +1,527 @@
+{
+  "editionDate": "2027-01-01",
+  "timezone": "America/Los_Angeles",
+  "cutoff": "Morning edition",
+  "editionLabel": "Daily issue · RSS edition",
+  "lead": {
+    "title": "Meet the new tech laws of 2027",
+    "status": "RSS report · Jan 1",
+    "publisher": "The Verge · AI",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+    "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+    "sources": [
+      {
+        "title": "The Verge · AI · original report",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+      }
+    ]
+  },
+  "critical": [
+    {
+      "title": "What Can We Expect From AI in 2027? - Clearance Jobs",
+      "status": "RSS report · Jan 1",
+      "publisher": "Clearance Jobs",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Clearance Jobs · original report",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbXhMMUVGYkhxQ1hCNW04Qksyc3h4V19kYmdtQVlVQ1JmTzNGV0hTWm51ei1kVWFndmltT0lVZXBtWFEzSUFmTHFDWWFPcWF2Z2Z5TTBFTDVQRXVFMU1USXE4NVJia2FGUGRwTVk4dk5GcngyV0w2cTBMbkM3Y1FBVGMwYw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and Projections for 2027 - The National Law Review",
+      "status": "RSS report · Dec 31",
+      "publisher": "The National Law Review",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The National Law Review · original report",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVVpSc2hlanRLQklmRmxmMlBzUW5JWHU4dDlBa0pFcjRFazNlYmRQTC1WWXgzQXVtTGlnWWFzU2FLZkduZjZGNFoxU0JlUXlVRzB6TXFsalFGYklkQlBBbzlKSUdhMVRFSDlNVjJFd0FQWXRXR0xWUWhCZXRteWxDc3hlUFl3ZlF0SDl1bUszV2tfbl90U1ppbTRlNzl0d1BWVUdmbl9vTDdCa3FkUzlsWFNfbUVjUdIBuwFBVV95cUxQZnNXSUFQU1VsckhQNGJsUm9iZjcyXzNfeGNIQWRtY0xNaVlSazRTWENfbDJqWi1IdVZnMmdmT1JKWWJNdzVjSFZaZUd4MktEcElNSnFOR19tZnNTR3dVZlJwTmJXTTFUTEdjUFMxUGxpcVdEU3Z0cm9PQTZkSkdPTDJob1Q3amJVR3BmeU9ZNmFZWURweVFtVDZ3X2hlN3VybnlGcnBqcHlCa21aS3AwdGVJYm1oUWUyU05B?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC",
+      "status": "RSS report · Dec 31",
+      "publisher": "CNBC",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "CNBC · original report",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5"
+        },
+        {
+          "title": "Reuters · related coverage",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
+        },
+        {
+          "title": "SiliconANGLE · related coverage",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeExvTW55U243QjlvNlhoZ25IclV3RFNKb01SbExtQmpPZDQ5Ri1hN2x1R01XVzAxWEJUWVBJMy1fdGpHWG55VkxmSGpLeHRPTS1LdjJmVVotbUpkc0dZN2dubk5QZW9EWTBsZ3dXMHItS1BZODlqbC0yUm5lZlMtUVZEYVlHRVNpUk5xemNKSmgyUWpIRXh3OEttS25BX2RzUi1HVFd6UEpUc2RfNlVUV0FwR2dDSUR5SUp5SFc1RXJPWk5V?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy - MIT News",
+      "status": "RSS report · Dec 31",
+      "publisher": "MIT News",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MIT News · original report",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU9fR3hfQTEwcWFCXzNucmhsQzFBNFg0XzdqMVdwdnBHUjZOTjhuSjBWRTR6OFY0VmZ1NzBRY3ljX19COGdCdmhBTlpoblFtS1NHWVc5b0UtVmhHdFhqcGtfNXpaUEZfMF9xRlJ5S3pxQURXbXFiYmlEMHZvTDc3U0thZHlrdVpySXdGdUhwZ3hyWmFaejBpc1FYQTA2MVlh?oc=5"
+        }
+      ]
+    }
+  ],
+  "launches": [
+    {
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "status": "RSS report · Jan 1",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+        }
+      ]
+    },
+    {
+      "title": "Del. Michael Feggans unveils 2027 artificial intelligence and cybersecurity legislative agenda - WAVY.com",
+      "status": "RSS report · Jan 1",
+      "publisher": "WAVY.com",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "WAVY.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSy1kVTVoTUxDT2k5bk56RTlaR3hVbzlxMzI4UHlqbXdfQ1VLWTNzd1pmN2NSbm90VFB1ZnJidnoxVnFubmxDYWFmWUpSaUtNeWxTY0ltd0NHUXpYQXUxRHU1OU9Ra1FiWWpxQWRlNU9kNHBwdy1ROVd1bDQxd1pwYWl2bTdNTFktMUZzMUctbjNXVmtpdDNVSjNBMkNFWWFDVkJ0T3RQWF9rc3IxZFZlZUhOQzhhbzlSUXhaTdIBwgFBVV95cUxOeFpvdGdIb2tXNWc2ZzNCY05qaHhpbXhaNExmSmJveTZZbzl6UEJCcTViMXd4WGpoNnZnLXJUV3BhaWJRVk5JV1Itb3M0V1R2NkdnX1Q5OURRalZkckIyZGhVeTd2cUxiWlEyX1VlLXVqZ2lYc3l4MXlYS1F4NnRhTWg1a01QUjliaUJjUTVTZjdhRmM0U2ZWN3NJdjdGd183cHBQU3VFcjc4R1JWTDdTbmlfbTFjeS1lMHZKM1FVUklsZw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+      "status": "RSS report · Jan 1",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/"
+        }
+      ]
+    },
+    {
+      "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Kitsap Sun",
+      "status": "RSS report · Dec 31",
+      "publisher": "Kitsap Sun",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Kitsap Sun · original report",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeDBHWE1tM0dObzdwQ09yQXlnNU9DR3NrV1VoUWc4TjJscll5emVQeGk0bjdMQzBwVl9vZGtvZW5zdzhRREUxUUtVcjVUWV9tLWtNdU90b1k1WldmQ3g2OGtEQjNKUWNTSk84ak1HTnVWcFNSTURrMmxpcWNzdkRrMlZBekVHa2lfeTZNeTl3UFB1MHVxWm5xaXZ5eFpLSUFSUVZoZ1hJVHlUUTVOZTA4Q0xKQ1hyemRwT1V4S3oydDJrbU5yRkFhNzIwSlVHYmZmNHlwemJnNmItRzFQellwdFJLRHJoT04xUVVhZ3ZBcVM?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "status": "RSS report · Dec 31",
+      "publisher": "TechCrunch AI",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting",
+      "status": "RSS report · Jan 1",
+      "publisher": "Georgia Public Broadcasting",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Georgia Public Broadcasting · original report",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5"
+        }
+      ]
+    }
+  ],
+  "signals": [],
+  "briefs": [
+    {
+      "title": "😺 My AI predictions for 2027",
+      "status": "RSS report · Jan 1",
+      "publisher": "The Neuron",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Neuron · original report",
+          "url": "https://www.theneuron.ai/newsletter/my-ai-predictions-for-2027/"
+        }
+      ]
+    },
+    {
+      "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence - The Intercept",
+      "status": "RSS report · Jan 1",
+      "publisher": "The Intercept",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Intercept · original report",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OS3Y3N05nZ3R1SkdiakNMYWo0Wkx2ZGQ4MnppWHE2TWJaZFlTMGN2enQ3VmxjZEhTcWYzU0xsTk1xZjVsbXJmQ2dOUFRKVEhKM3ZHTjJxei1YMVo2dzAxaENCX0NORzlMRDgyM1FHTWZvV2dsMHpR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "status": "RSS report · Jan 1",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+        }
+      ]
+    },
+    {
+      "title": "When Artificial Intelligence Enters the Marketplace - God's World News",
+      "status": "RSS report · Jan 1",
+      "publisher": "God's World News",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "God's World News · original report",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFZBbVpTVFlqUlI3UXpGemVKSFp1Q1ZrZ0dvRy13Z0pqZm5YeWR5NzFnZU53YjJ3ejNjc0hYVWtfYk1Ta2drdkRZY1JOemNFejdVYkpvanlnSnViTWpQN2pXOUNSTnFQNnRrY1lNZG42Y0pEWGZ3V2tOLWNnYmhPX0loVFNqVU5NVllpUA?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Data Science, Analytics, and Artificial Intelligence - JPT Homepage",
+      "status": "RSS report · Dec 31",
+      "publisher": "JPT Homepage",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "JPT Homepage · original report",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "XtendOps - AI-powered customer outsourcing - yespress.io",
+      "status": "RSS report · Dec 31",
+      "publisher": "yespress.io",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "yespress.io · original report",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9yUzBxUFp0dUZPMmJmNUs5Vl9ZTXRRYzUxNjUtdW5WUXg0QWZPakFwbzZ5THNud2FuNTkwYnhZNGZ4Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Esri Brings Location Intelligence to AI Agents - GPS World",
+      "status": "RSS report · Dec 31",
+      "publisher": "GPS World",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "GPS World · original report",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LWVRvcGxjQTB3YTNPeEtKdUhzMFVPUkwwdWtabWpjcUhBRUZnMTc3bXFrSi1PbGJhZ1l6azRONzRXZzM1MmNRNFZZZEJHWG0ySWNsRlExbkd4TkxZV3JwOEo4cWxZUnBYb3A5aEtjSS16LXBDbDdXY0JNQ28?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Artificial Intelligence Predicts Who Wins The 2027 Trinity League Championship - Sports Illustrated",
+      "status": "RSS report · Dec 31",
+      "publisher": "Sports Illustrated",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Sports Illustrated · original report",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHhMNFpNUXhRM1BHY3d1VmJJTGJ0MXRBa2hjTW1SckZsZlhpZ2d0UjVkSGtGZEozZTYxWl93Y0xva3R3YUhVM0ZVbWlfcTB1aXpOU3hheDZzakhtQ3E5Wks2ajkwRktMcnZqbnBCVWtwZHRFdHlYOEtkVmRMMFVTVlgyUXVLN1RpR0dJS2FadTVUUGZEWTJYbkozbzhIcGI0VEhTLUtNcnFGcHlhT1VYd1FGLUFfZFluYndBc3VtQWtzVGlCUm10QzRUZ0JpQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI agents are creating a new cybersecurity problem: Who controls their digital identities? - Digital Journal",
+      "status": "RSS report · Dec 31",
+      "publisher": "Digital Journal",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Digital Journal · original report",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZklXRl9wdjRmdmFsMU5kVmRNZXFZRlQwWFZrSjBFTHp4QjFQWXFOazJrY29LNU9lYkc1M1lpcHB2OGxNS2pGN09VQ0dNaWRPeUVoVXctcVkwTjY1NlVTQzlRMzhuWnFTbXNtNDIxSFBGN2JIUlpodGlaWmNneGVKX3l2RzZMUzdTOTFncXIzVUFUY2Q5d0t1RUlNQ184eGNYTnE2OHNHTDloU0xUd2VORkVIYUtWR09EOHBOSzRTMUkzTm5ud2xN?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "The Case for Selling American AI Chips to China - Reason Magazine",
+      "status": "RSS report · Dec 31",
+      "publisher": "Reason Magazine",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Reason Magazine · original report",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaUtTT2dUZVo3Qzh4bFFldGJXWXFfTDRMbEthdmt2RGVZaVlkOC0yMWkzRmJjMHZPdzZRc3lzSUZ5c2QwYjlMR2pMcGpnTEphd01meEhKdUl1VHRkZzhKOExDM1JtdWVxbl84LVJtNnotZDl5LWpCZFhyLTdfYWxGejJNcDQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Does Internet Architecture Need a Digital Trust Plane for AI Agents? - CircleID",
+      "status": "RSS report · Dec 31",
+      "publisher": "CircleID",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "CircleID · original report",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzJkNE9xUmsxdmZ0dmJkNlFLTG9HOEJIZXBycC11dEg1Y0tyTldxODJHUUtoMXpIaEYxaGwta0oxdUlxSXUwRkxYaXlMdW81ZWlkZHBpN19LcEZhQUk4eHcwdVRuUk5JRElxV2JvQUNWa1Q0N1hFU01UV1IyNXIwOThNTU9zUUZ1LVc5TVliOHpGc2NrenVhMDl3?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI in 2026: The year the race for artificial intelligence reached its boiling point - Ynetnews",
+      "status": "RSS report · Dec 31",
+      "publisher": "Ynetnews",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Ynetnews · original report",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLeFpKTTBFcWdTMWNYa3FrRFRHSVQ2WWdEa2taa3ZSOFA2b1NVY3RSUjI3dEktMFVwdTlGNXFpZTBRMXZ0MlRXdmMyM3kyWXU2V3F3bnBjYXkyU3F5N1lIam1vUTAwOGozSDVIOQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "status": "RSS report · Dec 31",
+      "publisher": "TechCrunch AI",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "TechCrunch AI · original report",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ]
+    },
+    {
+      "title": "The Next Advertising Gold Rush Took Shape Around Artificial Intelligence - Roastbrief US",
+      "status": "RSS report · Dec 31",
+      "publisher": "Roastbrief US",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "Roastbrief US · original report",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3VsVGhMUFhMQVF0T2xwSXhJNGJpM0VydS1oMXBqWE43c3EzV2dwN1p5SXNMdjhJWmlsUkFUUm5HZDFtd2JlYTFEWWcwb3c5ZHZvQm0tMHFhUXlydmV4aUx0cGs3NmYybnpGX1U3Q1Q4cGlYSms3VVZHYnBkQnotV0FmcGJmRzQ4NThMTmxVTzE2cXhockx5U2xObw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "status": "RSS report · Dec 31",
+      "publisher": "MarkTechPost",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"
+        }
+      ]
+    },
+    {
+      "title": "Entrust acquires PlainID to secure enterprise AI agents - SC Media",
+      "status": "RSS report · Dec 31",
+      "publisher": "SC Media",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "SC Media · original report",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUVWajhYOHg5ZnNKbXgyVVJEOE9UUzVCRlljd0phSEtQTTF0SVR2VXRYNjd0NG9VQzBVVnRBZXlnWWItSktSQjZtZ2g5TURlY05DNmM0bkx4UE52OHlaUTRlZzFlR1UyZXZvTWxic2VBZ2hKLTlHWnVrSDExbWszcUJfSlB0M3EtUE5kTVZR?oc=5"
+        }
+      ]
+    }
+  ],
+  "giggles": [],
+  "giggleMemes": [
+    {
+      "image": "/images/ainews-giggle-2027-01-01-1.svg",
+      "alt": "A robot reaches toward a button while a small approval light stays red.",
+      "topic": "Human review",
+      "title": "“ProjectDiscovery’s Own AI Agents” reached the button. A human kept the final click.",
+      "lesson": "Give an agent only the access needed for its task."
+    },
+    {
+      "image": "/images/ainews-giggle-2027-01-01-2.svg",
+      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
+      "topic": "AI workflows",
+      "title": "“New Colorado laws on” looked like one click. The checklist disagreed.",
+      "lesson": "Break a broad request into steps you can review."
+    },
+    {
+      "image": "/images/ainews-giggle-2027-01-01-3.svg",
+      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
+      "topic": "Vendor access",
+      "title": "“Adani Eyes AI, Compute” asked who else could read the prompt.",
+      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
+    },
+    {
+      "image": "/images/ainews-giggle-2027-01-01-4.svg",
+      "alt": "A small robot stands beside a comically large server rack and an electricity meter.",
+      "topic": "AI infrastructure",
+      "title": "“Broadcom (AVGO) Customers Face” invited the power meter to the meeting.",
+      "lesson": "Compute plans also depend on power, permits, and financing."
+    }
+  ],
+  "incidents": [
+    {
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "status": "RSS report · Jan 1",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+        }
+      ]
+    }
+  ],
+  "oneIdea": {
+    "title": "Today’s lead: Meet the new tech laws of 2027",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+    "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
+    "sources": [
+      {
+        "title": "The Verge · AI · original report",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+      }
+    ]
+  },
+  "takeaways": [
+    {
+      "title": "25 Startups in the Top 100 B2B Apps, Graded by AI Agents - www.saastr.com",
+      "summary": "",
+      "sources": [
+        {
+          "title": "www.saastr.com · original report",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSy10RndBVXlVbEYzQTN4VnhWTHItMWVQVUlIUzhsd3FtZXJpWXc4YUVaY0ZTTEJvWk5mek1rUEhBRFhZUnQzZ05Ka1J2X0RnVU8xYkxUX2cwRkJRU24wRGN6eDdZTWEtZmhZTTZqdzlLY1BoYTRVLVJDdkVhbGtTYUU5VjZDQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "What Is a Distillation Attack? How It Works and Defenses",
+      "summary": "",
+      "sources": [
+        {
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/"
+        }
+      ]
+    },
+    {
+      "title": "AI Agents in 2027: How Artificial Intelligence Could Handle Everyday Tasks For You - Mashable India",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Mashable India · original report",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTlDSTJaZTJGdkhDTmQ2cUFFa1QyaGYwLXhjWkIwb3ZXUTQ0M256dmNsLWlkZl8wTVFZeGpybnZjRmFtOFNpcGp0VUNGRjZzYzFWVmxqTHo5YzI3Tkk0QTNDalBiNkhvdVUxaW8zLTVfQ2F3STFvRm1TM1BzQmlGQ1I1WkJxb0JXOEk4b1FDZjFoSWp2Mldxa2taNW9kVUN1M1VORVphMkw5QnZ3TUFVYW15QVVOdGRn?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue: dealers fight back with bot-detection software - Tom's Hardware",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Tom's Hardware · original report",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNZXNzbEUtQk1jV0ZvYTBQR09jQjUwNjgyeERUN0pGTVFXeXNVYzdHYi1KOG9jUVkwRVo4Q0psU3JHNDVpWU9NdkxPNnhHVUd3eVBxcjRoOEtsZUZwcjMyVDBjTEZ4WnR0US1NT0pfakMtWlRsSEF3b01TWWlIbkpGZG5nOFdJYXI5TkZjWU1mVnNZSGpVd2xhOEFiLUJMbnNfNlp2NnFZbDlJTEQ5MHJoZUttb1Fwa0ROSzRNdkF1Z0FyamNFR21CLTczc1BQM05JWnJRVWlZN0ZLb05wQmp4bkNRS0duclhnYkV0eGZCTVZJdlY1SHVVckxzYWxCaWtfVm9IdEJ6REJwMFhWQWxkck9fM3dhV0Y4YWJuc2FTajdBbEliTjFvaFl3ckFUNmVUMkd6TkJ4XzRWM0dD?oc=5"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "priority": "Read today",
+      "title": "Check the source behind: POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity - NH Journal",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "NH Journal · original report",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTlLdWRYOXdyajFNYXBUbVV2S01yQUQwcDB3WjhkTWFCZU9QOFZxTlBMQ2REMFFSaF9HczdNcFZIbjFMejV1RFRyRkNselNWX0wwV2gzaTRPSUtRTlFCZ2c0X1ZQTXk3QmpFLWg3amVTSHNIcENpSC1qYVRORkN1anlVUFBUd29LaEJfaHlqOVVqSGlYTFY0alcxWWdGdGtUSnpKbktqcUc5T2M?oc=5"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Verge · AI · original report",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
+      ]
+    },
+    {
+      "priority": "Monitor",
+      "title": "Check the source behind: Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "context": "",
+      "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
+      "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
+      "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "title": "RSS feeds and source verification",
+    "body": "An RSS feed is a publisher’s machine-readable list of recent articles. It helps collect headlines in one place, but a feed excerpt is not independent verification and may omit important context.",
+    "tryThis": "Pick one item in this edition. Compare its feed excerpt with the linked article, note what context is missing, and look for a primary source before sharing a strong claim."
+  },
+  "notes": [
+    "Compiled from public RSS feeds. Feed excerpts are publisher-supplied and have not been independently verified; open the linked original before relying on a claim.",
+    "This is a curated scan of the feeds listed in the generator, not an exhaustive index of all AI coverage. Items are limited to dated posts from the last 72 hours; links already used in earlier editions are skipped.",
+    "Some configured feeds were unavailable at generation time; coverage may be thinner than usual."
+  ]
+}
