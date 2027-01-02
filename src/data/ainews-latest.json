@@ -1,161 +1,217 @@
 {
-  "editionDate": "2027-01-01",
+  "editionDate": "2027-01-02",
   "timezone": "America/Los_Angeles",
   "cutoff": "Morning edition",
   "editionLabel": "Daily issue · RSS edition",
   "lead": {
-    "title": "Meet the new tech laws of 2027",
-    "status": "RSS report · Jan 1",
-    "publisher": "The Verge · AI",
-    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
-    "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+    "title": "China's proposed AI law would protect open-source developers from liability",
+    "status": "RSS report · Jan 2",
+    "publisher": "The Decoder",
+    "summary": "",
+    "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
     "sources": [
       {
-        "title": "The Verge · AI · original report",
-        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+        "title": "The Decoder · original report",
+        "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/"
       }
     ]
   },
   "critical": [
     {
-      "title": "What Can We Expect From AI in 2027? - Clearance Jobs",
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
       "status": "RSS report · Jan 1",
-      "publisher": "Clearance Jobs",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play. Our reproduction confirms their finding: a 20-step diffusion policy reaches 98.7 percent of targets with a human-like speed…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "Clearance Jobs · original report",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbXhMMUVGYkhxQ1hCNW04Qksyc3h4V19kYmdtQVlVQ1JmTzNGV0hTWm51ei1kVWFndmltT0lVZXBtWFEzSUFmTHFDWWFPcWF2Z2Z5TTBFTDVQRXVFMU1USXE4NVJia2FGUGRwTVk4dk5GcngyV0w2cTBMbkM3Y1FBVGMwYw?oc=5"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49391"
         }
       ]
     },
     {
-      "title": "FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and Projections for 2027 - The National Law Review",
-      "status": "RSS report · Dec 31",
-      "publisher": "The National Law Review",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.51058v1 Announce Type: new Abstract: AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results.…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "The National Law Review · original report",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVVpSc2hlanRLQklmRmxmMlBzUW5JWHU4dDlBa0pFcjRFazNlYmRQTC1WWXgzQXVtTGlnWWFzU2FLZkduZjZGNFoxU0JlUXlVRzB6TXFsalFGYklkQlBBbzlKSUdhMVRFSDlNVjJFd0FQWXRXR0xWUWhCZXRteWxDc3hlUFl3ZlF0SDl1bUszV2tfbl90U1ppbTRlNzl0d1BWVUdmbl9vTDdCa3FkUzlsWFNfbUVjUdIBuwFBVV95cUxQZnNXSUFQU1VsckhQNGJsUm9iZjcyXzNfeGNIQWRtY0xNaVlSazRTWENfbDJqWi1IdVZnMmdmT1JKWWJNdzVjSFZaZUd4MktEcElNSnFOR19tZnNTR3dVZlJwTmJXTTFUTEdjUFMxUGxpcVdEU3Z0cm9PQTZkSkdPTDJob1Q3amJVR3BmeU9ZNmFZWURweVFtVDZ3X2hlN3VybnlGcnBqcHlCa21aS3AwdGVJYm1oUWUyU05B?oc=5"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.51058"
         }
       ]
     },
     {
-      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC",
-      "status": "RSS report · Dec 31",
-      "publisher": "CNBC",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "title": "Incoherent Feedback: Eliminating Massive Activations at Softmax Boundaries",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.31016v3 Announce Type: replace Abstract: Muon preserves rotational symmetry across Transformer trunk weights, yet deep residual layers still concentrate activation energy onto one coordinate. Tracing these massive activations reveals a boundary mismatch where per-token normalization leaves a nonzero cross-token mean entering the LM head on AdamW. Calibrating skewed token frequencies under softmax loss drives a rank-1…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "CNBC · original report",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5"
-        },
-        {
-          "title": "Reuters · related coverage",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
-        },
-        {
-          "title": "SiliconANGLE · related coverage",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeExvTW55U243QjlvNlhoZ25IclV3RFNKb01SbExtQmpPZDQ5Ri1hN2x1R01XVzAxWEJUWVBJMy1fdGpHWG55VkxmSGpLeHRPTS1LdjJmVVotbUpkc0dZN2dubk5QZW9EWTBsZ3dXMHItS1BZODlqbC0yUm5lZlMtUVZEYVlHRVNpUk5xemNKSmgyUWpIRXh3OEttS25BX2RzUi1HVFd6UEpUc2RfNlVUV0FwR2dDSUR5SUp5SFc1RXJPWk5V?oc=5"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.31016"
         }
       ]
     },
     {
-      "title": "AI-powered approach could unlock more powerful magnets for fusion energy - MIT News",
-      "status": "RSS report · Dec 31",
-      "publisher": "MIT News",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "title": "ModuleFit: Preserving Module Composition in Model Merge",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.44671v2 Announce Type: replace Abstract: Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts they combine and remain less competitive than training-based integration such as multi-teacher on-policy distillation (MOPD). We find that the composition of modules within each decoder layer is critical: resetting one…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "MIT News · original report",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU9fR3hfQTEwcWFCXzNucmhsQzFBNFg0XzdqMVdwdnBHUjZOTjhuSjBWRTR6OFY0VmZ1NzBRY3ljX19COGdCdmhBTlpoblFtS1NHWVc5b0UtVmhHdFhqcGtfNXpaUEZfMF9xRlJ5S3pxQURXbXFiYmlEMHZvTDc3U0thZHlrdVpySXdGdUhwZ3hyWmFaejBpc1FYQTA2MVlh?oc=5"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.44671"
         }
       ]
     }
   ],
   "launches": [
     {
-      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-      "status": "RSS report · Jan 1",
-      "publisher": "The Decoder",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
-        }
-      ]
-    },
-    {
-      "title": "Del. Michael Feggans unveils 2027 artificial intelligence and cybersecurity legislative agenda - WAVY.com",
-      "status": "RSS report · Jan 1",
-      "publisher": "WAVY.com",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "WAVY.com · original report",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSy1kVTVoTUxDT2k5bk56RTlaR3hVbzlxMzI4UHlqbXdfQ1VLWTNzd1pmN2NSbm90VFB1ZnJidnoxVnFubmxDYWFmWUpSaUtNeWxTY0ltd0NHUXpYQXUxRHU1OU9Ra1FiWWpxQWRlNU9kNHBwdy1ROVd1bDQxd1pwYWl2bTdNTFktMUZzMUctbjNXVmtpdDNVSjNBMkNFWWFDVkJ0T3RQWF9rc3IxZFZlZUhOQzhhbzlSUXhaTdIBwgFBVV95cUxOeFpvdGdIb2tXNWc2ZzNCY05qaHhpbXhaNExmSmJveTZZbzl6UEJCcTViMXd4WGpoNnZnLXJUV3BhaWJRVk5JV1Itb3M0V1R2NkdnX1Q5OURRalZkckIyZGhVeTd2cUxiWlEyX1VlLXVqZ2lYc3l4MXlYS1F4NnRhTWg1a01QUjliaUJjUTVTZjdhRmM0U2ZWN3NJdjdGd183cHBQU3VFcjc4R1JWTDdTbmlfbTFjeS1lMHZKM1FVUklsZw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
-      "status": "RSS report · Jan 1",
+      "title": "SpaceXSI Releases Grok 5 Beta: 1.8T Looped Model at $2/$6 per 1M",
+      "status": "RSS report · Jan 2",
       "publisher": "MarkTechPost",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
           "title": "MarkTechPost · original report",
-          "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/"
+          "url": "https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/"
         }
       ]
     },
     {
-      "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Kitsap Sun",
-      "status": "RSS report · Dec 31",
-      "publisher": "Kitsap Sun",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Kitsap Sun · original report",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeDBHWE1tM0dObzdwQ09yQXlnNU9DR3NrV1VoUWc4TjJscll5emVQeGk0bjdMQzBwVl9vZGtvZW5zdzhRREUxUUtVcjVUWV9tLWtNdU90b1k1WldmQ3g2OGtEQjNKUWNTSk84ak1HTnVWcFNSTURrMmxpcWNzdkRrMlZBekVHa2lfeTZNeTl3UFB1MHVxWm5xaXZ5eFpLSUFSUVZoZ1hJVHlUUTVOZTA4Q0xKQ1hyemRwT1V4S3oydDJrbU5yRkFhNzIwSlVHYmZmNHlwemJnNmItRzFQellwdFJLRHJoT04xUVVhZ3ZBcVM?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "status": "RSS report · Dec 31",
-      "publisher": "TechCrunch AI",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship…",
       "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49335"
+        }
+      ]
+    },
+    {
+      "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.50494v1 Announce Type: new Abstract: OpenAI's Skydive streams desktop video and speech to a proprietary GPT planner that required a costly subscription at launch. Open-source assistants can use cheaper third-party planners, but common turn-based APIs can stream replies without accepting new input during generation. We introduce DuplexBridge, an interaction layer that places a small, fine-tuned native full-duplex model…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.50494"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2608.01008"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2612.46803"
+        }
+      ]
+    },
+    {
+      "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.50090v1 Announce Type: cross Abstract: Retrieval-Augmented Generation (RAG) enables reasoning language models to answer knowledge-intensive queries, but it also introduces an inference-cost attack surface in which a single injected passage induces excessively long chains of thought. Existing stealthy cost attacks optimize passages by decoding full responses during reward evaluation, coupling training time directly to output…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.50090"
+        }
+      ]
+    },
+    {
+      "title": "Self-Guard: Defending Large Reasoning Models via enhanced self-reflection",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2602.00707v2 Announce Type: replace Abstract: The emergence of Large Reasoning Models (LRMs) introduces a new paradigm of explicit reasoning, enabling remarkable advances yet posing unique risks such as reasoning manipulation and information leakage. To mitigate these risks, current alignment strategies predominantly rely on heavy post-training paradigms or external interventions. However, these approaches are often…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2602.00707"
         }
       ]
     }
   ],
   "research": [
     {
-      "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting",
-      "status": "RSS report · Jan 1",
-      "publisher": "Georgia Public Broadcasting",
+      "title": "Letting AI suggest research topics could narrow the scope of science",
+      "status": "RSS report · Jan 2",
+      "publisher": "The Decoder",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "Georgia Public Broadcasting · original report",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5"
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+      "status": "RSS report · Jan 2",
+      "publisher": "The Decoder",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/"
+        }
+      ]
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49257"
+        }
+      ]
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49295"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2612.49864"
+        }
+      ]
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scale. On a development corpus of 33…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49351"
         }
       ]
     }
@@ -163,210 +219,226 @@
   "signals": [],
   "briefs": [
     {
-      "title": "😺 My AI predictions for 2027",
+      "title": "RQI: Your Mother Is Competing With Artificial Intelligence For A Place To Live (RQI) - Seeking Alpha",
       "status": "RSS report · Jan 1",
-      "publisher": "The Neuron",
+      "publisher": "Seeking Alpha",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "The Neuron · original report",
-          "url": "https://www.theneuron.ai/newsletter/my-ai-predictions-for-2027/"
+          "title": "Seeking Alpha · original report",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWEpDbEs0ckppWlJ3RGZZaEJtVGE0Z3pDOGpVOTJXRHh4OHBUZEdvZ01RSVhoeVE5N0tOU0oxVmRvQVBrRWJrRkNUUE9IN0FtcmpOLTd4b3Vfb21ETlEzQ0hWRzhDNmFUTGtSeE84MTJpTnFpZ2VHeXJROXpYWWVZMDEyTWd5eU4zZWlKdzU4YzBHRlNDdV9rVkI0RGlTTUd4YVMzQ0YzWmNfSGNZSlNqRTNWWW1OOElvMXc?oc=5"
         }
       ]
     },
     {
-      "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence - The Intercept",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "status": "RSS report · Jan 1",
-      "publisher": "The Intercept",
+      "publisher": "arXiv · Artificial Intelligence",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "The Intercept · original report",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OS3Y3N05nZ3R1SkdiakNMYWo0Wkx2ZGQ4MnppWHE2TWJaZFlTMGN2enQ3VmxjZEhTcWYzU0xsTk1xZjVsbXJmQ2dOUFRKVEhKM3ZHTjJxei1YMVo2dzAxaENCX0NORzlMRDgyM1FHTWZvV2dsMHpR?oc=5"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49216"
         }
       ]
     },
     {
-      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "title": "On the reliability of introspective self-reports in language models",
       "status": "RSS report · Jan 1",
-      "publisher": "The Decoder",
+      "publisher": "arXiv · Artificial Intelligence",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49305"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2612.49813"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2612.50182"
         }
       ]
     },
     {
-      "title": "When Artificial Intelligence Enters the Marketplace - God's World News",
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
       "status": "RSS report · Jan 1",
-      "publisher": "God's World News",
+      "publisher": "arXiv · Artificial Intelligence",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "God's World News · original report",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFZBbVpTVFlqUlI3UXpGemVKSFp1Q1ZrZ0dvRy13Z0pqZm5YeWR5NzFnZU53YjJ3ejNjc0hYVWtfYk1Ta2drdkRZY1JOemNFejdVYkpvanlnSnViTWpQN2pXOUNSTnFQNnRrY1lNZG42Y0pEWGZ3V2tOLWNnYmhPX0loVFNqVU5NVllpUA?oc=5"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49353"
         }
       ]
     },
     {
-      "title": "Data Science, Analytics, and Artificial Intelligence - JPT Homepage",
-      "status": "RSS report · Dec 31",
-      "publisher": "JPT Homepage",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "JPT Homepage · original report",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "XtendOps - AI-powered customer outsourcing - yespress.io",
-      "status": "RSS report · Dec 31",
-      "publisher": "yespress.io",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "yespress.io · original report",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9yUzBxUFp0dUZPMmJmNUs5Vl9ZTXRRYzUxNjUtdW5WUXg0QWZPakFwbzZ5THNud2FuNTkwYnhZNGZ4Zw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Esri Brings Location Intelligence to AI Agents - GPS World",
-      "status": "RSS report · Dec 31",
-      "publisher": "GPS World",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "GPS World · original report",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LWVRvcGxjQTB3YTNPeEtKdUhzMFVPUkwwdWtabWpjcUhBRUZnMTc3bXFrSi1PbGJhZ1l6azRONzRXZzM1MmNRNFZZZEJHWG0ySWNsRlExbkd4TkxZV3JwOEo4cWxZUnBYb3A5aEtjSS16LXBDbDdXY0JNQ28?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Artificial Intelligence Predicts Who Wins The 2027 Trinity League Championship - Sports Illustrated",
-      "status": "RSS report · Dec 31",
-      "publisher": "Sports Illustrated",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Sports Illustrated · original report",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHhMNFpNUXhRM1BHY3d1VmJJTGJ0MXRBa2hjTW1SckZsZlhpZ2d0UjVkSGtGZEozZTYxWl93Y0xva3R3YUhVM0ZVbWlfcTB1aXpOU3hheDZzakhtQ3E5Wks2ajkwRktMcnZqbnBCVWtwZHRFdHlYOEtkVmRMMFVTVlgyUXVLN1RpR0dJS2FadTVUUGZEWTJYbkozbzhIcGI0VEhTLUtNcnFGcHlhT1VYd1FGLUFfZFluYndBc3VtQWtzVGlCUm10QzRUZ0JpQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "AI agents are creating a new cybersecurity problem: Who controls their digital identities? - Digital Journal",
-      "status": "RSS report · Dec 31",
-      "publisher": "Digital Journal",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Digital Journal · original report",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZklXRl9wdjRmdmFsMU5kVmRNZXFZRlQwWFZrSjBFTHp4QjFQWXFOazJrY29LNU9lYkc1M1lpcHB2OGxNS2pGN09VQ0dNaWRPeUVoVXctcVkwTjY1NlVTQzlRMzhuWnFTbXNtNDIxSFBGN2JIUlpodGlaWmNneGVKX3l2RzZMUzdTOTFncXIzVUFUY2Q5d0t1RUlNQ184eGNYTnE2OHNHTDloU0xUd2VORkVIYUtWR09EOHBOSzRTMUkzTm5ud2xN?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "The Case for Selling American AI Chips to China - Reason Magazine",
-      "status": "RSS report · Dec 31",
-      "publisher": "Reason Magazine",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Reason Magazine · original report",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaUtTT2dUZVo3Qzh4bFFldGJXWXFfTDRMbEthdmt2RGVZaVlkOC0yMWkzRmJjMHZPdzZRc3lzSUZ5c2QwYjlMR2pMcGpnTEphd01meEhKdUl1VHRkZzhKOExDM1JtdWVxbl84LVJtNnotZDl5LWpCZFhyLTdfYWxGejJNcDQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Does Internet Architecture Need a Digital Trust Plane for AI Agents? - CircleID",
-      "status": "RSS report · Dec 31",
-      "publisher": "CircleID",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "CircleID · original report",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzJkNE9xUmsxdmZ0dmJkNlFLTG9HOEJIZXBycC11dEg1Y0tyTldxODJHUUtoMXpIaEYxaGwta0oxdUlxSXUwRkxYaXlMdW81ZWlkZHBpN19LcEZhQUk4eHcwdVRuUk5JRElxV2JvQUNWa1Q0N1hFU01UV1IyNXIwOThNTU9zUUZ1LVc5TVliOHpGc2NrenVhMDl3?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "AI in 2026: The year the race for artificial intelligence reached its boiling point - Ynetnews",
-      "status": "RSS report · Dec 31",
-      "publisher": "Ynetnews",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
-      "sources": [
-        {
-          "title": "Ynetnews · original report",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLeFpKTTBFcWdTMWNYa3FrRFRHSVQ2WWdEa2taa3ZSOFA2b1NVY3RSUjI3dEktMFVwdTlGNXFpZTBRMXZ0MlRXdmMyM3kyWXU2V3F3bnBjYXkyU3F5N1lIam1vUTAwOGozSDVIOQ?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "AI is coming up with math that even experts find strange",
-      "status": "RSS report · Dec 31",
-      "publisher": "TechCrunch AI",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs). Using marketing as a testbed, AlignKG combines ontology-guided extraction, relation…",
       "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "TechCrunch AI · original report",
-          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49363"
         }
       ]
     },
     {
-      "title": "The Next Advertising Gold Rush Took Shape Around Artificial Intelligence - Roastbrief US",
-      "status": "RSS report · Dec 31",
-      "publisher": "Roastbrief US",
+      "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "Roastbrief US · original report",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3VsVGhMUFhMQVF0T2xwSXhJNGJpM0VydS1oMXBqWE43c3EzV2dwN1p5SXNMdjhJWmlsUkFUUm5HZDFtd2JlYTFEWWcwb3c5ZHZvQm0tMHFhUXlydmV4aUx0cGs3NmYybnpGX1U3Q1Q4cGlYSms3VVZHYnBkQnotV0FmcGJmRzQ4NThMTmxVTzE2cXhockx5U2xObw?oc=5"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49412"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2510.08665"
+        },
+        {
+          "title": "arXiv · Artificial Intelligence · related coverage",
+          "url": "https://arxiv.org/abs/2605.29790"
         }
       ]
     },
     {
-      "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
-      "status": "RSS report · Dec 31",
-      "publisher": "MarkTechPost",
-      "summary": "",
-      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
       "sources": [
         {
-          "title": "MarkTechPost · original report",
-          "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49421"
         }
       ]
     },
     {
-      "title": "Entrust acquires PlainID to secure enterprise AI agents - SC Media",
-      "status": "RSS report · Dec 31",
-      "publisher": "SC Media",
+      "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49431"
+        }
+      ]
+    },
+    {
+      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
       "summary": "",
       "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
       "sources": [
         {
-          "title": "SC Media · original report",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUVWajhYOHg5ZnNKbXgyVVJEOE9UUzVCRlljd0phSEtQTTF0SVR2VXRYNjd0NG9VQzBVVnRBZXlnWWItSktSQjZtZ2g5TURlY05DNmM0bkx4UE52OHlaUTRlZzFlR1UyZXZvTWxic2VBZ2hKLTlHWnVrSDExbWszcUJfSlB0M3EtUE5kTVZR?oc=5"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49496"
+        }
+      ]
+    },
+    {
+      "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading. An agentic judge checks the finished work against the author's rubric, and an…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49532"
+        }
+      ]
+    },
+    {
+      "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49620v1 Announce Type: new Abstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct the forecast, with adaptive per-head scales and sparse protection for outliers. On 320 held-out requests with Qwen3.5-2B, ReCast-3 uses 40%…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49620"
+        }
+      ]
+    },
+    {
+      "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49633"
+        }
+      ]
+    },
+    {
+      "title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49639"
+        }
+      ]
+    },
+    {
+      "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49778"
+        }
+      ]
+    },
+    {
+      "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49782v1 Announce Type: new Abstract: Language agents increasingly consolidate stored experiences to operate under bounded memory, yet consolidated memory is commonly evaluated by whether relevant information remains retrievable. We show that retrieval preservation does not imply preservation of the decisions supported by memory. Using a controlled intervention that holds target queries and outcome labels fixed while storing…",
+      "whyCare": "The feed only gives a short excerpt. Open the linked report to check what happened and what the excerpt leaves out.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49782"
+        }
+      ]
+    },
+    {
+      "title": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "",
+      "whyCare": "The feed listed a headline without an added summary. Open the original report for its details.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49801"
         }
       ]
     }
@@ -374,98 +446,137 @@
   "giggles": [],
   "giggleMemes": [
     {
-      "image": "/images/ainews-giggle-2027-01-01-1.svg",
-      "alt": "A robot reaches toward a button while a small approval light stays red.",
-      "topic": "Human review",
-      "title": "“ProjectDiscovery’s Own AI Agents” reached the button. A human kept the final click.",
-      "lesson": "Give an agent only the access needed for its task."
+      "image": "/images/ainews-giggle-2027-01-02-1.svg",
+      "alt": "A proud robot holds a trophy beside a practical checklist and a calendar marked Tuesday.",
+      "topic": "AI evaluation",
+      "title": "“Why AI isn't out” passed the benchmark. Real life asked for a demo.",
+      "lesson": "Check whether a benchmark matches the work you need done."
     },
     {
-      "image": "/images/ainews-giggle-2027-01-01-2.svg",
-      "alt": "A robot opens a tiny task card that unfolds into an unexpectedly long checklist.",
-      "topic": "AI workflows",
-      "title": "“New Colorado laws on” looked like one click. The checklist disagreed.",
-      "lesson": "Break a broad request into steps you can review."
+      "image": "/images/ainews-giggle-2027-01-02-2.svg",
+      "alt": "A smiling robot sits in front of a laptop surrounded by a few oversized browser tabs.",
+      "topic": "Agent testing",
+      "title": "“AI mob bosses and” looked like one click. The checklist disagreed.",
+      "lesson": "Try a workflow end to end before handing it to an agent."
     },
     {
-      "image": "/images/ainews-giggle-2027-01-01-3.svg",
-      "alt": "A friendly robot notices an extra guest following a message bubble into a cloud-shaped doorway.",
-      "topic": "Vendor access",
-      "title": "“Adani Eyes AI, Compute” asked who else could read the prompt.",
-      "lesson": "Check data access, retention, and incident notices before sharing sensitive text."
+      "image": "/images/ainews-giggle-2027-01-02-3.svg",
+      "alt": "A cheerful robot sends a chat bubble through a door marked VENDOR, while a tiny checklist asks who else can see it.",
+      "topic": "Data boundaries",
+      "title": "“Artifact-Driven Metadata Schema Development:” asked who else could read the prompt.",
+      "lesson": "Check which providers receive prompts and how long they keep them."
     },
     {
-      "image": "/images/ainews-giggle-2027-01-01-4.svg",
-      "alt": "A small robot stands beside a comically large server rack and an electricity meter.",
-      "topic": "AI infrastructure",
-      "title": "“Broadcom (AVGO) Customers Face” invited the power meter to the meeting.",
-      "lesson": "Compute plans also depend on power, permits, and financing."
+      "image": "/images/ainews-giggle-2027-01-02-4.svg",
+      "alt": "A robot uses a magnifying glass on a wobbly storefront sign and a long web address.",
+      "topic": "Link checking",
+      "title": "“Rigorous Knowledge and Efficient” found a deal. The URL asked for ID.",
+      "lesson": "A fluent recommendation is not proof that a retailer is legitimate."
     }
   ],
   "incidents": [
     {
-      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
       "status": "RSS report · Jan 1",
-      "publisher": "The Decoder",
-      "summary": "",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native…",
       "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
       "sources": [
         {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.49247"
+        }
+      ]
+    },
+    {
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.51092v1 Announce Type: new Abstract: Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model…",
+      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.51092"
+        }
+      ]
+    },
+    {
+      "title": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.50306v1 Announce Type: cross Abstract: A machine learning notebook can run without error even when data leakage invalidates its performance estimate on new data. As generative artificial intelligence (AI) makes notebooks easier to produce, instructors need to teach and assess how students verify results. The AI Co-Educator pairs a semester workflow with a Verification Contract. Students specify the task, predict a result by…",
+      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.50306"
+        }
+      ]
+    },
+    {
+      "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+      "status": "RSS report · Jan 1",
+      "publisher": "arXiv · Artificial Intelligence",
+      "summary": "arXiv:2612.50924v1 Announce Type: cross Abstract: How far can early measurements predict reasoning accuracy? We evaluate 48,000 native thinking outputs from two Qwen checkpoints on MATH and GSM8K, with 500 questions per task and 3 seeds. With four short anchors in this setting, sigmoids outperform flat tails on MATH and logit gives the lowest mean error on GSM8K. We fit curves on short prefixes and test them on longer prefixes of the…",
+      "whyCare": "The feed reports a possible failure or harm event; check the linked report for confirmed impact and the response.",
+      "sources": [
+        {
+          "title": "arXiv · Artificial Intelligence · original report",
+          "url": "https://arxiv.org/abs/2612.50924"
         }
       ]
     }
   ],
   "oneIdea": {
-    "title": "Today’s lead: Meet the new tech laws of 2027",
-    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+    "title": "Today’s lead: China's proposed AI law would protect open-source developers from liability",
+    "summary": "",
     "whyNow": "This edition is a dated scan of public AI news feeds; this headline is the lead because it appeared among the latest source items.",
     "sources": [
       {
-        "title": "The Verge · AI · original report",
-        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+        "title": "The Decoder · original report",
+        "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/"
       }
     ]
   },
   "takeaways": [
     {
-      "title": "25 Startups in the Top 100 B2B Apps, Graded by AI Agents - www.saastr.com",
+      "title": "Ranking #1 in ChatGPT Won’t Get AI Agents to Buy You - www.saastr.com",
       "summary": "",
       "sources": [
         {
           "title": "www.saastr.com · original report",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSy10RndBVXlVbEYzQTN4VnhWTHItMWVQVUlIUzhsd3FtZXJpWXc4YUVaY0ZTTEJvWk5mek1rUEhBRFhZUnQzZ05Ka1J2X0RnVU8xYkxUX2cwRkJRU24wRGN6eDdZTWEtZmhZTTZqdzlLY1BoYTRVLVJDdkVhbGtTYUU5VjZDQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KcG1vZ0U1NFk1U0thMFFHTEp3bGVLekdITWNWZ214U3dkNVdDYXJtbF9oVUowRVFUYnpIdFR2a2hkeDZORFBCdXRyTGR6YmMxMUdIb0Z5a2h5N3BYQTE1b0RiTVhtT2JwbTltSDU3UDA5LVZMTWRPY0tMTEs2S3c?oc=5"
         }
       ]
     },
     {
-      "title": "What Is a Distillation Attack? How It Works and Defenses",
+      "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
       "summary": "",
       "sources": [
         {
-          "title": "MarkTechPost · original report",
-          "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/"
+          "title": "The Decoder · original report",
+          "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/"
         }
       ]
     },
     {
-      "title": "AI Agents in 2027: How Artificial Intelligence Could Handle Everyday Tasks For You - Mashable India",
+      "title": "Letters: Artificial intelligence, Cuba, Elon Musk, Dallas Cowboys - Dallas News",
       "summary": "",
       "sources": [
         {
-          "title": "Mashable India · original report",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTlDSTJaZTJGdkhDTmQ2cUFFa1QyaGYwLXhjWkIwb3ZXUTQ0M256dmNsLWlkZl8wTVFZeGpybnZjRmFtOFNpcGp0VUNGRjZzYzFWVmxqTHo5YzI3Tkk0QTNDalBiNkhvdVUxaW8zLTVfQ2F3STFvRm1TM1BzQmlGQ1I1WkJxb0JXOEk4b1FDZjFoSWp2Mldxa2taNW9kVUN1M1VORVphMkw5QnZ3TUFVYW15QVVOdGRn?oc=5"
+          "title": "Dallas News · original report",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWh4UWtjYVZsOTM0Z2puNkxHeVd6bjM2MHNBUWlXT1czZnl6S2JBUGtuOUxzUWZuNzlDLU1iOWlmYkJXVGJGOEhMaGhqYjVrellITG1PdU9FM3dzWFo2XzhUTGVlWXBfaVg0SkxORnJFYjJkT1I4aFltZGl2OVp5Z204enJ2bUFwM1V1dGQ0d01pTEZ1dGMyVG4xa2E1R2xUMWlNdTk0dFlVajRwV2owT2VCaHhyNFZDVjQteHM0dzFPQQ?oc=5"
         }
       ]
     },
     {
-      "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue: dealers fight back with bot-detection software - Tom's Hardware",
+      "title": "Artificial Intelligence and the New Limits of Growth - Hungarian Conservative",
       "summary": "",
       "sources": [
         {
-          "title": "Tom's Hardware · original report",
-          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNZXNzbEUtQk1jV0ZvYTBQR09jQjUwNjgyeERUN0pGTVFXeXNVYzdHYi1KOG9jUVkwRVo4Q0psU3JHNDVpWU9NdkxPNnhHVUd3eVBxcjRoOEtsZUZwcjMyVDBjTEZ4WnR0US1NT0pfakMtWlRsSEF3b01TWWlIbkpGZG5nOFdJYXI5TkZjWU1mVnNZSGpVd2xhOEFiLUJMbnNfNlp2NnFZbDlJTEQ5MHJoZUttb1Fwa0ROSzRNdkF1Z0FyamNFR21CLTczc1BQM05JWnJRVWlZN0ZLb05wQmp4bkNRS0duclhnYkV0eGZCTVZJdlY1SHVVckxzYWxCaWtfVm9IdEJ6REJwMFhWQWxkck9fM3dhV0Y4YWJuc2FTajdBbEliTjFvaFl3ckFUNmVUMkd6TkJ4XzRWM0dD?oc=5"
+          "title": "Hungarian Conservative · original report",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUU9RbVJYdV9RUkRDWEdnZXpnR1I0TEN4VXlnX1VNa3IwcVQ2d3hLY0V1RlpUeGNOYVVSS0ZsM2Z2M0FSZmJOSGQwdW5ZVkJTTVREbkNXeVhyOTFBUmpzYlNfQVNKczB2NFIzNUFmY2pOOFExQ3F3VHB5bmhaSWlPYTF0NW44Y2otTWZ3?oc=5"
         }
       ]
     }
@@ -473,43 +584,43 @@
   "insights": [
     {
       "priority": "Read today",
-      "title": "Check the source behind: POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity - NH Journal",
+      "title": "Check the source behind: Best Real-Time Speech Translation APIs in 2027, Ranked",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "NH Journal · original report",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTlLdWRYOXdyajFNYXBUbVV2S01yQUQwcDB3WjhkTWFCZU9QOFZxTlBMQ2REMFFSaF9HczdNcFZIbjFMejV1RFRyRkNselNWX0wwV2gzaTRPSUtRTlFCZ2c0X1ZQTXk3QmpFLWg3amVTSHNIcENpSC1qYVRORkN1anlVUFBUd29LaEJfaHlqOVVqSGlYTFY0alcxWWdGdGtUSnpKbktqcUc5T2M?oc=5"
+          "title": "MarkTechPost · original report",
+          "url": "https://www.marktechpost.com/2027/01/02/best-real-time-speech-translation-apis/"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "title": "Check the source behind: LimeWire offshoot builds a BitTorrent client for AI agents: defaults to searching 10 torrent sites, including The Pirate Bay and YTS, leaving copyright checks to users - Tom's…",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "The Verge · AI · original report",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+          "title": "Tom's Hardware · original report",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNN05yalZjOWxsOGczNWo4MkhnSXdtU1ptRFhiQWZ0RGNlbV9EUTRXb1JxaTlpZno3NnNpNjFCWUxnU1FvN2hhQUo2WW1pejNmRW5JSUxBMS1FQUpsRFJPcmdUN1NNWjhvb0w2Q2VzUVVRdjl4SXZHaWxqc2tMRHZ6OThQeDdUcW1vRU5nUGxCQTJHSWxidFZPVDNSano1c2dwaVd1QWZGVThBcUtMUlN4bEthQjZBVDNPemZPUjVKZF9vYlF4ektBYnRXblFXYVVmOE0xMXN4cTRWYmJaRTk0dmtpZGt6aDhNOHBMUmcxa1Y5REdNS2pISFRBcU5kZGtOQ3NjR2RseExsX2UxdzAxSnk1OXJ6Z3FXVFBUZF9oRzJUOHhhQWVBQ1BTamIzMDVKSnNpTHd1Q2drOXJxMWxzTlR6S2tlb1JybWVXaTA0b0c?oc=5"
         }
       ]
     },
     {
       "priority": "Monitor",
-      "title": "Check the source behind: Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "title": "Check the source behind: Texas Proposes EMS Artificial Intelligence Disclosure Rule - The Texas Dispatch",
       "context": "",
       "whyItMatters": "The RSS excerpt is a useful signal, but does not establish the full context, evidence, or downstream impact.",
       "action": "Open the original report, verify its date and key claim, then decide whether it changes a current product, policy, or risk decision.",
       "watchFor": "A primary-source announcement, follow-up reporting, or an update to the linked story.",
       "sources": [
         {
-          "title": "The Decoder · original report",
-          "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+          "title": "The Texas Dispatch · original report",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMDR6M2dDVjlIcExJei0yUUdFQ1UtS3dlSDhHWDQyNXc5TWRFRldhdVdGRlVxTlRuNHNGMkZ6ZUEwZkVLN05QWHJOVTZfZGFNZDV3YkZLR2JtWVl3VXNnY1ZzSUtMcVlaS3h2ZXhZODA0cndaXzdzTlBUX2xXX1Q5dVp6a3NpYzBmRUNZVloyYjNCNlk?oc=5"
         }
       ]
     }
